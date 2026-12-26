@@ -190,7 +190,6 @@ const AL = (() => {
   /* ---------- web push ---------- */
   const VAPID_PUBLIC = 'BKV7rQo8gr8C4_3NmX4NoJxa0f3lZhIghQXYHLGreYy3-05l2tVIKckb5h6pDCIBoKokwIoqUtBbBv35t0t2bo8';
   function pushSupported() { return 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window; }
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
   function urlB64ToU8(b) {
     const p = '='.repeat((4 - b.length % 4) % 4), s = (b + p).replace(/-/g, '+').replace(/_/g, '/');
     return Uint8Array.from(atob(s), c => c.charCodeAt(0));
