@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثامنة: إيذاء قريش للنبي ﷺ والمؤمنين | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-2">السيرة النبوية</a><span>›</span><span>الحلقة الثامنة</span></div>
+<h1 class="sira-h1">إيذاء قريش للنبي ﷺ والمؤمنين</h1>
+<div class="sira-meta"><span>الحلقة الثامنة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٢٩:٢٢ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الثاني: البعثة والدعوة في مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep8/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s01.mp3" data-label="١" data-range="0:00–2:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كان النبي ﷺ هو الوحيد الذي يجهر بالقرآن…</h3>
+  <p>كان النبي ﷺ هو الوحيد الذي يجهر بالقرآن أمام الناس وأمام المشركين ومع هذا كان يؤذى ويعذب ﷺ أما أصحابه فلم يكونوا قد تجرأوا على الجهر بالقرآن أمام المشركين إذا كانت الشهادتان فقط تسبب الأذى والتعذيب فكيف بالقرآن؟ فكيف بكلام الله جل وعلا؟ وذات يوم كان أصحاب النبي جلوسا يتحدث بعضهم إلى بعض فقال أحدهم من يتجرأ منا ويجهر بالقرآن ليسمعه قريشا فإنهم ما سمعوه منا؟ من واحد يقوم منا ويتكلم بالقرآن أمام قريش ليسمعوه من أحد أصحاب النبي فما قال أحد هذا الكلام وما تجرأ أحد إلا عبد الله بن مسعود قال أنا أقرأ القرآن أمامهم وكان عبد الله بن مسعود رجلا ضعيف الجسم ضعيف البنية له ساقان دقيقتان ضعيفتان قال أنا أقوم فأقرأ القرآن أمامهم فقال أصحابه لا لو أحدا غيرك يا عبد الله نريد رجلا تمنعه عشيرته وقبيلته منهم قال أنا أقوم وسيمنعني الله عز وجل قوة إيمان القضية ليست بالجسد بل بالإيمان قام عبد الله بن مسعود فذهب إلى المقام وإذا به يجهر بالقرآن وانظروا بأي سورة قرأ بسم الله الرحمن الرحيم الرحمن سمع كفار قريش من تجرأ وقرأ القرآن؟ ما هذا الصوت؟ من أين يأتي؟ فإذا بهم يتجمعون على عبد الله بن مسعود يستنكرون قراءته الرحمن علم القرآن أخذوا يضربونه ليمنعوه من القراءة يضربون عبد الله بن مسعود وعبد الله مصر على قراءته لا يبالي علم القرآن خلق الإنسان علمه البيان يضرب عبد الله ولكنه يستمر بقراءة القرآن يضرب ضربا شديدا والدم ينزف منه ما تركوا حجرا ما تركوا نعلا ما تركوا شيئا إلا وضربوه به وهو ذو بنية ضعيفة لكنه قوي الإيمان يجتهد بالقراءة ويرفع الصوت يريدون إسكاته لا يستطيعون</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:53 – 6:14</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s02.mp3" data-label="٢" data-range="2:53–6:14">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">علم القرآن خلق الإنسان علمه البيان. إذا به…</h3>
+  <p>علم القرآن خلق الإنسان علمه البيان. إذا به يقرأ ويسترسل حتى سقط على الأرض ولا يعرف وجهه من قفاه من كثرة الدماء. سالت الدماء من جسده. وفي اليوم الثاني قالوا له يا عبد الله، أرأيت ما حذّرك منه؟ قال والله ليسوا بأهون منهم البارحة ومنهم اليوم، اليوم أهونهم عندي من البارحة، ولو شئتم لخرجت في اليوم الثاني وجهرت بالقرآن مرة أخرى فمنعوه وقالوا لا يا عبد الله كف عن صنيعك فقد أسمعتهم كتاب الله، إنه عبد الله بن مسعود ساقاه قال النبي ﷺ عنهما ساقا عبد الله بن مسعود أثقل في الميزان من جبل أحد، هكذا كان أصحاب النبي ﷺ.</p><p>[إنشاد] بالرغم من أن المشركين كانوا يعذبون كل من يقرأ القرآن، كل من يتلو كتاب الله جل وعلا، بالرغم من أنهم كانوا لا يدعون أحدا يستمع القرآن من رسول الله ﷺ، مع هذا إلا أنهم كانوا يحبون الاستماع إليه. كيف هذا؟ أبو جهل بن هشام، أبو سفيان بن حرب، الأخنس بن شريق من أعداء رسول الله ومن كبار المشركين كان كل واحد منهم إذا حل الليل ذهب متسللا لوحده إلى مكان قريب من بيت النبي ﷺ يستمعون قراءة رسول الله ﷺ أحد منهم يدري عن الآخر.</p><p>إنه كلام الله، نفوسهم تشدهم للاستماع إليه. لو أنزلنا هذا القرآن على جبل، ليس على بشر، على جماد، على جبل أصم، ماذا يقول الرب عز وجل؟ لو أنزلنا هذا القرآن على جبل لرأيته خاشعا خاشعا متصدعا من خشية الله. أبو جهل يستمع لوحده، أبو سفيان يستمع لوحده، الأخنس يستمع لوحده. في الطريق وهم قافلون عائدون قبيل الفجر إلى بيوتهم يلتقي الثلاثة في طريق واحد.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:14 – 9:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s03.mp3" data-label="٣" data-range="6:14–9:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ويحكم ماذا تصنعون؟ لو راكم سفهاؤكم لاوقعتم في…</h3>
+  <p>ويحكم ماذا تصنعون؟ لو راكم سفهاؤكم لاوقعتم في نفوسهم شيئا لا تعودوا لهذا. يتفقون على إلا يعودوا. في الليلة الثانية كل واحد يذهب للاستماع لقراءة القران. أبو جهل وأبو سفيان والاخنس كل منهم يستمعون لكن للاسف قلوبهم ما تدبرت كان القلوب عليها قفل. افلا يتدبرون القران ام على قلوب اقفالها؟ في الليلة الثانية لما يقبل الفجر يعودون إلى بيوتهم فيصادف كل منهم الآخر. ويحكم ماذا تصنعون؟ لا تعودوا لمثل هذا.</p><p>في الليلة الثالثة يفعلون مثل صنيعهم لكنهم يتعاهدون على إلا يعودوا مرة أخرى. كانوا يعلمون في قرارة انفسهم أن هذا كلام الله وأن هذا رسول الله لكنه الكبر لكنه العناد. وجحدوا بها واستيقنتها انفسهم ظلما وعلوا. هكذا كانوا يفعلون مع الناس لكنهم إذا خلا الليل يحبون استماع كتاب الله جل وعلا. وبدأت مرحلة جديدة بين المؤمنين وبين المشركين. كل من كان عنده من قبيلته رجل آمن مستضعف بداوا بتعذيبه.</p><p>بدات الآن مرحلة التعذيب القاسي. جلد تجويع ضرب سحل حتى أن الواحد منهم كان يوضع في الرمضاء جائع يقتله الجوع والعطش لا يبالون. يجلد الناس جلدا ولا يبالون. بل كان بلال رضي الله عنه ويملكه امية بن خلف. كان يامر الصبيان فيضع حبلا حول رقبته. رقبة من؟ بلال رضي الله عنه. ما اراد منهم شيئا اراد فقط أن يؤمن بربه جل وعلا ويوحده فكان يضعون حبلا حول رقبته ويجره الصبيان حول جبال مكة وبين جبالها حتى أن الحبل يؤثر برقبته.</p><p>يجوعه ويعطشه امية ثم يضعه على الأرض الحارة في الصيف الحار ثم يضع صخرة على صدره يكاد يموت وهو يقول أحد ابن خلف</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:23 – 12:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s04.mp3" data-label="٤" data-range="9:23–12:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقول له يا بلال لا أزال بك هكذا…</h3>
+  <p>يقول له يا بلال لا أزال بك هكذا حتى تموت أو تكفر بمحمد وتؤمن باللات والعزى فيقول بلال والله لو أعلم كلمة أخرى أغيظ لكم منها لقلتها. أحد أحد أحد أحد أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون ولقد فتنا الذين من قبلهم فليعلمن الله الذين صدقوا وليعلمن الكاذبين شاب صغير اسمه خباب بن الأرت مولاته أمرت به فضرب ضربا شديدا كان حدادا وكانت تضع له الجمر الجمر الحار النار ثم يؤتى به فينزع الرداء عن ظهره ثم يوضع ظهره على الجمر الحار حتى أن شحم ظهره لما ذاب أطفأ النار أي نار هذه التي أحرق بها خباب من مثل خباب في ذلك الزمان ما صده عن دينه شيء أبدا كان يعذب وكان يحرق ومع هذا كان يصبر في سبيل الله جل وعلا هكذا كانوا يتعذبون خباب بشدة التعذيب ولم يتجاوز الثامنة عشر من العمر جاء إلى رسول الله عند الكعبة متوسدا فقال يا رسول الله ألا تدعو لنا ألا تستنصر لنا فقال النبي ﷺ وقد غضب إنه كان في من كان قبلكم يؤتى بالرجل فتحفر له الحفرة ويؤتى بمنشار الحديد على مفرق رأسه فيفرق فرقتين ويؤتى بأمشاط الحديد فيمشط ما بين لحمه وعظمه لا يرده ذلك عن دينه شيئا لكنكم قوم تستعجلون إن الذين فتنوا المؤمنين والمؤمنات ثم لم يتوبوا فلهم عذاب جهنم ولهم عذاب الحريق</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:00 – 15:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s05.mp3" data-label="٥" data-range="12:00–15:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">عمار بن ياسر أبوه ياسر أمة سمية الاسرة…</h3>
+  <p>عمار بن ياسر أبوه ياسر أمة سمية الاسرة كلها وامها أمة امراة كبيرة عجوز كانوا يعذبون عذابا شديدا حتى أن عمار ينظر إلى أمة تضرب وإلى أبيه يجلد وهو معهما ومع هذا لا رحمة لهم يمر عليهم أبو جهل فيقول لجلدهم اضرب وزد عليهم ضربا ويمر النبي يصبر هذه الاسرة أي اسرة هذه كلها تعذب في سبيل الله يقول النبي لهم صبرا ال ياسر صبرا فأن موعدكم الجنة وجزاهم بما صبروا جنة وحريرا جزاء لما لصبرهم على أي شيء صبرهم على هذا العذاب بل أن أبا جهل والعياذ بالله أخذ حربة فضرب بها قبل من ام عمار حتى ماتت أما أبوه فقد مات من شدة التعذيب أبو عمار ياسر مات أبوه وماتت أمة فازدادوا على عمار ضربا يريدون ذبحه وقتله حتى لم يصبر عمار فإذا به رضي الله عنه يقول ما ارادوا في رسول الله فإذا به يبكي إلى رسول الله يذهب بكى عند الرسول قال يا رسول الله يا رسول الله لم اصبر فتكلمت فيك وقلت كذا وكذا فأنزل الرب عز وجل إلا من أكره وقلبه مطمئن بالإيمان أي إلا من قال كلمة الكفر مضطرا لكن قلبه مؤمن ومطمئن بالايمان لا حرج عليه فقال النبي لعمار أن عادوا فعد أن عادوا فعد هذا يضرب وهذا يجلد صهيب الرومي ضربوه ضربا حتى اغمي عليه فكان يقول كلاما لا يدري ماذا يقول ولا يعي ماذا يقول هذا صهيب الرومي رجل كان كريما عزيزا بين مكة لكنه لما آمن عذب عذابا شديدا يعذب هذا ويضرب هذا حتى مصعب مصعب بن عمير ما سلم منهم مصعب كان اترفه أهل مكة وكان ياكل افضل الطعام ويلبس احسن اللباس وكان اترفه شباب مكة لما أسلم أمة اخذت منه كل أمواله بل طردته من البيت وصار رجلا فقيرا لا يدري كيف ياكل وماذا يلبس</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:00 – 17:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s06.mp3" data-label="٦" data-range="15:00–17:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقول ابن عباس عن الذين تعذبوا قال كانوا…</h3>
+  <p>يقول ابن عباس عن الذين تعذبوا قال كانوا يعذبون حتى أن أحدهم لا يستطيع أن يستوي جالسا من شدة الألم بل من شدة الضرب والتهديد كانوا يقولون لأحدهم ألاتعبد العزى إلهك من دون الله فكان يقول ألاتعبد العزى إلهي من دون الله وقلبهم مطمئن بالإيمان حتى أن الجعل حيوان حشرة تمر على الأرض يقولون له هذا الجعل إلهك من دون الله فكان يقول الجعل إلهي من دون الله من شدة التعذيب ومن شدة الضرب هكذا كان يعذب أصحاب النبي لما وما نقموا منهم إلا أن يؤمنوا بالله العزيز الحميد هذه مرحلة من أصعب مراحل الإسلام أراد الرب أن يصفي المؤمنين ويستخرج منهم أفضلهم أبو بكر الصديق وهو يرى أصحاب النبي يتعذبون يجرون في الرمضاء يضربون ويجلدون لم يسكت ولم يقعد بل ذهب إلى أمواله وأخذ ينفقها في سبيل الله عز وجل أخذ يشتري فلان ويعتقه لوجه الله وفلانة ويعتقها لوجه الله جاء إلى عامر بن فهيرة وهو أحد الذين شهدوا بدرا ومن السابقين في الإسلام فاشتراه بحر ماله وأعتقه لوجه الله جاء إلى امرأة اسمها زنيرة امرأة كبيرة كانت تعذب لأنها أسلمت ودخلت في الدين فاشتراها بأمواله وأعتقها لوجه الله جل وعلى وكانت هناك امرأة من قريش امرأة كافرة حبست عندها امرأتين النهدي وابنتها</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:42 – 20:39</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s07.mp3" data-label="٧" data-range="17:42–20:39">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كانت جاريتان عندها تعذبهما وتكلفهما أكثر من طاقتهما…</h3>
+  <p>كانت جاريتان عندها تعذبهما وتكلفهما أكثر من طاقتهما واقسمت إلا تعتقهما ابدا لانهما اسلمتا. فجاء أبو بكر واشتراهما بأمواله واعتقهما مباشره لوجه الله جل وعلا. راى بلالا يعذبه من؟ اميه بن خلف عذابا شديدا يجره في الرمضاء ويضربه قال اشتريه منك فابى أن يبيعه عليه. فرفع ماله ورفع ثمنه ورفع ثمنه حتى أعطاه اياه بثمن غال. حتى قال أبو بكر والله لو لم يبعني بلالا إلا بوزنه ذهبا لاشتريته فاشتراه أبو بكر واعتقه لوجه الله جل وعلا.</p><p>فجاء والد أبي بكر ولم يكن أسلم في ذلك الوقت قال يا أبا بكر يا أبا بكر ماذا تصنع؟ لما تشتري الضعفاء من الناس؟ لو انك اشتريت رجالا أقوياء منعوك من الناس وكانوا حمايه لك. قال يا أبي أنا لا افعل هذا الأمر لاجل هذا. قال إذا لما تفعل هذا يا أبا بكر؟ قال أنا أفعله فقط لله جل وعلا. أنفق أموالي لله جل وعلا. فأنزل الرب فيه وسيجنبها الأتقى. الذي يؤتي ماله يتزكى. وما لأحد عنده من نعمة تجزى.</p><p>لما يا أبا بكر؟ إلا ابتغاء وجه ربه الأعلى. ولسوف يرضى. سوف ترضى يا أبا بكر سوف يرضيك الرب عز وجل جزاء بصنيعك هذا يشتري الضعفاء والفقراء والمساكين ويعتقهم لله جل وعلا لا يريد منهم جزاء ولا شكورا. هذا صنيع وفعل أبي بكر في بدايه الإسلام. اشتد الأذى بالنبي ﷺ وكان الأذى شديدا ومن أقرب الناس إليه عمه أبو لهب لم يسلم منه النبي ﷺ. فأنزل الله تبت يدا أبي لهب وتب. وكانت لأبي لهب زوجة خبيثه سليطه اللسان امرأة فاسده كانت تضع الشوك والحطب على طريق النبي ﷺ وعند باب بيته.</p><p>فلما سمعت أن الله عز وجل أنزل في زوجها ايات</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:39 – 24:10</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s08.mp3" data-label="٨" data-range="20:39–24:10">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">تظنه هجاء، جاءت إلى الصحابة وهم جلوس والنبي…</h3>
+  <p>تظنه هجاء، جاءت إلى الصحابة وهم جلوس والنبي بينهم ﷺ وكانت تحمل حجرا كبيرا فسألت الصحابة والنبي جالس، أين مذمم؟ تسميه مذمما. قالوا لها وما تريدين فيه؟ قال سمعت أنه هجى زوجي يعني أبا لهب والنبي أمامها وأعمى الله عز وجل بصرها عنه. قالوا لها وما تريدين فيه؟ قالت لئن رأيته لأضربنه بهذا الحجر. فأنزل الرب عز وجل وامرأته حمالة الحطب. في جيدها يعني في رقبتها حبل من مسد، تجر في جهنم بحبل من صوف.</p><p>اشتد الأذى على رسول الله وعلى أصحابه من جميع المشركين، يوم من الأيام كان جالسا عند الكعبة يصلي بأبي هو وأمي ﷺ. كان يصلي فرآه المشركون عقبة وشيبة وعتبة وأبو جهل وغيرهم من صناديد الكفر، فقال بعضهم لبعض من يذهب إلى سلا جزور بني فلان؟ وكان آل فلان قد ذبحوا أو قد ولدت لهم ناقتهم ولدا، فإذا بهم يقولون من يأخذ النجاسة الخارجة بعد الولادة من المشيمة وغيرها سلا الجزور فيرميها على ظهره وهو يصلي.</p><p>فقام عقبة بن أبي معيط أشقى القوم فذهب وجمع النجس والقذر وما تخلف من الناقة بعد الولادة سلا الجزور فاحمله ثم انتظر رسول الله ﷺ فلما سجد رماه على ظهره والمشركون يضحكون ويتمايلون من الضحك ورسول الله ساجد لربه جل وعلا، ساجد والنجس والقذر على ظهره. من سمع بهذا الخبر؟ ابنته الجارية فاطمة الزهراء رضي الله عنها فأسرعت أخذت تركض فمسحت القذر عن ظهر أبيها، فلما انتهى النبي من صلاته نظر إلى ابنته فاطمة تبكي وتنظر إلى المشركين ماذا يصنعون بأبيها.</p><p>قال لا عليك يا بنية فإن الله مانع أباك، يعني اصبري فإن الله ناصري. ثم ذهب النبي إلى المشركين وهم يضحكون ويتمايلون عند الكعبة بالقرب منها فدعا عليهم وقال اللهم عليك بأبي جهل، اللهم عليك بعتبة، اللهم عليك بشيبة، اللهم عليك بفلان، اللهم عليك بفلان، أخذ يسميهم واحدا واحدا. يقول ابن مسعود وقد شهد هذا يقول والله رأيت الذين سماهم النبي كلهم صرعى في أول معركة في يوم بدر، سيهزم الجمع ويولون الدبر.</p><p>أوذي النبي أذى شديدا، أمية بن خلف كان يهمز النبي أي يسبه جهرا ويلمزه أي يسبه سرا، فأنزل الله ويل لكل همزة لمزة. الذي جمع مالا وعدده. يحسب أن ماله أخلده. كلا لينبذن في الحطمة. أبو جهل عليه لعنة الله</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">24:10 – 27:20</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s09.mp3" data-label="٩" data-range="24:10–27:20">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يوم من الأيام جاء إلى المشركين أصحابه وقال…</h3>
+  <p>يوم من الأيام جاء إلى المشركين أصحابه وقال لهم ايعفر محمد وجهه بينكم؟ يقصد السجود قالوا نعم قال لئن رايته لاطان عليه برجلي فقالوا له ها هو ذاك يصلي رسول الله يصلي ارايت الذي ينهى ارايت الذي ينهى عبدا إذا صلى فإذا بأبي جهل يذهب إلى رسول الله يريد أن يطأ عليه برجله فتراجع والناس ينظرون ما بإله لم يقترب؟ تراجع تراجع ويضع أبو جهل يده أمام وجهه كأنه يبعد شيئا قالوا ما بالك؟ جاء خائفا قال أن بيني وبينه لخندقا قال ورايت اهوال وامورا عظام فلما انتهى النبي من صلاته قال والله لو اقترب مني لتخطفته الملائكة لتخطفته الملائكة فليدع ناديه.</p><p>سندع الزبانية. كلا لا تطعه واسجد واقترب هكذا كان يؤذى النبي ﷺ أذى شديدا من كفار قريش من خنق وضرب بل جاء إلى احدهم يوم من الأيام فدعاه إلى الإسلام فأسلم فإذا به يذهب إلى صاحبه قال له ما بالك؟ قال أسلمت قال صبأت قال بل أسلمت سمعت كلامه فأسلمت قال والله انك لست بصاحبي حتى تكفر بهذا الدين وتذهب إلى محمد فتبصق في وجهه وفعل الرجل ذهب إلى رسول الله وكفر وارتد فأنزل الله عز وجل ويوم يعض الظالم على يديه يقول يا ليتني اتخذت مع الرسول سبيلا.</p><p>يا ويلتى ليتني لم اتخذ فلانا خليلا سوف يعض على يديه جزاء نكالا بما صنع في هذه الدنيا أوذي كان يسب ويشتم كان اقرباؤه وجيرانه يضعون القذر والنجس عند باب بيته يخرج من بيته فيقول يا بني عبد مناف أي جوار هذا؟ أي جوار هذا؟ كل هذا لأنه دعاهم إلى ربهم جل وعلا واصبر وما صبرك إلا بالله ولا تحزن عليهم ولا تك في ضيق مما يمكرون يؤذى ولكن الرب عز وجل يصبره ويثبته</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">27:20 – 29:21</div>
+    <button class="seg-play" type="button" data-src="audio/ep8/s10.mp3" data-label="١٠" data-range="27:20–29:21">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما اشتد البلاء بالنبي ﷺ وأصحابه قرر أن…</h3>
+  <p>لما اشتد البلاء بالنبي ﷺ وأصحابه قرر أن يجتمع بهم في دار عند الصفا للارقم بن أبي الارقم فكان النبي يأتي إلى هذه الدار سرا وكان الصحابه يجتمعون إليه في هذه دار سرا إذا خيم الليل ودخل الناس بيوتهم تسلل الصحابه إلى هذه الدار يجلسون مع رسول الله ﷺ ما احلاها من جلسه وما اجمله من مكان يجتمع فيه أبو بكر والأمام علي وعثمان بن عفان وطلحه وعبد الرحمن وبلال وعمار بن ياسر وخباب بن الارت والسابقون إلى الإسلام يجتمعون في هذه دار مع رسول الله ﷺ هو الذي بعث في الاميين رسولا منهم يتلو عليهم اياته ويزكيهم ويعلمهم الكتاب والحكمه وأن كانوا من قبل لفي ضلال مبين كل ما يتلى في هذه الدار وما يقال في هذه الدار انما هو سر من الاسرار أي علم تعلمه السابقون الاولون أي ايمان يزدادونه كل ليلة وكل يوم ما اعظمها من جلسه وما احلاها من دار يجتمع فيه الصحابه مع سيد الخلق محمد ﷺ</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثامنة: إيذاء قريش للنبي ﷺ والمؤمنين»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch7.html"><div class="sira-num">٧</div><div><b>الحلقة السابقة: الحلقة السابعة: تآمر المشركين على النبي ﷺ</b><small>٢٩:٤٠ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

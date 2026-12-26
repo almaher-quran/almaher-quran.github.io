@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السادسة: الدعوة إلى الله والجهر بها | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-2">السيرة النبوية</a><span>›</span><span>الحلقة السادسة</span></div>
+<h1 class="sira-h1">الدعوة إلى الله والجهر بها</h1>
+<div class="sira-meta"><span>الحلقة السادسة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٢٧:٣٦ دقيقة</span><span>·</span><span>٩ مقاطع</span><span>·</span><span>الباب الثاني: البعثة والدعوة في مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep6/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s01.mp3" data-label="١" data-range="0:00–3:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بعد بعثته ﷺ بدأ بعرض الإسلام على أقرب…</h3>
+  <p>بعد بعثته ﷺ بدأ بعرض الإسلام على أقرب الناس إليه ومن أقرب الناس إليه؟ إنها زوجته خديجة بنت خويلد التي مكث معها ما يقارب العشرين سنة لم ير منها أمرا يسوءه، كان يحبها حبا جما أول ما عرض عليها الإسلام أسلمت دخلت في الدين مباشرة فصارت نصف الإسلام نصفه محمد ﷺ نصفه الآخر خديجة زوجته بل كانت لما يتعرض له خارج بيته من أذى قريش كانت تصبره كانت تهون عليه إنها من؟ إنها خديجة بنت خويلد تلك المرأة الشريفة النسيبة التي ضحت بأموالها من أجل هذا الدين التي ضحت بوقتها وعمرها وكل شيء تملكه من أجل رسول الله ﷺ لما عرض عليها الإسلام دخلت فيه بل كانت تصبر النبي وتخفف عنه أذى كفار قريش كم كان النبي ﷺ يرتاح مع هذه المرأة بل إنه من شدة تعلقه بخديجة رضي الله عنها ما نسيها لآخر حياته ما نسي خديجة التي أول من وقفت معه إلى آخر أيام حياته بل كانت زوجته عائشة التي تزوجها بعد هذا ومكث معها إلى أن توفي كانت تقول إنها وقفت معه وقفة ربما عجز الرجال أن يقفوا مثلها في يوم من الأيام كان النبي ﷺ جالسا في بيته، بيت خديجة إذ جاءه جبريل عليه السلام فقال له يا محمد ستأتيك الآن خديجة، ستدخل عليك فأقرئها من ربها السلام، الله جل وعلا يقرئ السلام ويسلم على من؟ على خديجة رضي الله عنها فهي أول من دخلت في الإسلام قال وبشرها ببيت في الجنة كيف هذا البيت؟ قال من قصب أي من لؤلؤة مجوفة لا نصب فيه ولا وصَب فلما دخلت خديجة وبشرها النبي ﷺ بهذا وقال إن الله عز وجل يقرئك السلام ويبشرك ببيت في الجنة انظر كيف ردت خديجة قالت إن الله هو السلام ما قالت عليه السلام، قالت هو السلام ومنه السلام ثم قالت وعلى جبريل السلام وبشرها النبي هذا البيت في الجنة، نعم هي تستحق هذا فقد كان النبي يعيش في كنفها وفي</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:17 – 5:39</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s02.mp3" data-label="٢" data-range="3:17–5:39">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">حياتها ويعيش معها براحة وهدوء لم ير منها…</h3>
+  <p>حياتها ويعيش معها براحة وهدوء لم ير منها نصبا ولا صخب ولهذا بشرت ببيت في الجنة. من كان يعيش مع النبي؟ كان يعيش معه غلام صغير عمره عشر سنين. من هو؟ ابن عمه. هو الإمام علي بن أبي طالب رضي الله عنه. كان عمره عشر سنوات ولما يعيش معه؟ لأن في سنة من السنوات أصابت قريش أزمة مالية فذهب النبي قبل البعثة إلى عمه العباس وقال له يا عم إن أبا طالب كثير العيال عنده أولاد كثيرون فلو أن كل واحد منا تكفل بواحد فأخذ جعفر بن أبي طالب أخذه عمه العباس والنبي أخذ علي بن أبي طالب رضي الله عنه.</p><p>أخذ الإمام علي وهو صغير سن فعاش في كنف النبي وفي رعاية النبي وبتربية النبي ﷺ قبل البعثة. فلما بعث النبي دخل الإمام علي في الإسلام بلا تردد فهو أول ذكر وكان من الصبيان يدخل في الإسلام فكان يذهب مع النبي ﷺ يتعلم هذا الدين منه. دخل في الإسلام خديجة رضي الله عنها ودخل في الإسلام أيضا الإمام علي بن أبي طالب رضي الله عنه فأي بيت هذا؟ أي بيت هذا؟ أما خديجة فقد رزقه الله جل وعلا بأولاده كلهم من خديجة كل أولاد الرسول جاؤوا من خديجة إلا إبراهيم فإنه رزق من مارية القبطية.</p><p>أما أولاده جميعا فكانوا من خديجة كيف لا يحبها النبي ﷺ وكل أولاده منها وهي التي ضحت بحياتها من أجله بأموالها من أجله من أجل هذا الدين. الآن ليس في الإسلام إلا ثلاثة محمد ﷺ زوجته خديجة رضي الله عنها ابن عمه صبي صغير عمره عشر سنين هؤلاء الآن في بيت واحد كلهم هم يمثلون الإسلام برمته الإسلام ثلاثة أثلاث</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:39 – 9:02</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s03.mp3" data-label="٣" data-range="5:39–9:02">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثلثه خديجة وثلثه الإمام علي بن أبي طالب…</h3>
+  <p>ثلثه خديجة وثلثه الإمام علي بن أبي طالب رضي الله عنه. بدأ الإسلام ينتشر. زيد بن حارثة، مولى في بيت النبي ﷺ، كان يحبه الرسول. أول ما عرض عليه الإسلام دخل في دين الله جل وعلا. خرج النبي إلى خارج بيته أول من بدأ به صديقه، صاحبه إنه أبو بكر الصديق وما سمي صديقا إلا لتصديقه لرسول الله ﷺ. أول ما عرض عليه الإسلام يقول النبي كل الناس كانت له كبوة، تردد إلا ما كان من أبي بكر رضي الله عنه.</p><p>مباشرة ما إن عرض النبي عليه الإسلام إلا وأسلم بغير سؤال بغير تردد. ذلك لأن أبا بكر أصلا قبل الإسلام لم يسجد لصنم قط بل حتى حرم على نفسه الخمر وكان صادقا، أمينا، كريما، كان يعرفه كفار قريش كلهم بأمانته وصدقه وعفته لم يقترب من فاحشة لم يفعل منكرا فاحشا قط بل كان يلازم النبي ﷺ حياته عشرات السنين، فلما عرض عليه الإسلام أسلم مباشرة وكان من أحسن الناس إسلاما. ما إن أسلم أبو بكر إلا وذهب يدعو إلى الله جل وعلا من حوله.</p><p>ذهب فإذا به يرجع بعثمان بن عفان بذي النورين في ميزان من؟ في ميزان أبي بكر. ذهب وأتى بالزبير بن العوام حواري رسول الله في ميزان من؟ في ميزان أبي بكر. ذهب وجاء بعبد الرحمن بن عوف، ذهب وجاء بطلحة بن عبيد الله، ذهب وجاء بسعد بن أبي وقاص والخمسة كلهم مبشرون بالجنة، إنهم من العشرة المبشرين بالجنة. من الذي دعاهم؟ إنه سادس ستة كلهم من العشرة المبشرين بالجنة. كان الله عز وجل يقول ومن أحسن قولا ممن دعا إلى الله.</p><p>منهم أبو بكر الصديق أول ما أسلم جاء بخمسة كلهم مبشرون بالجنة. أي رجل هذا؟ ما إن تكلم إلا أحسن الحديث واستمع الناس لمنطقه وأخذ الإسلام ينتشر شيئا فشيئا في مكة وسماهم الرب عز وجل السابقون الأولون من المهاجرين، أولئك لهم فضل عظيم وأولئك الذين رضي الله عنهم. هكذا الإسلام بدأ ينتشر في الأقرب فالأقرب سرا وأهل مكة لا يشعرون. في بداية الإسلام شرعت الصلاة.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:02 – 11:45</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s04.mp3" data-label="٤" data-range="9:02–11:45">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لكن كيف تعلمها النبي ﷺ؟ خرج مع جبريل…</h3>
+  <p>لكن كيف تعلمها النبي ﷺ؟ خرج مع جبريل سيد الأنبياء مع سيد الملائكة خرجا معا إلى أعلى مكة. فلما كان لوحدهما ضرب جبريل بجناحه الأرض فنبع ماء. فقام جبريل يتوضأ والنبي ﷺ ينظر إليه يتعلم كيفية الوضوء. فلما توضا جبريل توضا رسولنا ﷺ لأول مرة. يتوضأ النبي رأى الوضوء من جبريل عليه السلام. فلما توضا قام جبريل يصلي ويصلي نبينا ﷺ بصلاة جبريل أي كما يصلي جبريل عليه السلام. فصلى الاثنان فتعلم نبينا الوضوء والصلاة ثم رجع إلى بيت خديجة وجلس عندها وأخذ يعلمها الوضوء فتوضأت مثله ويعلمها الصلاة وصلت مثله رضي الله عنها فكانت أول من تعلم الوضوء والصلاة من رسول الله ﷺ.</p><p>لكن الصلاة لم تكن مثل صلاتنا اليوم. كانت الصلاة كلها ركعتان. لم تكن هناك صلاة ثلاثية ولم تكن هناك صلاة رباعية بل كانت الصلوات كلها ركعتان ركعتان. ثم زيدت بعد هذا في الحضر وأقرت في السفر ركعتان ركعتان. بعد أن تعلم النبي ﷺ وعلم أصحابه الذين بدأوا بالإسلام الوضوء والصلاة بدأت الآن المواقيت. متى تصلى هذه الصلاة ومتى تصلى هذه الصلاة؟ خرج معه أيضًا جبريل عليه السلام فصلى به صلاة الظهر حين مالت الشمس أي زالت نحو الغروب وهو وقت الظهيرة.</p><p>صلى به صلاة الظهر. ثم لما صار ظل كل شيء مثله صلى به صلاة العصر. فلما غربت الشمس صلى به صلاة المغرب. فلما زال الشفق صلى به صلاة العشاء. فلما طلع الفجر في بدايته صلى به صلاة الفجر. وفي اليوم الثاني صلى به الظهر لما صار ظل كل شيء مثله يعني مثل ما صلى العصر في أول يوم. ثم صلى العصر لما صار ظل كل شيء مثليه. ثم صلى المغرب في نفس وقتها. وصلى العشاء بعد أن ذهب ثلث الليل وصلى الفجر حين أسفرت السماء لكن لم تشرق الشمس.</p><p>ثم قال له يا محمد</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:45 – 15:02</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s05.mp3" data-label="٥" data-range="11:45–15:02">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">الصلاة ومواقيتها بين هذين الوقتين، يعني بين اليوم…</h3>
+  <p>الصلاة ومواقيتها بين هذين الوقتين، يعني بين اليوم الأول وبين اليوم الثاني. هكذا علم جبريل النبي ﷺ الوضوء، ثم علمه كيفية الصلاة، ثم علمه مواقيت الصلاة كلها. كما قال الله جل وعلا، إن الصلاة كانت على المؤمنين كتابا، ليست فقط مفروضا، كتابا يعني مفروضا. بل فرضها مؤقت له بداية وله نهاية أيضا، إن الصلاة كانت على المؤمنين كتابا موقوتا، أي لها ميقات محدد. هكذا بدأ الإسلام ببداية تشريع الصلاة، أي تعلم الصحابة في بدايتهم كيفية الوضوء وكيفية الصلاة ومواقيت الصلاة، بل كان يحرص الصحابة رضي الله عنهم ويقول، صلوا كما رأيتموني أصلي، صلوا كما رأيتموني أصلي.</p><p>كان النبي ﷺ إذا أراد أن يصلي خرج من مكة إلى الشعاب وبين الجبال يصلي لله جل وعلا. وكان كثيرا ما يأخذ ابن عمه علي بن أبي طالب رضي الله عنه، وكان فتى صغيرا في السن يخرجان معا يذكرإن الله جل وعلا ويصليان. شعارهم واستعينوا بالصبر والصلاة، أي أن هذه الصلاة ستعينهم على أعباء الدعوة إلى الله جل وعلا. سجود وركوع وذكر وتسبيح واستغفار صلاتهم لله جل وعلا لا يراهما إلا الله جل وعلا ولا يسمعهما إلا الله جل وعلا.</p><p>مرة من المرات كان عم النبي أبو طالب والد علي كان يمشي خارج مكة فرأى النبي ﷺ وابنه علي يصليان فقال يا ابن أخي، يخاطب محمدا ﷺ، ما هذا الذي تصنع؟ ما هذا الدين الذي أنت عليه؟ قال يا عم هذا الذي بعث الله به الأنبياء والرسل وإني أدعوك إليه. قال يا ابن أخي إنك تعلم أني لا أحب أن أفارق ديني ولا دين آبائي ولا أجدادي ولكن امض على ما أنت فيه فوالله لن ترى ما يكرهك وما تكره أبدا. ثم قال لابنه وماذا تصنع أنت يا بني؟ قال أنا على دين محمد يا أبي آمنت به وصدقته وأنا أصلي معه.</p><p>فقال أبو طالب لابنه عليا قال يا بني امض</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:02 – 17:46</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s06.mp3" data-label="٦" data-range="15:02–17:46">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">على ما أنت عليه، فوالله لا يدعوك إلا…</h3>
+  <p>على ما أنت عليه، فوالله لا يدعوك إلا إلى الخير، وهكذا ظل النبي مع علي بن أبي طالب ثلاث سنوات يصليان في شعاب مكة وبين جبالها سرا لا يعلم بهما أحد إلا الله عز وجل. بعد ثلاث سنوات من دعوة النبي سرا لأفراد من أهل مكة بدأت مرحلة أخرى، الدعوة الجهرية. بقول الله جل وعلا، فاصدع بما تؤمر وأعرض عن المشركين. وبدأ الرب عز وجل الأمر وأنذر عشيرتك الأقربين، أقرب الناس إليه. فنادى قومه وأقرباءه من بني هاشم وبني عبد المطلب بن عبد مناف فكانوا ٤٥ رجلا، أعمامه بنو عمومته جلسوا معه لينذرهم ﷺ.</p><p>لكنه قبل أن يبدأ تكلم عمه أبو لهب وكان رجلا بذيئا قال يا محمد هؤلاء أعمامك وبنو عمومتك دع عنك الصبا. ماذا يستطيع قومك ليواجهوا العرب قاطبة؟ ماذا يفعلون؟ ثم قال له يا محمد ما علمت رجلا جاء بأبناء أبيه بشر مما جئت به. ثم ذم النبي ذما وتكلم عليه وعلى دعوته والنبي ساكت ﷺ. فلما انتهى أبو لهب من حديثه ما تكلم النبي وقام وفض المجلس. ثم جمعهم مرة أخرى فتكلم قبل أن يتكلم أحد من الناس وحمد الله وأثنى عليه وتشهد ثم قال يا قوم قبيلته أقرباؤه، أعمامه بنو عمومته قال والله الذي لا إله إلا هو إني رسول الله إليكم خاصة وإلى الناس كافة.</p><p>لتموتن كما تنامون ولتبعثن كما تستيقظون، فإما جنة أبدا وإما أنهار أبدا، فتكلم عمه أبو طالب قال يا ابن أخي والله ما أحد من الناس أحب إلى ما تقول مني. فامض لما أمرت به، امض على دعوتك فوالله لنمنعنك ما بقينا. ولولا أن نفسي لا تطاوعني على فراق دين عبد المطلب لاتبعتك، يعني أنا على دين عبد المطلب لكن لنمنعنك من الناس.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:46 – 21:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s07.mp3" data-label="٧" data-range="17:46–21:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ولنمنع الناس منك. فتكلم أبو لهب بعد أن…</h3>
+  <p>ولنمنع الناس منك. فتكلم أبو لهب بعد أن تغير وجهه، قال والله إنها السوءة، والله إنها السوءة، خذوه قبل أن يأخذ غيركم. فرد عليه أبو طالب، قال والله لنمنعن الناس عنه ما بقينا ابدا. فإذا بأبي طالب يرفع صوته على أبي لهب وأبو لهب يرفع صوته على أبي طالب وانفض المجلس وعلم النبي أن عمه أبا طالب سيكون سندًا له في دعوته وانطلق النبي يدعو الناس جهرا إلى الله جل وعلا. بعد أن بلغ النبي ﷺ عشيرته بدأ الآن بالبلاغ العام والإعلان العام لأهل مكة يدعوهم إلى الله جل وعلا.</p><p>كيف يدعوهم؟ كان عند مكة طريقة في الإعلان. كان إذا اراد احدهم أن ينادي أهل قريش ينادي بكلمات معلومة وكان يذهب إلى الصفا موطن تجمع الناس. فرق النبي ﷺ الصفا صعده جبل الصفا ثم صاح في قريش وا صباحاه وا صباحاه كلمة نداء يا معشر قريش يا معشر قريش بدأ الناس يتلفتون من الذي ينادي؟ أنه محمد. أنه الصادق الامين. أنه سيد من سادات أهل مكة يناديهم الأمر فيه شيء الخطب جلل يا معشر قريش ثم بدأ يسميهم قبيلة قبيلة يا بني عبد مناف يا بني عبد المطلب يا بني هاشم يا بني فلان يا بني فلان بدأ يناديهم قبيلة قبيلة حتى اجتمعوا عنده عند الصفا حتى أن الذي لم يستطع أن يذهب أرسل مكانه رجلا يستطلع الخبر ما الذي جرى؟ ما الذي حدث؟ فلما اجتمع الناس كلهم عند الصفا قال لهم ﷺ لو أخبرتكم أن خيلا خلف هذا الوادي تريد أن تغير عليكم لو أخبرتكم أن جيشا سيدخل مكة الآن يغير عليكم أكنتم مصدقي تصدقوني بهذا الكلام؟ الكلام خطير.</p><p>قالوا ما جربنا عليك كذبا نصدقك. نعم يا محمد أن قلت صدقناك. فقال لهم إني نذير لكم بين يدي عذاب شديد. أنا جئتكم أنذركم من عذاب جهنم. ماذا تقول؟ ثم استرسل يا معشر قريش يا معشر قريش أنقذوا انفسكم من النار لا أغني عنكم من الله شيئا. يا بني زهرة أنقذي نفسك من النار لا أغني عنكم من الله شيئا. يا بني عبد مناف أنقذوا انفسكم من النار لا أغني عنكم من الله شيئا. سمى قبيلة قبيلة حتى وصل إلى أعمامه يا بني عبد المطلب أنقذوا انفسكم من النار لا أغني عنكم من الله شيئا.</p><p>وسمى عما عما يا عباس بن عبد المطلب أنقذ نفسك من النار</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:18 – 24:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s08.mp3" data-label="٨" data-range="21:18–24:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لا أغني عنك من الله شيئا. يا فلان…</h3>
+  <p>لا أغني عنك من الله شيئا. يا فلان بن عبد المطلب، يا صفية بنت عبد المطلب، سما عما عما. ثم بعدها في النهاية نظر إلى ابنته فاطمة وكانت جارية إنها أقرب الناس إليه إنها بضعة منه ﷺ. قال يا فاطمة يا فاطمة سليني من مالي ما شئت. أموالي دنياي وارثك إياها. لكن أنقذي نفسك من النار. لا أغني عنك من الله شيئا. لا أغني عنك من الله شيئا. يوم القيامة ما في أنساب. يوم القيامة لن ينفع رجل رجلا لأنه أباه أو ابنه يوم يفر المرء من أخيه وأمه وأبيه وصاحبته وبنيه يا فاطمة أنقذي نفسك من النار لا أغني عنك من الله شيئا.</p><p>مذهولين مما يسمعون، من تكلم؟ عمه أبو لهب قال تبا لك سائر اليوم، ألهذا جمعتنا؟ ألهذا جمعتنا؟ فأنزل الرب عز وجل تبت يدا أبي لهب وتب. ما أغنى عنه ماله وما كسب. سيصلى نارا ذات لهب. أي جزاء لكلمته. سيصلى نارا ذات لهب. هنا بدأ الإعلان العام وبدأ النبي ﷺ يصدع بالدعوة إلى الله وبصلاته أمام الناس وبجهره بالدعوة لا يخاف في الله لومة لائم منهجه قل هذه سبيلي أدعو إلى الله على بصيرة أنا ومن اتبعني وسبحإن الله وما أنا من المشركين.</p><p>لما بدأت تنتشر دعوة النبي ﷺ بعد أن صدع بالحق بعد أن بدأ يظهر هذا الدين وبدأ ينتشر في مكة تضايق كفار قريش، لكنهم لم يستطيعوا أن يفعلوا شيئًا. والسبب أن عم النبي ﷺ، أبو طالب كان حاجزًا منيعًا بين النبي ﷺ وبين المشركين. فلم يستطيعوا أن يمسوا النبي بسوء أبدًا. فهو الحصن المنيع لرسول الله. أبو طالب كان يدفع المشركين مع أنه لم يكن قد أسلم.</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">24:17 – 27:36</div>
+    <button class="seg-play" type="button" data-src="audio/ep6/s09.mp3" data-label="٩" data-range="24:17–27:36">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">مع أنه لم يكن قد دخل في الإسلام…</h3>
+  <p>مع أنه لم يكن قد دخل في الإسلام إلا أن هذا هو ابن أخيه فلم يدع أحدا يمسه بسوء هنا تضايق كفار قريش وأرسلوا وفدا إلى أبي طالب فقالوا يا أبا طالب إن ابن أخيك سب آلهتنا وعاب ديننا وسفه أحلامنا وضلل آباءنا فإما أن تكفه عنا وإما أن تخلي بيننا وبينه فنكفيكه فرد عليهم ردا جميلا ورفيقا ورجعوا ثم جاءوه مرة أخرى فقالوا يا أبا طالب لقد جئناك وطلبنا منك أن تنهى ابن أخيك فلم تفعل فإنه قد رأيت ما يفعل بنا وبالهتنا وبديننا وبآبائنا فيا أبا طالب إما أن تكفه عنا وإما أن نعاديك معه والحرب بيننا إما أن نموت أو تموتوا فإذا بأبي طالب ضاق ذرعا بما فعلوا وبما قالوا فنادى رسول الله ﷺ فإذا بابن أخيه يجلس عنده قال يا ابن أخي إن أهل قريش قد جاؤوني وقالوا لي كذا وكذا أخبره بما قالوا له وإنني لا أريد أن أظهر العداوة بيني وبينهم وأفرق بيني وبينهم فعلم النبي أن عمه يطلب منه أن يتوقف أو يتنازل فقال ﷺ قال يا عم كما يروى لو وضعوا الشمس في يميني والقمر في شمالي على أن أترك هذا الأمر أو أهلك دونه والله ما تركته لو يعطوني الشمس والقمر ليس فقط يطلب مني طلبا لو أوصلوا إلي هذه النجوم وهذه الأقمار والشمس بنفسها على أن أتنازل عن شيء من هذا الدين والله ما فعلت أو أموت دونه ثم ولى النبي وعيناه تدمعان ﷺ بكى النبي ومشى فناداه أبو طالب مرة أخرى قال يا ابن أخي تعال يا ابن أخي تعال فجاءه النبي ﷺ قال افعل وقل ما تحب فوالله لن يمسك أحد بسوء فوالله لن يمسك أحد بسوء هنا استبشر النبي ﷺ ومضى يبلغ دين الله جل وعلا الله جل وعلا يرسل له من يحميه ومن يعز دينه ومن ينصره ومن يقف بينه حاجزا وبين المشركين ومضى النبي يبلغ دين الله جل وعلا ودعوته لا يبالي بذلك بكيدهم ولا بمكرهم ولا بأذاهم أبو طالب لم يكن أسلم لكنه كان حصنا منيعا لرسول الله كالنور في جنح الظلام</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ٩ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السادسة: الدعوة إلى الله والجهر بها»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch5.html"><div class="sira-num">٥</div><div><b>الحلقة السابقة: الحلقة الخامسة: نزول الوحي</b><small>٢٨:٠٢ · ٩ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

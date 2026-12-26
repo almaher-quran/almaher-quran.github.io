@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الحادية عشرة: الإسراء والمعراج والبيعة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-2">السيرة النبوية</a><span>›</span><span>الحلقة الحادية عشرة</span></div>
+<h1 class="sira-h1">الإسراء والمعراج والبيعة</h1>
+<div class="sira-meta"><span>الحلقة الحادية عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٣:١٦ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الثاني: البعثة والدعوة في مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep11/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:43</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s01.mp3" data-label="١" data-range="0:00–3:43">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">اشتد الهم بالنبي ﷺ وزاد الحزن في ليلة…</h3>
+  <p>اشتد الهم بالنبي ﷺ وزاد الحزن في ليلة من الليالي التي لها ذكرى في هذه الأمة صلى النبي صلاة العشاء الآخرة ثم ذهب إلى بيت أم هانئ فنام بعد العشاء وفي الليل جاءه جبريل عليه السلام يوقظه فاستيقظ النبي ﷺ وخرج من بيت أم هانئ مر على البيت ثم ذهب مع جبريل يقول فرأيت دابة عظيمة دابة غريبة لها جناحان إنها دابة تنقل الأنبياء تضع حافرها في منتهى طرفها فرقيها النبي ﷺ اسمها البراق وأخذت تسري به في تلك الليلة باتجاه بيت المقدس ما أعظمها من رحلة وما أجملها من رحلة فيها خير الخلق على دابة الأنبياء التي تنقل الأنبياء البراق يرافقهم جبريل عليه السلام بنفسه في الطريق رأى قافلة رأى أمورا غريبة عجيبة حتى وصل إلى بيت المقدس وكل أهل مكة نائمون لا أحد يدري عنهم وصل إلى بيت المقدس فوجد فيها لأول مرة يراه إبراهيم الخليل يقول أشد الناس شبها به صاحبكم يعني هو ﷺ ورأى موسى يصفه يقول رجل طويل آدم جعد كأنه من رجال شنوءة ووجد عيسى عليه السلام رجل أحمر لا قصير ولا طويل سبط الشعر أشد الناس شبها به عروة بن مسعود الثقفي كما وصفهم وفي جمع من الأنبياء في بيت المقدس في الأرض المباركة صلى النبي إماما بالأنبياء ثم بعد أن صلى بهم قدم له إناءان إناء من لبن وإناء من خمر فاختار النبي ﷺ إناء اللبن فقال له جبريل هديت للفطرة وهديت أمتك ولو شربت الخمر لغويت وغويت أمتك ثم رجع النبي إلى فراشه في بيت أم هانئ ونام تلك الليلة فلما أصبح أخبر الخبر أم هانئ قال لها ذهبت وصليت في بيت المقدس ورجعت قالت أم هانئ لا تخبر أحدا بهذا فإن أخبرتهم كذبك الناس وآذوك قال والله لأحدثنهم فذهب وفي الصباح نادى أهل قريش وأخبرهم بأنه صلى في بيت المقدس مع الأنبياء فهذه فرصة المشركين الآن أخذوا ينشرون بين الناس يقولون إن العير لتضرب شهرا إلى بيت المقدس وشهرا ترجع منها وصاحبكم يقول أنه في ساعة صلى في بيت المقدس ورجع حتى ضعاف الإيمان تشككوا في دينهم وبعضهم ربما تراجع عن دينه حتى ذهبوا إلى صاحبه أبي بكر وقالوا له إن صاحبك يزعم أنه ذهب إلى بيت المقدس وصلى ورجع في ليلة واحدة في ساعة واحدة</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:43 – 6:44</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s02.mp3" data-label="٢" data-range="3:43–6:44">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فقال أبو بكر بكل هدوء إن كان قد…</h3>
+  <p>فقال أبو بكر بكل هدوء إن كان قد قالها فقد صدق، إني أصدقه في خبر السماء يأتيه وهو جالس عندي، أفلا أصدقه في هذا؟ فأنزل الله في أبي بكر والذي جاء بالصدق وصدق به أولئك هم المتقون يعني رسول الله ﷺ وصدق به يعني أبا بكر فلما تجمع المشركون ومعهم أبو بكر وبعض الصحابة على الرسول ما الخبر؟ ماذا تقول؟ فإذا بالنبي ﷺ ما زار بيت المقدس قبل هذا. قال لهم سأصف لكم بيت المقدس، تحدوه بهذا، وكان بعض الناس شاهد بيت المقدس، أخذ يصف بيت المقدس حجرا حجرا يقول رفع لي بيت المقدس كأنني أراه.</p><p>وكلما قال شيئا قال أبو بكر صدقت، قال أبو بكر صدقت، قال أبو بكر صدقت. حتى قال النبي له أنت صديق هذه الأمة، أنت صديق هذه الأمة، ثم تحدى المشركين. قال رأيت عيرا في الطريق فيها كذا وكذا وكذا وكذا أخبرهم بأوصافها قافلة كاملة وسوف تأتيكم في اليوم الفلاني من ثنية التنعيم فانتظر المشركون في ذلك اليوم فإذا القافلة كلها تصل وإذا بالمؤمنين يزدادون إيمانا والنبي سري عنه بعد هذا الإسراء وكل أهل التقوى ازدادوا يقينا أما المشركون ازدادوا غيظا وحنقا.</p><p>يا ليل حدثني عن رحلة الإسراء، أسرى الرسول بها كالبدر في الظلماء، للمسجد الأقصى تدنو له الأرجاء، غارت نجوم الكون من وجهه الوضاء، من وجهه الوضاء.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:44 – 10:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s03.mp3" data-label="٣" data-range="6:44–10:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وعرج بالنبي ﷺ إلى السماوات العلى وكان جبريل…</h3>
+  <p>وعرج بالنبي ﷺ إلى السماوات العلى وكان جبريل برفقته رأى المعراج ليس شيء أجمل منه النبي يرتقي من هذه الأرض إلى السماوات فيستفتح جبريل السماء ولكل سماء أمنتها حفظتها من الملائكة قالت الملائكة من؟ قال جبريل قالت ومن معك؟ قال محمد فسألت الملائكة وهل بعث؟ قال نعم ففتحت أبواب السماء لمن؟ لرسول الله ﷺ أي مكانة هذه في حياته الدنيا والسماوات العلى تفتح لرسولنا دخل السماء الدنيا السماء الأولى فرأى رجلا ترفع له النسمات كل روح تقبض في الأرض ترفع إليه فإذا رأى روحا مؤمنة فرح وإذا رأى روحا خبيثة كافرة حزن قال النبي لجبريل من هذا؟ قال هذا أبوك آدم فسلم عليه فرد آدم أهلا بالابن الصالح والنبي الصالح إنه محمد ﷺ ارتقى مرة أخرى إلى السماء الثانية ففتحت له أبواب السماء وكلما مر عليه ملا من الملائكة سلموا عليه واستبشروا به ورحبوا به ﷺ فرأى في السماء الثانية ابني الخالة عيسى بن مريم ويحيى بن زكريا فسلم عليه وقالا أهلا بالأخ الصالح والنبي الصالح ثم ارتقى ﷺ إلى السماء الثالثة فرأى فيها رجلا جميلا أوتي شطر الحسن قال من هذا يا جبريل؟ قال هذا يوسف بن يعقوب هذا الكريم ابن الكريم ابن الكريم ابن الكريم فسلم عليه فقال يوسف أهلا بالأخ الصالح والنبي الصالح ثم ارتقى نبينا ﷺ إلى السماء الرابعة فرأى فيها إدريس فقرأ النبي: ورفعناه مكانا عليا فسلم عليه ورد السلام ثم إلى السماء الخامسة فرأى رجلا ذو لحية بيضاء فقال النبي لجبريل من هذا؟ قال هذا الذي أحبه قومه إنه هارون بن عمران عليه السلام فسلم عليه ورد السلام قال أهلا بالأخ الصالح والنبي الصالح</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">10:06 – 13:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s04.mp3" data-label="٤" data-range="10:06–13:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم ارتقى رسول الله ﷺ إلى السماء السادسة…</h3>
+  <p>ثم ارتقى رسول الله ﷺ إلى السماء السادسة فرأى فيها رجلا طويلا آدم أقنى إنه موسى عليه السلام فسلم عليه ورد السلام قال أهلا بالأخ الصالح والنبي الصالح ثم وصل إلى السماء السابعة ومن في السماء السابعة؟ رأى رجلا مستندا بظهره إلى البيت أي بيت هذا؟ إنه البيت المعمور كل يوم يدخله سبعون الفا من الملائكة لا يدخلون مرة أخرى من هذا الرجل الذي يستند بظهره إلى هذا البيت؟ قال إنه أبوك إبراهيم الخليل فسلم عليه فرد السلام أهلا بالابن الصالح والنبي الصالح هنا توقف الأنبياء هذه السماء السابعة لم يرقى بعدها نبي من الأنبياء أما رسولنا فقد ارتقى عن السماء السابعة ووصل إلى شيء هو نهاية الخلق اسمه سدرة المنتهى ما أجمل هذه السدرة حتى جبريل عليه السلام لما وصل إلى هذه المرتبة لم يستطيع أن يرتقي أما نبينا فارتقى يقول رأيت جبريل في هذا المكان يخاف جبريل من مقام ربه يقول رأيته كالحلس البالي مثل الثياب التي سقطت على الأرض ولقد رآه نزلة أخرى عند سدرة المنتهى.</p><p>عندها جنة المأوى هذه المرتبة لم يصل إليها لا نبي بل ولا ملك فارتقى النبي فرأى نورا أي نور هذا؟ قال نور أنى أراه كلم ربه مباشرة بلا ترجمان لكن حجاب ربنا النور قال لو كشفه لاحرقت سبحات وجهه ما انتهى إليه خلقه من بصره أي كل الخلق يحترق لو كشف ربنا هذا الحجاب أي لقاء هذا؟ لقاء الرب بحبيبه وخليله وصفيه محمد ﷺ في السماء السابعة كلم النبي ﷺ ربه لم يره</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">13:17 – 16:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s05.mp3" data-label="٥" data-range="13:17–16:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال نور أن أراه فما أعظمه من لقاء…</h3>
+  <p>قال نور أن أراه فما أعظمه من لقاء وما أعظمه من كلام في تلك السماء فرض الله عز وجل على نبينا وعلى هذه الأمة أعظم العبادات وهي الصلاة فرض الرب عز وجل هذه الشعيرة فوق السبع سماوات وفرضها الرب خمسين صلاة في اليوم والليلة من الفجر إلى الفجر وجب على هذه الأمة أن يصلوا خمسين صلاة وكل صلاة أكثر من ركعة فأقبل النبي راجعا ﷺ فمر على موسى بن عمران فسأله عما فرض الله عز وجل عليه فقال فرض علي الصلاة قال وكم فرض عليك من صلاة؟ قال خمسين صلاة قال: أمتك لن تقدر عليها وكان موسى رفيقا بأمته وبأمة محمد قال: إن أمتك لن تقدر عليها فارجع إلى ربك واسأله التخفيف فرجع النبي إلى ربه يشفع لهذه الأمة أن يخفف الله عليها عدد الصلوات فأنزل الرب عز وجل من الخمسين إلى الأربعين عشر صلوات فلقي موسى في طريق عودته وقال له كم جعلها الرب؟ قال أربعين قال ارجع فإن أمتك لن تقدر عليها وصدق موسى فرجع النبي وطلب من ربه التخفيف فصارت ثلاثين ثم كل مرة ينزل الرب عز وجل يخفض الرب عشر صلوات حتى صارت عشرا ثم جعلها الرب خمسا فنزل إلى موسى قال كم صلاة؟ قال خمس صلوات قال ارجع إلى ربك واسأله التخفيف فإن أمتك لن تقدر عليها قال استحييت من ربي استحييت من ربي يعني أقل من خمس صلوات من خمسين إلى خمس صلوات ثم قال النبي من أتى بهن وصلاهن إيمانًا واحتسابا كن له كخمسين صلاة من صلى خمسا كن له كخمسين صلاة لا يبدل القول لدي لا يبدل القول عند الله جل وعلا فهي خمس نصليها لكنها تكتب كخمسين صلاة ثم الحسنة بعشر أمثالها هذه الفريضة أراد الرب عز وجل أن يفرضها على هذه الأمة في معراجه ﷺ إن الصلاة كانت على المؤمنين كتابا موقوتا بعدها بدأ يجتهد النبي ﷺ بالدعوة إلى الله جل وعلا</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:42 – 19:38</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s06.mp3" data-label="٦" data-range="16:42–19:38">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">شعاره فاصدع بما تؤمر. منهجه قل هذه سبيلي…</h3>
+  <p>شعاره فاصدع بما تؤمر. منهجه قل هذه سبيلي أدعو إلى الله على بصيرة أنا ومن اتبعني وسبحان الله وما أنا من المشركين. بدأ يستغل النبي ﷺ مواسم الحج وغيرها فقد كانت القبائل تأتي إلى البيت الحرام تزور البيت الحرام تحج إلى البيت الحرام بنفسها وكان يستغل هذه الفرصة بأبي وأمي ﷺ وكان يأتي في منى وفي غيرها في تلك المواسم إلى كل قبيلة بنفسها فيأتي إلى القبيلة فيقوم فيهم منادياً يا بني فلان هو بنفسه يناديهم يا بني فلان يا بني فلان إن الله بعثني إليكم لتعبدوه وحده لا شريك له وتخلعوا ما دونه من الأنداد والأوثان والأصنام وأن تؤمنوا بي وتصدقوني وتعينوني على أن أبلغ دعوة ربي.</p><p>يأتي إلى أمة أمة إلى قبيلة قبيلة إلى فلان وفلان وفلان في خيامهم وفي مقارهم وكان معه أبو بكر الصديق رضي الله عنه وكان يتبعه رجل كما قال الراوي رجل أحول وضيء له غديرتان عليه حلة عدنية يتبعه فإذا ترك آل فلان قام فيهم وقال يخطب أيها الناس هذا ابن أخي هذا ابن أخي يدعوكم لأن تخلعوا اللات والعزى وحلفاءكم من الجن وأتاكم بما لم تعرفوا فلا تسمعوا إليه ولا تطيعوه. يظل النبي يدعو إلى الله ولا يبالي بمن يعاديه ولا من يصده هذه دعوة الله وهذا أمر الله لابد أن يتمه.</p><p>والنبي ﷺ يدعو الناس في خيامهم وتجمعاتهم يدعونهم إلى الله جل وعلا يصدونه ويردون دعوته لكن هنا أذن الرب عز وجل أن يتغير مجرى هذه الدولة الإسلامية فإذا به يجد نفراً سألهم من أنتم؟ قالوا نفر من الخزرج. قال موالي يهود؟ قالوا نعم. قال أفأجلس إليكم وأحدثكم؟ قالوا تفضل.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:38 – 22:46</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s07.mp3" data-label="٧" data-range="19:38–22:46">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فأحسنوا إليه. فجلس النبي يبلغهم دعوة ربه ويعرض…</h3>
+  <p>فأحسنوا إليه. فجلس النبي يبلغهم دعوة ربه ويعرض عليهم الإسلام فكأنهم استحسنوه. هنا أذن الرب أن يدخل قوم في دين الله. وقد كانوا على الشرك وعبادة الأصنام. أما يهود فكانوا أهل كتاب. فقال بعضهم لبعض تعلمون أن يهود أخبرتكم أن هذا هو زمان بعث نبي. ويهود تتوعدكم به فلا يغلبونكم ولا يسبقونكم عليه. فآمنوا بالنبي وصدقوا به وتعلموا الإسلام ثم قالوا يا رسول الله ليس أحد من العرب بينهم قتال كالذي يحصل بيننا.</p><p>وكان بين الأوس والخزرج نزاع وقتال قديم. فلعل الله أن يجمع بيننا بك. ثم لما علمهم الإسلام رجعوا إلى المدينة وكانت تسمى يثرب فما من بيت إلا وأخذ يتكلم عن رسول الله في المدينة. ثم لما جاء الموسم المقبل جاء اثنا عشر رجلا من الأنصار ليلتقوا برسول الله في مكان يسمى العقبة في ذلك الموسم ليبايعوا النبي ﷺ بيعة سميت بيعة النساء. لما؟ لأنه ليس فيها قتال. بايعوا النبي على ألا يشركوا بالله شيئا ولا يسرقوا ولا يزنوا ولا يقتلون أولادهم ويطيعونه ولا يعصونه.</p><p>بايعوا النبي فلما بايعوه وعلمهم الإسلام ودين الله جل وعلا سرا بعث معهم رجلا كان أول سفير في الإسلام. إنه مصعب بن عمير. ذلك الشاب المترف المنعم في مكة. لما أسلم ترك الدنيا بملذاتها. بل هاجر وحيدا فريدا إلى المدينة يعلمهم دين الله جل وعلا. ذهب إلى المدينة ونزل عند رجل اسمه أسعد بن زرارة. سيد من سادات الأنصار. نزل عنده وأخذ يتعاونان في الدعوة إلى الله جل وعلا. ما ترك مصعب بيتا إلا وأقرأهم القرآن وأسمعهم الإسلام يبلغ دين الله صباحا ومساء جهارا ونهارا في كل مكان يدعو إلى الله جل وعلا فكان نعم السفير ونعم الداعي إلى الله جل وعلا.</p><p>يوم من الأيام كان مصعب مع أسعد بن زرارة في حائط يعلمان الناس دين الله جل وعلا فإذا برجلين من سادات الأنصار سعد بن معاذ وأسيد بن حضير لم يكونا قد أسلما تضايقا مما يفعل مصعب وأسعد بن زرارة. فقال سعد بن معاذ لأسيد بن حضير لو قمت إليه فكلمتهما. فقام أسيد بن حضير</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">22:46 – 25:56</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s08.mp3" data-label="٨" data-range="22:46–25:56">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">إلى أسعد بن زرارة وإلى مصعب بن عمير،…</h3>
+  <p>إلى أسعد بن زرارة وإلى مصعب بن عمير، فقال لهما ما الذي تصنعانه في قومنا؟ سفهتما ضعفائنا وفعلتما وفعلتما وأغلظ عليهما في الحديث، فقال أسعد بن زرارة هل لك إلى أن تسمع ما نقول؟ فإن قبلت به وصدقت لم يضرك وإن كرهته كففنا عنك ذلك، قال أنصفتما كلامكم حق فجلس أركز حربته ثم جلس أسيد بن حضير يسمع من مصعب بن عمير فأخذ يدعوه إلى الإسلام ويقرأ عليه القرآن وهو يقرأ مصعب يقرأ القرآن إذا بأسيد بن حضير يتغير وجهه إذا به يتغير وجهه ويشرق وجهه يتأثر بالقرآن فما إن انتهى إلا قال أسيد ما أحسن حديثكما ماذا يفعل من أراد أن يدخل في دينكما؟ قالوا لا شيء يغتسل يطهر ثيابه يشهد شهادة الحق يصلي ركعتين يدخل في الدين خلاص فإذا به يرجع إلى سعد بن معاذ، لما رآه سعد قال والله لقد رجع بغير الوجه الذي ذهب به وقال أسيد قبل أن يذهب لسعد بن معاذ قال سوف أذهب إلى سعد بن معاذ سيد في قومه إن آمن لم يتخلف عنه أحد من قومه قالوا من؟ قال سعد بن معاذ فذهب أسيد إلى سعد قال أذهب إليهما فاسمع منهما فجاء سعد إليهما قال ماذا صنعتما؟ سفهتما ضعفائنا وفعلتما وفعلتما هل لكما أن تكفا عنا؟ فقال أسعد بن زرارة أجلس واسمع فإن أعجبك قبلت وإلا كففنا عنك ما تكره، قال أنصفتما فجلس سعد بن معاذ قبل أن يسلم فأخذ يقرأ عليه القرآن مصعب وإذا به يشرح الله صدره ويتغير وجهه ويشهد شهادة الحق ثم ذهب إلى قومه وقال يا بني عبد الأشهل ما أنا فيكم؟ قالوا سيدنا وأفضلنا رأيا وأنجبنا عقلا قال فإن رجالكم ونسائكم كلامهم علي حرام حتى تدخلوا في هذا الدين وتؤمنوا برسول الله فإذا بقومه جميعهم يؤمنون بالله وبرسوله، هكذا انتشر الإسلام في المدينة بدأ بنفر من الخزرج ما يئس النبي من الناس قبيلة قبيلة حتى أدخل الإسلام في قوم من الخزرج ثم بدأ الأنصار يبايعونه البيعة الأولى وانتشر الدين في المدينة برسول الله</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">25:56 – 29:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s09.mp3" data-label="٩" data-range="25:56–29:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ﷺ وبرسوله مصعب بن عمير الذي كان أول…</h3>
+  <p>ﷺ وبرسوله مصعب بن عمير الذي كان أول سفير في الإسلام. كان المسلمون من الأنصار على موعد مع رسول الله ﷺ في البيعة الثانية. بيعة سميت بيعة العقبة الكبرى. وكان الموعد في الحج. خرج الأنصار من المسلمين خرجوا مع المشركين في الحج إلى مكة وكان بينهم سيد من ساداتهم اسمه البراء بن معرور. وكان في طريقه لا يصلي إلى بيت المقدس، لم يرض أن يجعل الكعبة في ظهره. وكان أصحابه ينصحونه ولكنه كان يأبى، قال كيف نجعل هذه الكعبة في أظهرنا؟ فلما وصلوا إلى مكة ٧١ رجل معهم امرأتان صاروا ٧٣ رجل وامرأة وصلوا مع المشركين في الحج إلى مكة وأهل مكة لا يدرون بالخبر.</p><p>ذهب البراء بن معرور وكعب بن مالك يسألان النبي عن الصلاة باتجاه الكعبة. لم يكونا قد رأى رسول الله ﷺ، في الطريق سأل رجلاً من أهل مكة أين محمد؟ قال أتعرفانه؟ قلنا لا. قال أتعرفان العباس؟ قلنا نعم. قال هو جالس مع العباس عند الكعبة. يقول فذهبنا إلى الكعبة فرأينا العباس وكنا نعرفه من قبل، كان تاجراً يأتي إلى المدينة. يقول فجلسنا عند رسول الله فقال النبي للعباس أتعرفه ما؟ قال هذا البراء بن معرور سيد قومه.</p><p>وهذا كعب بن مالك، فقال النبي الشاعر؟ قال العباس نعم، يقول كعب بن مالك والله ما نسيتها طوال عمري، الرسول يعرفه. يقول فسألنا النبي عن الصلاة باتجاه الكعبة فقال النبي للبراء يا براء إنك على قبلة لو صبرت عليها، يعني اصبر الآن على هذه القبلة وهي بيت المقدس. فرجعنا إلى رحالنا. الموعد موعد البيعة أوسط أيام التشريق. المكان عند العقبة. جاء أوسط أيام التشريق ذهب ثلث الليل الأول، نام الناس في رحالهم، تسلل المسلمون.</p><p>٧١ رجل وامرأتان تسللوا سراً في الليل كتسلل القطا. لموعد مع من؟ مع حبيبهم ﷺ. لبيعة غيرت مجرى أمور كثيرة. خرجوا بالليل كل واحد من رحلة ولا أحد يدري عنهم، لا أهل قريش ومكة ولا أصحابهم الذين جاءوا من المدينة من المشركين. خرجوا يتسللون، جاءوا إلى شعب في العقبة التقوا برسول الله لعقد تلك البيعة.</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">29:28 – 33:16</div>
+    <button class="seg-play" type="button" data-src="audio/ep11/s10.mp3" data-label="١٠" data-range="29:28–33:16">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">خرج مع النبي ﷺ عمه العباس ولم يكن…</h3>
+  <p>خرج مع النبي ﷺ عمه العباس ولم يكن أسلم لكن أراد أن يستوثق من ابن أخيه فلما لقي القوم الأنصار قال أيها القوم تعلمون ما محمد بيننا منعناه من الناس ومن أعدائه فإن شئتم قبلتم به وأخذتموه معكم تمنعوه من الناس وإلا فاتركوه بيننا فلما انتهى قالوا له انتهيت يا عباس قال نعم قال قل يا رسول الله ما أحببت وما شئت فقال النبي ﷺ لهم قال أبايعكم على أن تمنعوني مما تمنعون منه نساءكم وأبناءكم فقال الأنصار رضي الله عنهم قالوا بل نمنعك مما نمنع منه ما تحت أزرنا ليس فقط نساءنا وأولادنا نحن أهل حرب وجربنا الحروب فقام رجل من الأنصار اسمه أبو الهيثم قال يا رسول الله بيننا وبين الناس حبالا يعني بيننا وبين اليهود عهود ومواثيق وأنا قاطعوها فإن أظهرك الرب عز وجل على الناس وعلى العرب فهل عسيت أن ترجع إلى قومك وتخلي بيننا وبينهم قال النبي ﷺ قال الدم الدم والهدم الهدم أحارب من حاربت وأسالم من سالمت ففرح الأنصار بهذا وبايعوا النبي ﷺ وجعل عليهم اثني عشر نقيبا مثل القائد اثني عشر تسعة من الخزرج وثلاثة من الأوس ورجعوا إلى بلادهم قبل أن يرجعوا ويتفرقوا من علم بالخبر من علم بهذه البيعة شيطان من الشياطين فقام يصيح بين الناس يا أهل الجباجب يا أهل المنازل هل لكم في مذمم يقصد محمدا ﷺ هل لكم في مذمم والصبات معه تبايعوا على حربكم هل لكم يصرخ بين الناس فقام الناس يلتفتون ويبحثون فقال الأنصار ما هذا فقال النبي ﷺ قال هذا أزب العقبة يعني هذا شيطان العقبة ثم قال والله لا تفرغن لك يا عدو الله فقالت الأنصار يا رسول الله أفلا نميل عليهم ميلة واحدة قال لا لم نؤمر بهذا بعد فأمرهم أن يرجعوا إلى رحالهم وفي الصباح انتشر الخبر فذهبت قريش تتثبت من زعماء الخزرج وكانوا مشركين وعليهم عبد الله بن أبي بن سلول فلما جاءت قريش تسألهم هل صحيح الخبر تبايعتم مع محمد أن تقاتلون دون الناس فقال عبد الله أبدا والله ما حصل هذا ما كان قومي ليفعلوا هذا حتى يرجعوا إلى فرجعت قريش ظنت أن الأمر حقا أما مشركو الخزرج لم يعلموا بهذا فرجع الأنصار إلى بلادهم وعليهم اثني عشر نقيبا ليحملوا راية الإسلام ويؤسسوا دولة الإسلام</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الحادية عشرة: الإسراء والمعراج والبيعة»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch10.html"><div class="sira-num">١٠</div><div><b>الحلقة السابقة: المقاطعة وعام الحزن</b><small>٣٥:٢٧ · ١١ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

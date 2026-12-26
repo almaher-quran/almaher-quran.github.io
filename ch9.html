@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة التاسعة: الهجرة إلى الحبشة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-2">السيرة النبوية</a><span>›</span><span>الحلقة التاسعة</span></div>
+<h1 class="sira-h1">الهجرة إلى الحبشة</h1>
+<div class="sira-meta"><span>الحلقة التاسعة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٢٧:٤٦ دقيقة</span><span>·</span><span>٩ مقاطع</span><span>·</span><span>الباب الثاني: البعثة والدعوة في مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep9/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s01.mp3" data-label="١" data-range="0:00–3:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">دخلت السنة الخامسة من النبوة واشتد البلاء بأصحاب…</h3>
+  <p>دخلت السنة الخامسة من النبوة واشتد البلاء بأصحاب النبي ﷺ فقرر بعض أصحاب النبي بعد أن أذن النبي لهم أن يهاجروا أن يهاجروا إلى منطقة تسمى الحبشة فإن فيها ملك اسمه النجاشي قال النبي فيه إنه ملك عادل لا يظلم عنده أحد فأذن لبعض أصحابه من استطاع منهم أن يهاجر وقرروا في ليلة من الليالي أن يجتمعوا فيها فتسلل كل منهم من بيته يريدون أن يخرجوا من مكة بحيث لا يشعر بهم أحد من الناس فتجمع ١٢ رجلا وأربعة من النساء عليهم عثمان بن عفان رضي الله عنه قائدهم وزوجته بنت النبي رقية رضي الله عنها من النساء اجتمع ال ١٦ نفرا ليخرجوا من مكة مهاجرين إلى الله جل وعلا والرب عز وجل أخبرهم في القرآن أن أرضه واسعة: للذين أحسنوا في هذه الدنيا حسنة وأرض الله واسعة، إنما يوفى الصابرون أجرهم بغير حساب قال الرب عز وجل أن أرضه واسعة حتى يأذن لهم أن يهاجروا فيها ويخرجوا من هذه الأرض التي عذبوا فيها عذبهم المشركون عذابا شديدا ضربوهم جروهم في الرمضاء جلدوهم فعلوا ما فعلوا ها هم في تلك الليلة يتجمعون ولم يشعر بهم أحد من كفار قريش خرجوا بقيادة عثمان بن عفان توجهوا باتجاه البحر وفي الصباح علم المشركون بهم فأسرعوا خلفهم يريدون القبض عليهم لكن الرب عز وجل نجاهم ركبوا سفينة في البحر وتوجهوا باتجاه الحبشة إلى ذلك الملك العادل النجاشي الذي كان على دين النصرانية ولكن في حكمه لا يظلم أحد من الناس ونجى الله هذه الثلة المؤمنة فكان أول بيت هاجر في سبيل الله بيت عثمان بن عفان وزوجته رقية بنت النبي ﷺ</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:07 – 6:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s02.mp3" data-label="٢" data-range="3:07–6:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في نفس هذه السنة التي هاجر فيها بعض…</h3>
+  <p>في نفس هذه السنة التي هاجر فيها بعض الصحابة إلى الحبشة كان النبي ﷺ عند الكعبة يقرأ القرآن وكانت عادة المشركين إذا سمعوا النبي يقرأ القرآن لغوا فيه ورفعوا أصواتهم حتى لا يسمعه أحد لكنه في تلك المرة لما قرأ كان حوله المشركون يستمعون فاستغل النبي الفرصة وقرأ سورة من سور القرآن تخاطبهم مباشرة فقرأ سورة النجم وهذا لحكمته ﷺ قرأ بسم الله الرحمن الرحيم والنجم إذا هوى. والعرب يعرفون معنى النجم إذا هوى، يقسم الله بما شاء.</p><p>ما ضل صاحبكم وما غوى. وما ينطق عن الهوى. إن هو إلا وحي يوحى. علمه شديد القوى. ذو مرة فاستوى وإذا بالمشركين ينبهرون قلوبهم قادتهم إلى التدبر إلى الاستماع لا زالوا مشركين لكن القرآن كلام الله يصل إلى أي قلب كان فإذا بهم يستمعون يستمعون فوصل إلى قوله أفرأيتم اللات والعزى. ومناة الثالثة الأخرى. ألكم الذكر وله الأنثى بدأ يكلمهم الرب عز وجل عن أصنامهم عن معبوداتهم ثم أخذ يخبرهم بفعله في الأمم وأنه أهلك عادا الأولى.</p><p>وثمود فما أبقى. وقوم نوح من قبل إنهم كانوا هم أظلم وأطغى هنا خلعت قلوبهم من صدورهم وخافوا وبلغت القلوب الحناجر مع أنهم مشركون لكنهم خافوا من هذا الحديث ومن هذا الكلام في نهاية السورة الرب عز وجل يخاطبهم مباشرة فيقول لهم أفمن هذا الحديث تعجبون. وتضحكون ولا تبكون. وأنتم سامدون لما تسمعون القرآن تغنون</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:04 – 9:22</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s03.mp3" data-label="٣" data-range="6:04–9:22">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما تسمعون كلام الله لا تتأثرون؟ لما تسمعون…</h3>
+  <p>لما تسمعون كلام الله لا تتأثرون؟ لما تسمعون هذا الكلام فقط تعجبون؟ أين إيمانكم؟ أين عقولكم؟ أين قلوبكم؟ ثم ختمت السورة فاسجدوا لله واعبدوا، فإذا بنبينا ﷺ يسجد، وإذا بالمشركين الذين استمعوا إليه كلهم يسجدون لا شعوريا. سجدت أجسادهم وقلوبهم لم تؤمن، سجدوا لا شعوريا، فلما رفع النبي رأسه رآهم سجدوا. قال آمنتم؟ فإذا بهم ماذا يجيبون الآن؟ كيف يردون على الرسول؟ ما دخلوا في الدين، لكنهم لا إراديا سجدوا.</p><p>قال سجدتم لله، آمنتم؟ قالوا لا، تذكرنا آلهتنا فسجدنا لها، تبا لهم ثم تبا. انتشرت إشاعة في قريش أن أهل مكة آمنوا، أن سادتهم آمنوا، سجدوا مع رسول الله، وانتشرت هذه الإشاعة حتى وصلت للحبشة. فإذا الذين هاجروا إلى الحبشة يعودون مرة أخرى إلى مكة، فلما اقتربوا من مكة علموا أن الأمر كان إشاعة، رجع بعضهم ودخل بعضهم في جوار البعض إلى مكة مرة أخرى. هاجر المسلمون مرة أخرى إلى الحبشة، لكن هذه الهجرة كانت أكبر من الأولى، فهاجر من الرجال ٨٣ رجلا، منهم جعفر بن أبي طالب رضي الله عنه، ومن النساء ١٨ امرأة، هاجروا جميعا إلى الحبشة إلى النجاشي، رجل نصراني لا يظلم أحدا عنده، فعاشوا بأمان، فأرسلت قريش في أثرهم رجلين من دعاتها، عمرو بن العاص وعبد الله بن أبي ربيعة، معهما هدايا كثيرة للنجاشي.</p><p>فلما وصل إلى النجاشي أعطوه من الهدايا، من المجوهرات، من الذهب، من غيرها، وأعطوا بطارقته، حاشيته الذين حوله، فاستبشر بهما وأجلسهما، فتكلم عمرو بن العاص، قال أيها النجاشي إن سفهاء من قومنا وغلمانا منا خرجوا هاربين، فروا من ديارنا إلى ديارك، فارقوا ديننا ودين آبائهم وأجدادهم ولم يدخلوا في دينك، عابوا ديننا وسبوا آلهتنا وآويتهم، فأخرجهم فإن شرفاء مكة يريدون إرجاعهم، فقالت البطارقة تؤيد كلامهما، نعم أيها النجاشي أرجعهما وأرجع هؤلاء الناس إلى بلادهم، فقال النجاشي لا حتى أسمع منهم.</p><p>فناداهم النجاشي فاجتمع المسلمون ومن تكلم بلسانهم جعفر بن أبي طالب.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:22 – 11:40</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s04.mp3" data-label="٤" data-range="9:22–11:40">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال لهم النجاشي فارقتم دين ابائكم واجدادكم ولم…</h3>
+  <p>قال لهم النجاشي فارقتم دين ابائكم واجدادكم ولم تدخلوا في ديني، فما هذا الدين الذي جئتم به؟ قال جعفر أيها النجاشي كنا في جاهليه نعبد الأصنام والأوثان والأحجار وناكل الميته ويأتي الفواحش ونقطع الرحم ونسيء الجوار وياخذ القوي من الضعيف حتى بعث الله الينا نبيا ورسولا من انفسنا نعرف نسبه وصدقه وعفته وامانته يدعو إلى عباده الله وحده وأن نخلع ما كان يعبد اباؤنا من الأحجار والأوثان والأصنام يدعون إلى صله الرحم وحسن الجوار يدعون إلى صدق الحديث واداء الأمانة يدعون إلى الصلاة والزكاة والعفه وأخذ يعدد ما شرع الإسلام قال فإذا بقومنا يؤذوننا ويفتنوننا ويعذبوننا فعلمنا انك لا تظلم احدا عندك فخرجنا من ديارنا إلى ديارك رجاء أن نمكث بآمن عندك فقال النجاشي بعد أن سمع حسن منطق جعفر بن أبي طالب وعمرو يسمع عمرو بن العاص قال هل عندكم يسال جعفر هل عندكم شيء من دينكم؟ قال جعفر نعم قال هاتي ما عندك فإذا بجعفر بن أبي طالب يختار سورة مريم وإذا به يقرا والنجاشي يسمع والبطارقه يسمعون بسم الله الرحمن الرحيم كاف ها يا عين صاد ذكر رحمة ربك عبده زكريا اذ نادى ربه نداء خفيا قال ربي إني وهن العظم مني يقرا جعفر فإذا بالنجاشي تدمع عيناه</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:40 – 15:02</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s05.mp3" data-label="٥" data-range="11:40–15:02">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وإذا البطارقة أيضًا يبكون حتى وصل واذكر في…</h3>
+  <p>وإذا البطارقة أيضًا يبكون حتى وصل واذكر في الكتاب مريم اذ انتبذت من أهلها مكانا شرقيا فاتخذت من دونهم حجابا فإذا به يقص قصة مريم ثم عيسى عليه السلام وإذا بهم يبكون وتخضل لحاهم حتى إذا انتهى جعفر فإذا بالنجاشي يقول والله انما قلته وما قاله عيسى بن مريم يخرج من مشكاة واحدة يعني هذا هو الدين الذي جاء به عيسى فإذا بعمرو بن العاص يخرج وإذا بالنجاشي يقول أنتم آمنون في أرضي خرجوا فإذا بعمرو يقول والله لأعودن إليه في اليوم الثاني وألح عليه مرة أخرى فرجع عمرو بن العاص وكان ذكيا فقال أيها النجاشي أسمعت إلى السفهاء ماذا يقولون في عيسى بن مريم؟ قال ما يقولون؟ قال يقولون فيه قولا عظيما فإذا بالنجاشي يناديهم فعلم المسلمون أنه سيسألهم عن عيسى فخافوا ماذا سنقول الآن؟ لكنهم عزموا على الصدق لن ينجيهم إلا الصدق فناداهم فتقدم جعفر والبطارقة حوله قال ما تقولون في عيسى بن مريم؟ فقال جعفر هو عبد الله ورسوله والكل ينظر والكل يستمع كلام خطير عبد الله النصارى لا يقولون هذا قال هو عبد الله ورسوله وكلمته ألقاها على مريم وروح منه وأخذ يعدد أوصافه فإذا بالناس يسكتون وإذا بالنجاشي يطرق رأسه ثم يأخذ عودا من الأرض ثم يقول والله والله ما عدا هذا الكلام ولا تجاوز شيئا مما جاء به عيسى بن مريم فنخر البطارقة وغضبوا فقال النجاشي وإن نخرتم والله هذا هو الذي جاء به عيسى بن مريم ثم أمر بالهدايا التي أعطاها عمرو بن العاص إليه قال ردوا إليهما هداياهم لا أريد منهم شيئا ثم ردوا خائبين على أدبارهم عمرو بن العاص قبل أن يسلم وعبد الله بن أبي ربيعة يقول المسلمون عشنا سنوات عند النجاشي بأمن وأمان لم نعش قبلها مثل هذه الأيام تركنا نعبد الله كما نشاء ظل المسلمون في الحبشة سنوات حتى فتح الله على نبيه ثم عادوا مرة أخرى مر أبو جهل بالنبي ﷺ وكان النبي عند الصفا</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:02 – 17:37</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s06.mp3" data-label="٦" data-range="15:02–17:37">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فسب أبو جهل رسول الله ﷺ سبا قبيحا…</h3>
+  <p>فسب أبو جهل رسول الله ﷺ سبا قبيحا شديدا وآذاه أذى شديدا ولم يرد النبي ﷺ عليه. مر هذا المنظر فتاة جارية مولاة لعبد الله بن جدعان. لما رأت هذا المنظر وبعد فترة قصيرة دخل حمزة بن عبد المطلب عم النبي ﷺ وكان عائدا من رحلة الصيد. لما دخل حمزة رأته هذه الفتاة فذهبت إليه وقالت يا حمزة أعلمت ما صنع أبو جهل وكان يسمونه عمرو بن هشام بمحمد بن أخيك؟ قال لها وماذا صنع؟ فأخبرته بالذي حدث. فأخذ حمزة الحمية على ابن أخيه فإذا به يسرع إلى أبي جهل وكان جالسا في ناديه.</p><p>فإذا به يأخذ القوس ويقول لأبي جهل أتضرب محمدا ابن أخي وأنا على دينه؟ ولم يكن حمزة أسلم لكن الأنفة تأخذته كيف يضرب ابن أخي؟ فإذا به يضرب أبا جهل بقوسه فيشج رأسه. سقط أبو جهل على الأرض والدم ينزف. فقام رجال من حيه يريدون ضرب حمزة، فقام رجال مع حمزة وكاد قتال أن ينشب بينهم إلا أن أبا جهل قال للناس اتركوه. اتركوه فقد سببت ابن أخيه سبا قبيحا. ماذا صنعت يا حمزة؟ لقد قلت إنك على دين محمد.</p><p>فإذا بحمزة مباشرة يذهب إلى رسول الله ويجلس عنده ويخبره بالخبر فيعلمه النبي الإسلام. وإذا بقلب حمزة رضي الله عنه ينشرح للإسلام. أفمن شرح الله صدره للإسلام فهو على نور من ربه. شرح الله صدر من؟ صدر حمزة الذي عز الله عز وجل به الدين وحسن إسلامه. لكن بعد ثلاثة أيام كان عمر وقد اشتدت وطأته على أصحاب رسول الله. كان عمر يبحث عن رسول الله فإذا به يجد رجلا في الطريق فيسأله أين محمد؟ قال وماذا تريد فيه؟ قال أريد.</p><p>قال يا عمر أدلك على شيء عجب؟</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:37 – 20:50</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s07.mp3" data-label="٧" data-range="17:37–20:50">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال ما هو؟ قال اختك وصهرك يعني زوجها…</h3>
+  <p>قال ما هو؟ قال اختك وصهرك يعني زوجها قد صبأ يعني قد دخل في الإسلام. قال ويحك ماذا تقول؟ قال اذهب إلى أختك فانظر، فإذا بأخته فاطمة بنت الخطاب وزوجها جالسين في البيت ومعهما خباب بن الأرت يقرئهما سورة طه. فإذا بعمر يسرع سمع خباب أن عمر أقبل فاختبأ في البيت. فما إن دخل في البيت سالهما ما هذا الصوت الذي أسمعه؟ فقام إليه صهره قال يا عمر يا عمر أرأيت لو كان دينك ليس على الحق ودين غيرك على الحق؟ فقام عمر إليه يضربه فدفعته فاطمة أخته عن زوجها فإذا بعمر يضربها ضربة شجها سقطت على الأرض والدم ينزف وهو ينظر إليها عمر الآن بدأ يرق قلب عمر فإذا بعمر يقوم ليأخذ الصحيفة وكان يقرآن صحيفة فيها سورة طه، أراد عمر رضي الله عنه أن يقرأ من الصحيفة أن يأخذها فإذا بفاطمة تجر الصحيفة من عمر.</p><p>قال ماذا صنعت؟ قالت إنك مشرك نجس إنك مشرك نجس يا عمر ولن نعطيك إياها حتى تغتسل. لو لم يلن قلب عمر ما قام واغتسل لكن بدأ القلب الآن يلين بدأ عمر يتغير فإذا به يقوم يغتسل. بعد أن اغتسل جاء ومسك الصحيفة نظر فيها فأخذ يقرأ كلام غريب كلام أول مرة يقرأه عمر بن الخطاب. بسم الله الرحمن الرحيم طه. ما أنزلنا عليك القرآن لتشقى. إلا تذكرة لمن يخشى. تنزيلاً ممن خلق الأرض والسماوات العلى وعمر رضي الله عنه يعلم من خلق السماوات والأرض إنه الله جل وعلا.</p><p>تنزيلاً ممن خلق الأرض والسماوات العلى. من هو؟ الرحمن. الرحمن على العرش استوى فإذا بعمر يقرأ ويتدبر أخته تدعو له جالسة عنده صهره جالس فجأة خرج خباب لما علم الجميع أن عمر بدأ يقرأ القرآن أن عمر بدأ يرق قلبه ويقرأ كلام الله جل وعلا. قال عمر</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:50 – 24:08</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s08.mp3" data-label="٨" data-range="20:50–24:08">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لخباب وأين محمد؟ قال وما تريد منه؟ قال…</h3>
+  <p>لخباب وأين محمد؟ قال وما تريد منه؟ قال اخبرني أين هو الآن؟ وكان النبي كالعادة يجتمع في دار الارقم ابن أبي الارقم مع أصحابه وكان معهم حمزة للتو أسلم يتعلمون دينهم واسلامهم فخرج عمر بن الخطاب برفقة خباب بن الارت متوشحا سيفه أي جر سيفه ذاهبا إلى أين؟ إلى دار الارقم ابن أبي الارقم أنه المكان السري الذي يجلس فيه النبي مع أصحابه عمر الآن يتوجه اليهم ولا يدري النبي ولا أصحابه أن عمر قدم اليهم الآن وعمر رافعا سيفه فلما وصل إلى دار الارقم طرق الباب فنظر أحد الصحابة فقال يا رسول الله أنه عمر بن الخطاب ففزع الصحابة في ذلك الدار فقال حمزة أن كان يريد خيرا اعطيناه وأن كان يريد شرا قتلناه بسيفه أما حمزة فهو اسد من الأسود وأما عمر فهو بطل من الابطال هذا يريد أن يواجه هذا أما بقية الصحابة فقد فزعوا وخافوا فقال النبي لحمزة ابتعد قام اشجع الناس محمد ﷺ ففتح الباب فدخل عمر بن الخطاب فإذا برسول الله يجبذه من ثيابه يجره فيقول له يا عمر يا عمر أما أن لك أن تنتهي عن هذا أو لينزلن الله عليك قارعة من السماء يعني إلى متى يا عمر وأنت على هذه الحال؟ فإذا بعمر يقولها مباشرة اشهد أن لا إله إلا الله واشهد انك رسول الله الله أكبر كبر رسول الله الله أكبر كبر كل من في الدار أسلم اليوم من؟ أسلم عمر بن الخطاب اليوم بدأ عز الإسلام اليوم بدأ الصحابة يكبرون واظهروا اسلامهم لأنه أسلم اليوم عمر وقريش كلها تعلم من عمر بن الخطاب عمر الذي ما ظن أحد من الناس أنه سيسلم الآن شرح الله صدره فمن شرح الله صدره شرح الله صدره للاسلام فهو على نور من ربه أسلم اليوم عمر وكبر أهل الدار وفرح المسلمون ويومئذ يفرح المؤمنون بنصر الله خرج عمر من دار الارقم بعد أن اظهر اسلامه وتعلم دينه فذهب إلى مكة فسأل عن أكثر الناس نقلا للحديث يعني رجل ينقل الخبر في مكة كلها فقالوا له جميل بن معمر هذا رجل ينقل الحديث فإذا به يأتي عمر إليه فيجلس عنده قال يا جميل أسمعت بالخبر؟ قال ما الخبر؟ قال أسلمت</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">24:08 – 27:45</div>
+    <button class="seg-play" type="button" data-src="audio/ep9/s09.mp3" data-label="٩" data-range="24:08–27:45">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلم يجبه، وقام جميل مباشرة، ونادى في الناس…</h3>
+  <p>فلم يجبه، وقام جميل مباشرة، ونادى في الناس يا معشر قريش، يا معشر قريش وعمر وراءه، قال اسمعوا الخبر وكل الناس تعلم أن جميل ينقل الأخبار، قالوا ما الخبر؟ قال صبأ عمر، صبأ عمر فضربه عمر، قال كذبت، قل أسلم عمر، قل أسلم عمر، اليوم حتى الألفاظ تتغير، اليوم حتى الكلام يتغير، اليوم عمر بن الخطاب أسلم، حتى الصحابة لما سمعوا الخبر تجمعوا على عمر بن الخطاب، تجمع الرجال عليه واخذوا يضربونه وهو رجل لوحده يدفع هذا ويضرب هذا ويبعد هذا وتجمعت الجموع على عمر من أول النهار إلى اخره كلهم يريدون ضرب عمر وقتل عمر لكنهم لم يستطيعوا حتى قال لهم عمر بن الخطاب يا معشر قريش والله لو كنا فيها ٣٠٠ ما تركناها لكم.</p><p>لو كان عددنا ٣٠٠ مسلم في مكة والله ما تركناها لهم. في أول إسلامه يهدد كفار قريش. إنه عمر. لو كان نبي من بعدي لكان عمر. المحدث الملهم في هذه الأمة. إنه الفاروق الذي فرق الله به بين الحق والباطل. لما اشتد الناس على عمر وصل رجل من أشراف قريش، العاص بن وائل. قال ما هذا؟ ما الذي يحصل؟ قالوا صبأ عمر. صدع عمر، قال رجل اختار لنفسه دينا، دعوة وشانه، رجل اختار ما يريد، اتركوه وشانه، فما أن أمرهم العاص بن وائل بهذا إلا وانفض الناس عن عمر بن الخطاب، رضي الله عن عمر، عمر بعد أن انفض الناس عنه ذهب إلى اشد الناس أذى لرسول الله، اراد عمر الآن أن يتحدى اشد كفار قريش أذل للإسلام والمسلمين، من هو؟ إنه أبو جهل.</p><p>سأل عمر عنه، أين هو؟ قالوا في بيته. ذهب عمر إليه مباشرة، طرق الباب عليه، فتح الباب أبو جهل، قال أهلا بك يا ابن أخي، حياك الله يا عمر، ماذا تريد؟ قال اسمع يا عدو الله، قال ماذا؟ قال اسمع، إني أشهد أن لا إله إلا الله وأن محمدا رسول الله فتغير وجه أبي جهل فإذا به لم يتكلم بكلمة واغلق الباب ورجع إلى البيت خائبا خاسئا حسيرا هكذا ذهلت مكة كلها هكذا ذهلت حتى الشياطين أن عمر بن الخطاب اليوم أسلم وها هو عز الإسلام بدأ وها هم الناس يلتفون حول الحبيب</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ٩ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة التاسعة: الهجرة إلى الحبشة»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch8.html"><div class="sira-num">٨</div><div><b>الحلقة السابقة: الحلقة الثامنة: إيذاء قريش للنبي ﷺ والمؤمنين</b><small>٢٩:٢٢ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>السيرة النبوية | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.lib-wrap{padding:22px 16px 54px;max-width:980px}
+.lib-wrap.narrow{max-width:820px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.crumbs a{color:var(--green)}
+.crumbs .sep{color:#b9a880}
+.page-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 6px}
+.page-sub{font-size:.95rem;color:var(--muted);margin:0 0 20px;line-height:1.85}
+.src{font-size:.78rem;line-height:1.9;color:var(--muted);margin:18px 0 0}
+/* ---------- المكتبة ---------- */
+.topics{display:grid;gap:12px}
+.topic{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;color:inherit;text-decoration:none;transition:border-color .15s ease}
+.topic:hover{border-color:var(--gold)}
+.topic-mark{flex:none;width:52px;height:52px;border-radius:12px;background:var(--green-soft);color:var(--green-dark);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;font-weight:800}
+.topic-mark b{font-size:1.12rem}
+.topic-mark span{font-size:.62rem;font-weight:700;color:var(--green);margin-top:2px}
+.topic-body{min-width:0}
+.topic-body b{display:block;font-size:1.1rem;color:var(--ink-strong);margin-bottom:3px}
+.topic-body small{display:block;color:var(--muted);font-size:.83rem;line-height:1.7}
+.topic .go{margin-inline-start:auto;flex:none;color:var(--gold-ink);font-size:.84rem;font-weight:700;white-space:nowrap}
+/* ---------- صفحة السيرة ---------- */
+.sira-shell{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px;align-items:start}
+.babs{position:sticky;top:84px;background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:8px}
+.babs-title{font-size:.78rem;font-weight:800;color:var(--gold-ink);padding:8px 12px 9px}
+.bab{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:right;background:none;border:0;border-inline-start:3px solid transparent;border-radius:10px;padding:10px 11px;cursor:pointer;font:inherit;color:var(--ink2);transition:background .15s ease,border-color .15s ease}
+.bab:hover{background:var(--field)}
+.bab.on{background:var(--field);border-inline-start-color:var(--gold)}
+.bab-n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-top:2px}
+.bab.on .bab-n{background:var(--gold-soft);color:var(--gold-ink)}
+.bab-t{display:block;font-weight:700;color:var(--ink-strong);font-size:.94rem;line-height:1.55}
+.bab small{display:block;color:var(--muted);font-size:.76rem;font-weight:400;margin-top:1px}
+.eps{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.eps[hidden]{display:none}
+.eps-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--field);border-bottom:1px solid var(--card-border)}
+.eps-head h2{font-size:1rem;font-weight:800;color:var(--green-dark);line-height:1.6}
+.eps-head .cnt{flex:none;font-size:.78rem;color:var(--muted)}
+.ep{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--card-border);color:inherit;text-decoration:none;transition:background .15s ease}
+.ep:last-child{border-bottom:0}
+.ep:hover{background:var(--field)}
+.ep-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.86rem}
+.ep-body{min-width:0}
+.ep-body b{display:block;font-size:.97rem;font-weight:700;color:var(--ink-strong);line-height:1.55}
+.ep-body small{display:block;color:var(--muted);font-size:.78rem;margin-top:1px}
+.ep .go{margin-inline-start:auto;flex:none;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+@media(max-width:880px){
+  .sira-shell{grid-template-columns:1fr;gap:14px}
+  .babs{position:static;padding:6px}
+  .babs-title{padding:6px 10px 7px}
+  .bab{padding:9px 10px}
+  .ep{padding:11px 14px}
+  .eps-head{padding:12px 14px}
+}
+@media(max-width:600px){
+  .page-h1{font-size:1.42rem}
+  .page-sub{font-size:.9rem}
+  .topic{padding:14px}
+  .topic-mark{width:46px;height:46px;border-radius:10px}
+  .topic-body b{font-size:1.02rem}
+  .ep .go,.topic .go{display:none}
+  .ep-body b{font-size:.93rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container lib-wrap">
+<div class="crumbs"><a href="library.html">المكتبة</a><span class="sep">›</span><span>السيرة النبوية</span></div>
+<h1 class="page-h1">السيرة النبوية</h1>
+<p class="page-sub">سلسلة الشيخ نبيل العوضي — ٣٠ حلقة في ٦ أبواب. كل حلقة نص وصوت، مقسّمة مقاطع.</p>
+<div class="sira-shell">
+<nav class="babs" id="babs" aria-label="أبواب السيرة">
+<div class="babs-title">الأبواب</div>
+<button class="bab on" type="button" data-bab="1"><span class="bab-n">١</span><span class="bab-t">جزيرة العرب قبل النبوة<small>٤ حلقات</small></span></button>
+<button class="bab" type="button" data-bab="2"><span class="bab-n">٢</span><span class="bab-t">البعثة والدعوة في مكة<small>٧ حلقات</small></span></button>
+<button class="bab" type="button" data-bab="3"><span class="bab-n">٣</span><span class="bab-t">الهجرة وقيام الدولة<small>٣ حلقات</small></span></button>
+<button class="bab" type="button" data-bab="4"><span class="bab-n">٤</span><span class="bab-t">بدر وأحد والأحزاب<small>٧ حلقات</small></span></button>
+<button class="bab" type="button" data-bab="5"><span class="bab-n">٥</span><span class="bab-t">من الحديبية إلى فتح مكة<small>٤ حلقات</small></span></button>
+<button class="bab" type="button" data-bab="6"><span class="bab-n">٦</span><span class="bab-t">حنين وتبوك والوداع<small>٥ حلقات</small></span></button>
+</nav>
+<div class="eps-col">
+<section class="eps" data-bab="1">
+<div class="eps-head"><h2>الباب الأول: جزيرة العرب قبل النبوة</h2><span class="cnt">٤ حلقات</span></div>
+<a class="ep" href="ch1.html"><span class="ep-n">١</span><span class="ep-body"><b>حال العرب في الجاهلية</b><small>٢٨:٥٣ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch2.html"><span class="ep-n">٢</span><span class="ep-body"><b>عام الفيل</b><small>٣١:١٠ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch3.html"><span class="ep-n">٣</span><span class="ep-body"><b>ولادته ﷺ وقصته مع حليمة ووفاة والدته وجده</b><small>٢٩:١٧ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch4.html"><span class="ep-n">٤</span><span class="ep-body"><b>زواجه ﷺ بالسيدة خديجة</b><small>٢٨:٠٢ · ٩ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+<section class="eps" data-bab="2" hidden>
+<div class="eps-head"><h2>الباب الثاني: البعثة والدعوة في مكة</h2><span class="cnt">٧ حلقات</span></div>
+<a class="ep" href="ch5.html"><span class="ep-n">٥</span><span class="ep-body"><b>نزول الوحي</b><small>٢٨:٠٢ · ٩ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch6.html"><span class="ep-n">٦</span><span class="ep-body"><b>الدعوة إلى الله والجهر بها</b><small>٢٧:٣٦ · ٩ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch7.html"><span class="ep-n">٧</span><span class="ep-body"><b>تآمر المشركين على النبي ﷺ</b><small>٢٩:٤٠ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch8.html"><span class="ep-n">٨</span><span class="ep-body"><b>إيذاء قريش للنبي ﷺ والمؤمنين</b><small>٢٩:٢٢ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch9.html"><span class="ep-n">٩</span><span class="ep-body"><b>الهجرة إلى الحبشة</b><small>٢٧:٤٦ · ٩ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch10.html"><span class="ep-n">١٠</span><span class="ep-body"><b>المقاطعة وعام الحزن</b><small>٣٥:٢٧ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch11.html"><span class="ep-n">١١</span><span class="ep-body"><b>الإسراء والمعراج والبيعة</b><small>٣٣:١٦ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+<section class="eps" data-bab="3" hidden>
+<div class="eps-head"><h2>الباب الثالث: الهجرة وقيام الدولة</h2><span class="cnt">٣ حلقات</span></div>
+<a class="ep" href="ch12.html"><span class="ep-n">١٢</span><span class="ep-body"><b>الهجرة إلى المدينة المنورة</b><small>٣١:١٨ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch13.html"><span class="ep-n">١٣</span><span class="ep-body"><b>بداية المرحلة المدنية</b><small>٣٥:١٩ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch14.html"><span class="ep-n">١٤</span><span class="ep-body"><b>السرايا والبعوث قبل بدر</b><small>٣٣:٣٢ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+<section class="eps" data-bab="4" hidden>
+<div class="eps-head"><h2>الباب الرابع: بدر وأحد والأحزاب</h2><span class="cnt">٧ حلقات</span></div>
+<a class="ep" href="ch15.html"><span class="ep-n">١٥</span><span class="ep-body"><b>غزوة بدر الكبرى</b><small>٣٨:٠٩ · ١٢ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch16.html"><span class="ep-n">١٦</span><span class="ep-body"><b>جلاء يهود بني قينقاع</b><small>٣٥:٠٨ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch17.html"><span class="ep-n">١٧</span><span class="ep-body"><b>غزوة أحد</b><small>٣٤:٣١ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch18.html"><span class="ep-n">١٨</span><span class="ep-body"><b>غزوة حمراء الأسد</b><small>٣١:١٨ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch19.html"><span class="ep-n">١٩</span><span class="ep-body"><b>غزوة الأحزاب</b><small>٣٣:٤٢ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch20.html"><span class="ep-n">٢٠</span><span class="ep-body"><b>غزوة بني قريظة</b><small>٣٧:١٥ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch21.html"><span class="ep-n">٢١</span><span class="ep-body"><b>غزوة بني المصطلق</b><small>٣٨:٥١ · ١٢ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+<section class="eps" data-bab="5" hidden>
+<div class="eps-head"><h2>الباب الخامس: من الحديبية إلى فتح مكة</h2><span class="cnt">٤ حلقات</span></div>
+<a class="ep" href="ch22.html"><span class="ep-n">٢٢</span><span class="ep-body"><b>صلح الحديبية</b><small>٣٧:٤٢ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch23.html"><span class="ep-n">٢٣</span><span class="ep-body"><b>فتح خيبر</b><small>٣٢:٤٧ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch24.html"><span class="ep-n">٢٤</span><span class="ep-body"><b>عمرة القضاء ومعركة مؤتة</b><small>٣١:٣٧ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch25.html"><span class="ep-n">٢٥</span><span class="ep-body"><b>فتح مكة</b><small>٣١:١١ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+<section class="eps" data-bab="6" hidden>
+<div class="eps-head"><h2>الباب السادس: حنين وتبوك والوداع</h2><span class="cnt">٥ حلقات</span></div>
+<a class="ep" href="ch26.html"><span class="ep-n">٢٦</span><span class="ep-body"><b>غزوة حنين</b><small>٣٠:١٧ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch27.html"><span class="ep-n">٢٧</span><span class="ep-body"><b>معركة تبوك</b><small>٣٠:٥٦ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch28.html"><span class="ep-n">٢٨</span><span class="ep-body"><b>حجة الوداع</b><small>٢٨:٤٨ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch29.html"><span class="ep-n">٢٩</span><span class="ep-body"><b>بعث أسامة ووفاة النبي ﷺ</b><small>٣٤:١٨ · ١١ مقاطع</small></span><span class="go">افتح ›</span></a>
+<a class="ep" href="ch30.html"><span class="ep-n">٣٠</span><span class="ep-body"><b>الحلقة الأخيرة</b><small>٣٠:١١ · ١٠ مقاطع</small></span><span class="go">افتح ›</span></a>
+</section>
+</div>
+</div>
+<p class="src">الصوت والنص من سلسلة «السيرة النبوية» للشيخ نبيل العوضي.</p>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var babs = [].slice.call(document.querySelectorAll('.bab'));
+  var panels = [].slice.call(document.querySelectorAll('.eps'));
+  function show(n, scroll){
+    babs.forEach(function(b){ b.classList.toggle('on', b.dataset.bab === n); });
+    panels.forEach(function(p){ p.hidden = (p.dataset.bab !== n); });
+    try { history.replaceState(null, '', '#bab-' + n); } catch(e) {}
+    if (scroll && window.matchMedia('(max-width:880px)').matches) {
+      var el = document.querySelector('.eps:not([hidden])');
+      if (el) { var y = el.getBoundingClientRect().top + window.pageYOffset - 10; window.scrollTo({ top: y, behavior: 'smooth' }); }
+    }
+  }
+  document.getElementById('babs').addEventListener('click', function(e){
+    var b = e.target.closest('.bab'); if (!b) return;
+    if (b.classList.contains('on')) return;
+    show(b.dataset.bab, true);
+  });
+  var m = /^#bab-(\d)$/.exec(location.hash);
+  show(m ? m[1] : '1', false);
+})();
+</script>
+</body>
+</html>

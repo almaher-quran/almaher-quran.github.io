@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الرابعة والعشرون: عمرة القضاء ومعركة مؤتة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-5">السيرة النبوية</a><span>›</span><span>الحلقة الرابعة والعشرون</span></div>
+<h1 class="sira-h1">عمرة القضاء ومعركة مؤتة</h1>
+<div class="sira-meta"><span>الحلقة الرابعة والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣١:٣٧ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الخامس: من الحديبية إلى فتح مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep24/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s01.mp3" data-label="١" data-range="0:00–3:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">خرج النبي ﷺ بعد عام من صلح الحديبية.…</h3>
+  <p>خرج النبي ﷺ بعد عام من صلح الحديبية. خرج في ألف رجل غير النساء والصبيان ليعتمروا بدل عمرتهم التي وقعت قبل صلح الحديبية والتي لم يؤدوها. أمر الصحابة الذين شهدوا صلح الحديبية كلهم أن يخرجوا معه. فهذه العمرة ستسمى عمرة القضاء. أما قضاء للصلح والمعاهدة أو قضاء لعمرتهم التي لم يؤدوها. فخرج الصحابة الذين شهدوا الحديبية كلهم إلا من استشهد أو مات. خرجوا ليؤدوا عمرتهم كما وعدهم النبي ﷺ. خرجوا من المدينة إلى ذي الحليفة محرمين، فلما وصلوا إلى ذي الحليفة بدأوا بالإحرام وقالوا لبيك اللهم عمرة.</p><p>وانطلقوا إلى مكة وهم يقولون لبيك اللهم لبيك، لبيك لا شريك لك لبيك، أن الحمد والنعمة لك والملك لا شريك لك. صار الناس كلهم يلبون ومشوا في طريقهم ملبين، كلهم قلوبهم تتشوق إلى البيت الحرام، تتشوق إلى الطواف بالبيت الحرام، تتشوق إلى الصلاة في البيت الحرام، حتى أهل مكة الذين هاجروا من مكة يتشوقون إلى الرجوع إليها. حتى وصلوا والنبي ﷺ أخذ معه سلاحا خوفا من غدر قريش لكنه لم يدخله إلى مكة.</p><p>فوضع السلاح خارجا حسب نصوص الاتفاق. وضع السلاح خارج مكة ووضع عنده وخلف معه ٢٠٠ رجل يحرسون هذا السلاح. ثم ركب ناقته القصواء متوجها لدخول مكة حسب الاتفاق.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:04 – 5:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s02.mp3" data-label="٢" data-range="3:04–5:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">تقدم النبي ﷺ والصحابة ألف رجل غير النساء…</h3>
+  <p>تقدم النبي ﷺ والصحابة ألف رجل غير النساء والصبيان معه. فلما اقترب من مكة من دخول الحرم خرج المشركون لينظروا إلى المسلمين، فقال بعضهم لبعض انظروا انظروا إلى محمد وأصحابه أوهنتهم حمى يثرب أوهنتهم أمراض المدينة حمى يثرب. فأمر النبي أصحابه أن يضطبعوا أن يكشفوا كتفهم الأيمن وأمرهم أن يرملوا أن يسرعوا في المشي في الأشواط الثلاثة الأول ليعلموا قريشا وكفار مكة من الذي أوهنه حمى يثرب. فدخل الصحابة ملبين لبيك اللهم لبيك، لبيك لا شريك لك لبيك، قلوبهم متعطشة إلى البيت الحرام فأخذوا يطوفون والمشركين ينظرون إليهم، المشركون ينظرون إليهم نظر حزن وأسف هؤلاء الذين أوهنتهم حمى يثرب هؤلاء الذين ضعفوا بسبب جلوسهم في المدينة هؤلاء الذين أنهكتهم الأمراض انظروا إليهم أنهم يرملون في أشواطهم وفي طوافهم يسرعون المشي إلى درجة الهرولة انظروا إلى قوتهم انظروا إلى أكتافهم انظروا إلى نشاطهم أي حمى هذه التي أوهنتهم.</p><p>فطاف النبي بأصحابه سبعة أشواط ثم بعدها ذهب إلى الصفا والمروة فسعى بين الصفا والمروة وكان قد ساق معه ٦٠ بدنة كلها هديا لله عز وجل فنحرها عند المروة وقال كل فجاج مكة منحر ثم نحرها لله جل وعلى ثم أمر الصحابة بالحلق أو التقصير فحلق الصحابة وقصروا فأرسل وفدا إلى السلاح يحرسه ليرجع من كان يحرس السلاح وتمت عمرة أصحاب النبي ومكث في مكة ثلاثة أيام بلياليها لقد صدق الله رسوله الرؤيا بالحق لتدخلن المسجد الحرام إن شاء الله آمنين محلقين رؤوسكم ومقصرين لا تخافون فعلم ما لم تعلموا فجعل من دون ذلك فتحًا قريبًا.</p><p>ثم أمر المشركون عليًا أن يخبر النبي أن يخرج بعد الثلاث</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:55 – 9:13</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s03.mp3" data-label="٣" data-range="5:55–9:13">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">جاء رجل إلى النبي ﷺ يريد الإسلام اسمه…</h3>
+  <p>جاء رجل إلى النبي ﷺ يريد الإسلام اسمه الوليد بن الوليد أخو خالد بن الوليد. ففرح النبي بقدومه وسأله عن أخيه خالد قال أما أن له أن يسلم ويجعل نكايته مع المسلمين على المشركين وقدمناه على غيره. ففرح الوليد بسؤال النبي عن أخيه فأرسل برسالة إلى أخيه خالد أن النبي يسألك ويريد منك أن تسلم أين عقلك؟ أين رأيك يا خالد؟ خالد بن الوليد في تلك الفترة كان قد فكر بالإسلام لكنه ما قرر إلى الآن. رأى رؤيا وكأن الله شرح بها صدره رأى أنه في مكان ضيق جدب فإذا به ينتقل إلى مكان آخر أخضر واسع منشرح.</p><p>فسأل أبا بكر لما وصل المدينة عن هذه الرؤيا قال له أبو بكر والله يا خالد لا أراها إلا الخروج من الشرك إلى التوحيد من الشرك إلى الإسلام. خالد بن الوليد قرر أن يسافر من مكة إلى المدينة سنوات وهو يحارب رسول الله. ماذا فعل خالد بالمسلمين في أحد؟ ماذا صنع خالد بالمسلمين طوال تلك السنين؟ إنه أعظم قائد عسكري في ذلك الزمان. خالد قرر الآن أن يسافر ويهاجر إلى مدينة رسول الله.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:13 – 12:27</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s04.mp3" data-label="٤" data-range="9:13–12:27">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال أرجو الله أن يجعل لي رفيقًا في…</h3>
+  <p>قال أرجو الله أن يجعل لي رفيقًا في السفر، في طريقه وجد عثمان بن طلحة يريد نفس الأمر وفي الطريق رأوا عمرو بن العاص فسلم عليه خالد ورد السلام حياه ورد التحية قال أين تذهبان؟ فقالا لعمرو بن العاص أنا ذاهبان إلى رسول الله فقال عمرو والله إني أريد الذي اردتما فسار الثلاثة ودخلوا إلى مدينة رسول الله وأقبلوا إلى النبي فلما رآهم من بعيد فرح النبي واستبشر قال مكة ألقت إليكم فلذات أكبادها، رمت إليكم بفلذات أكبادها فجلس النبي ﷺ مع الثلاثة فإذا بهم ثلاثتهم يدخلون في دين الله جل وعلا، من خالد؟ ومن عمرو بن العاص؟ ومن عثمان بن طلحة؟ إنهم سادة من سادات قريش إنهم من أكثر الناس فهمًا وعقلًا دخلوا في دين الله عز وجل، خالد الذي جعل سيفه ضد المسلمين لسنوات طويلة الآن جاء سيف من سيوف الله جاء خالد بن الوليد ليرفع راية الإسلام وليجعل بقية عمره مع الإسلام ليكفر ما مضى، قال يا رسول الله ادع الله أن يكفر عني ما مضى، قال يا خالد أن الإسلام يجب ما قبله أن الإسلام يجب ما قبله في السنة الثامنة من الهجرة أرسل النبي ﷺ سفيرًا له إلى عظيم بصرى في الشام وأعطاه رسالة له وفي الطريق اعترضه عامل البلقاء الذي كان يعمل لدى قيصر الروم واسمه شرحبيل بن عمرو الغساني فأمسك السفير وعلم بخبره فصلبه وعذبه ثم قتله، قتل سفيرًا آمنًا ما كان له أن يقتل، سمع النبي بالخبر فغضب ﷺ كيف يقتل سفير آمن لم يستعد للقتال لأجل أن يرسل رسالة رسول الله ﷺ فغضب النبي واستنفر الناس تجهز المقاتلون واستعد ٣٠٠٠ مقاتل ليذهبوا إلى الروم أعظم دولة في ذلك الزمان ليدكوهم ويؤدبوهم على ما فعلوا بسفير رسول الله ﷺ واسمه الحارث بن عمير الأزدي</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:27 – 15:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s05.mp3" data-label="٥" data-range="12:27–15:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">استعد الجيش، تسلح الناس، جاء وقت الآن الإمارة.…</h3>
+  <p>استعد الجيش، تسلح الناس، جاء وقت الآن الإمارة. جعل النبي ﷺ أمير الجهاد زيد بن حارثة الذي كان يحبه. قال فإن أصيب يعني قتل فجعفر بن أبي طالب ابن عمه الذي لتوه جاء من الحبشة. قال فإن أصيب يعني قتل فعبد الله بن رواحة. وفعلا استعد الجيش لقتال دولة عظيمة ولم يكن النبي قد عزم على الخروج معهم فهم لوحدهم وكان معهم خالد بن الوليد الذي أسلم لتوه فردًا في هذه المعركة. قبل أن يخرج الجيش للجهاد في سبيل الله واستعدوا للقتال بكى القائد الثالث عبد الله بن رواحة.</p><p>قالوا ما يبكيك يا عبد الله؟ هل أنت خائف؟ قال لا والله ولكني تذكرت قول الله عز وجل وأن منكم إلا واردها يعني جهنم. كان على ربك حتما مقضيا يعني وعد أننا سنرد جهنم. ثم ننجي الذين اتقوا يقول عبد الله بن رواحة فكنا موعودين بالورود إلى جهنم لكن لا ندري هل سنخرج منها ونصدر منها أم لا؟ فبكى عبد الله بن رواحة فقال الناس له وللقادة أرجعكم الله سالمين غانمين منتصرين. فقال عبد الله أما أنا لا أرجو هذا.</p><p>قالوا وما ترجو؟ فأنشد شعرًا قال لهم لكنني أسأل الله مغفرة وضربة ذات فرع تقذف الزبدا يعني أنا أرجو من الله ضربة أموت فيها أراد الشهادة ما أراد النصر. أو طعنة بيدي حران مجهزة بحربة تنفذ الأحشاء والكبدا حتى يقال إذا مروا على جدثي أرشده الله من غاز وقد رشدا. هكذا ودعهم عبد الله بن رواحة قال أنا ما أريد أن ارجع بغنيمة أو ارجع بأي شيء آخر إنما أردت أن يتقطع جسدي، تتقطع أحشائي، أن أضرب ضربات حتى يرى الناس جثتي وقد مزقت كل هذا في سبيل من؟ في سبيل الله عز وجل.</p><p>تجهز الجيش الذي سيذهب لأول مرة لمواجهة أعظم قوة في ذلك الزمان إنها الروم وما أدراك ما الروم. ذهب الجيش وودعهم النبي ومشى معهم حتى ثنية الوداع وودعهم الناس.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:41 – 18:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s06.mp3" data-label="٦" data-range="15:41–18:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">توديع رجل ذاهب في الغالب أنه لن يعود.…</h3>
+  <p>توديع رجل ذاهب في الغالب أنه لن يعود. فساروا يريدون مؤتة. فقال لهم النبي وهم خارجون قال لا تقتلوا وليدًا، ولا امرأة، ولا شيخًا كبيرًا، ولا عابدًا في صومعة، ولا تقطعوا شجرة ولا نخلة ولا تهدموا جدارًا. وصاهم النبي بأدب القتال في سبيل الله وأتوا إلى حيث قتل الحارث ابن عمير فادعوهم إلى الإسلام فإن أسلموا وإلا فاغزو في سبيل الله. وانطلق جيش المسلمين بقيادة زيد بن حارثة حب النبي ﷺ باتجاه الشام.</p><p>حتى وصلوا مدينة تسمى معان. فعسكر المسلمون وأرسلوا استخباراتهم يستطلعون جيش الروم. فإذا بالروم يخرجون بـ١٠٠ ألف مقاتل. ثم يجتمع عليهم من المدن والقرى المجاورة ١٠٠ ألف أخرى. فصاروا ٢٠٠ ألف. وصل الخبر للمسلمين. ٣٠٠٠ سيقاتلون ٢٠٠ ألف. لم يكونوا يتوقعون هذا العدد. أنهم بوغتوا الآن. فتجمع المسلمون يتشاورون ماذا نفعل وماذا نصنع. إنه لا مجال للمقارنة. ثلاثة أمام ٢٠٠. ماذا سنفعل؟ قال بعضهم نتراجع.</p><p>قال بعضهم نرسل إلى النبي كتابًا نسأله ماذا نفعل وماذا نصنع. وهنا تكلم عبد الله بن رواحة قال يا قوم ليس الذي تكرهون إلا الذي تطلبون إنها الشهادة. لا نقاتلهم بكثرة عدد. ولا عتاد. إنما نقاتلهم بهذا الدين الذي أكرمنا الله عز وجل به. أيها القوم أما النصر وأما الشهادة. سيروا على بركة الله عز وجل. فاقتنع الناس بكلام عبد الله بن رواحة. وتقدم جيش المسلمين الذي قوامه ٣٠٠٠. فنزل في مؤتة. عسكر المسلمون في منطقة تسمى مؤتة.</p><p>وتقدم جيش الروم. سار نحوهم بـ٢٠٠ ألف مقاتل. يدكون الأرض دكًا. أما المسلمون فهم ٣٠٠٠ قد عسكروا. ٣٠٠٠ أمام ٢٠٠ ألف. كالبحر الهائج يسير في الأرض يدكون الأرض بسلاحهم وعتادهم. لما تواجه الفريقان هذه النقطة أمام البحر لكن هذه القلة قلة مؤمنة صابرة محتسبة. الآن سيبدأ القتال. الآن سيلتحم الفريقان.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">18:59 – 21:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s07.mp3" data-label="٧" data-range="18:59–21:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">الآن سيتقدم ١٠٠ ألف مقاتل ليقاتلوا قلة مؤمنة…</h3>
+  <p>الآن سيتقدم ١٠٠ ألف مقاتل ليقاتلوا قلة مؤمنة لا تتجاوز ٣٠٠٠ بدأت المعركة وانطلق الفريقان وإذا بالمؤمنين يقاتلون بكل ضراوة وشراسة يتقدمهم زيد بن حارثة حاملًا اللواء قائد المعركة يكبر الله أكبر شدوا أيها الناس انطلق حب النبي قائد المعركة والروم قد أحاطوا بهم إحاطة فقاتل زيد بن حارثة قتالًا شرسًا حتى خر على الأرض صريعًا قائد المسلمين أول من قتل في المعركة ثم استلم الراية جعفر الطيار ابن عم النبي ﷺ جعفر بن أبي طالب حمل الراية فتقدم يقاتل في سبيل الله عز وجل وإذا به تقطع يمينه نزل من على فرسه الشقراء فعقرها وتقدم في المعركة قطعت لم يتراجع ولم ينسحب والمؤمنون يكبرون ويهللون ويشد بعضهم على أيدي بعض فحمل الراية بيده اليسرى وقاتل ويده اليمنى مقطوعة ولم يبال بهذا دمه ينزف أعضاؤه تتقطع الرماح تتساقط عليه والنبال تتوجه إليه يستقبلها بصدره فقطعت يده اليسرى راية المسلمين لا تسقط الآن لقد انحنى على الراية وجلس على الأرض ومسك الراية بعضديه ولا تسقط راية المسلمين والرماح تتساقط عليه والنبال تتوجه إليه لكنه رجل ازدادت الرماح وازدادت النبال حتى سقط على الأرض وقتل جعفر قال النبي رأيته يطير في الجنة بجناحين من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا سقط جعفر أيها الناس أين عبد الله بن رواحة القائد الثالث أخذ الراية عبد الله لكنه تردد في البداية لما رأى جيوش الروم فقال لنفسه أقسمت يا نفس لتنزلن لتنزلن أو لتكرهن ما لي أراك تكرهين الجنة قد أجلب الناس وشدوا الرنة يا نفس إن لم تقتلي تموتي هذا حمام الموت قد صليتي إن تفعلي فعلهما أي القائدان هديتي فإذا بعبد الله يقول الله أكبر أيها الناس</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:59 – 25:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s08.mp3" data-label="٨" data-range="21:59–25:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">انطلق في المعركة فقاتل حتى قتل. قتل الثلاثة…</h3>
+  <p>انطلق في المعركة فقاتل حتى قتل. قتل الثلاثة القادة الذين سماهم النبي ﷺ. قتل حبه زيد بن حارثة، قتل جعفر، قتل عبد الله، فالقادة في المقدمة ولم يسم النبي بعدهم أي قائد آخر. وتستمر المعركة بلا قائد للمسلمين. القتال شرس وقوة الروم تفوق بكثير قوة المسلمين. ومع هذا ألم يهن المؤمنون يقاتلون في سبيل الله عز وجل ألم يهنوا لما أصابهم في سبيل الله وما ضعفوا وما استكانوا أخذ الراية رجل من المسلمين اسمه ثابت ابن أقرم فقال أيها المسلمون أيها المسلمون اصطلحوا على رجل منكم اتفقوا على رجل منكم فقال المسلمون أنت يا ثابت قال لا والله ما أنا بفاعل ما أنا بفاعل فإذا بهم يصيحون خالد بن الوليد خالد بن الوليد سيف من سيوف الله عز وجل، ولأول مرة يقاتل مع المسلمين، فإذا بهم يصطلحون عليه فيأخذ الراية.</p><p>إنه خالد بن الوليد، إنه الرجل العسكري المجرب للحروب، والمسلمون يقاتلون، يقاتلون في سبيل الله فيقتلون ويقتلون. بل إن القتلى من الروم كانوا أكثر بكثير من قتلى المسلمين. خالد بن الوليد أخذ السيف فإذا به يقاتل ويقاتل ويقاتل حتى كسر السيف من يده ثم أخذ سيفًا آخر فأخذ يقاتل حتى كسر السيف أيضا من يده. يقول فكسرت تسعة أسياف في يدي في ذلك اليوم. صبر الصحابة في القتال من أول النهار إلى آخر النهار فلم يهنوا [إنشاد] وما ضعفوا وما استكانوا لم يضعف المؤمنون، يقاتلون في سبيل الله، لجنة عرضها ما وسع الأرض.</p><p>يقول خالد بعد أن كسر تسعة أسياف مسكت صفيحة يمانية فأخذت أقاتلهم بها أقاتلهم بها ادفعهم بها حتى سقط الناس بهذه الصفيحة حتى انتهى النهار وخيم الليل.</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">25:06 – 28:30</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s09.mp3" data-label="٩" data-range="25:06–28:30">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فإذا بالمسلمين ينحازون، والروم ينحازون، وخالد بن الوليد…</h3>
+  <p>فإذا بالمسلمين ينحازون، والروم ينحازون، وخالد بن الوليد لا يدري ما يصنع. ماذا أصنع ب٣٠٠٠ أمام ٢٠٠ ألف من الروم؟ ماذا أفعل معهم؟ فإذا بخالد يعد خطة عسكرية حكيمة ذكية. قال للميمنة كونوا في الميسرة، وللميسرة كونوا في الميمنة، وللمقدمة كونوا في المؤخرة، وللمؤخرة كونوا في المقدمة. وأي خطة هذه يا خالد؟ ليتفاجأ الروم في اليوم الثاني أن الجيش الذي كان يقاتلهم بالأمس ليس هو الجيش الذي يقاتلنا اليوم.</p><p>إنه جيش آخر. إنه مدد جاءهم من المدينة. إن المسلمين يمدون الآن بآلاف مؤلفة. فزع الروم بهذه الخطة. خافوا أن المسلمين يمدون بآلاف مؤلفة. دب في قلوبهم الوهن ١٠٠ ألف. لكنهم لا يقاتلون في سبيل الله. ٣٠٠٠ ثابتون صامدون لأنهم يقاتلون في سبيل الله. وبخطة محكمة بدأ خالد يتراجع، يتراجع، يتراجع والروم يتوقفون. خافوا أن يلحقوا بالمسلمين. ظنوا أن في الأمر مكيدة فهذا جيش آخر. إذا الصحراء مليئة بجيوش للمسلمين.</p><p>المدد يأتيهم وجعلوا لنا مكيدة في الصحراء. إنها خطة عسكرية حكيمة من سيف من سيوف الله عز وجل من خالد بن الوليد. خالد خاف إذا تراجع أن يتبعه الروم فيقتلونهم ويحصدونهم. لكنه لما غير تشكيلة الجيش توقف الروم فرجع خالد وتراجع وتراجعت الروم ب٢٠٠ ألف مقاتل تراجعوا إلى أماكنهم وتراجع خالد بن الوليد حتى كرّ خالد بن الوليد بالجيش منتصرًا بأن لم يقتل، منتصرًا بأن لم يحصد. ورجع خالد بن الوليد بجيش من جيوش الله برجال قاتلوا في سبيل الله.</p><p>قاتلوا من أول النهار إلى آخر النهار إلى آخر النهار ولم يضعفوا ولم يهنوا ووصل خالد بن الوليد بجيش إسلامي عظيم مات قادته الثلاثة كلهم إلى المدينة فاستقبلهم النبي ﷺ.</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">28:30 – 31:37</div>
+    <button class="seg-play" type="button" data-src="audio/ep24/s10.mp3" data-label="١٠" data-range="28:30–31:37">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما علم النبي ﷺ بمقتل جعفر وقد كان…</h3>
+  <p>لما علم النبي ﷺ بمقتل جعفر وقد كان يحب جعفر حبًا عظيمًا ذهب إلى آل جعفر فنادى أولاده عنده وشمهم ﷺ واحتضنهم وقبلهم فرأت أمهم ما يصنع رسول الله ﷺ قالت يا رسول الله كأنك علمت من جعفر وأصحابه أمرًا قال نعم لقد أصيبوا فبكت زوجة جعفر فقال لها النبي تخافين عليهم العيلة فإني وليهم تكفل النبي ﷺ بهم ثم بشر زوجته بأنه رأى جعفر يطير بجناحين في الجنة ومن هنا سمي جعفر الطيار حزن النبي حزنًا فلما خرج من آل جعفر قال للناس اصنعوا لآل جعفر طعامًا فقد أتاهم ما يشغلهم فقد أتاهم ما يشغلهم أصيب زيد وكان يحبه النبي أصيب جعفر وكان يحبه النبي وعبد الله بن رواحة وكذلك كان يحبه النبي ﷺ لقد عاد الصحابة وواجهوا أعظم دولة في ذلك التاريخ من كان يظن من العرب أن أحدًا يستطيع أن يتجرأ على دولة الروم ٣٠٠٠ واجهوا ٢٠٠ ألف وكان عدد القتلى من المسلمين أقل من عدد القتلى من الروم النصارى ولهذا سماهم النبي كرارا نعم مات من مات وقتل من قتل ولكن ولا تحسبن الذين قتلوا في سبيل الله أمواتًا بل أحياء عند ربهم يرزقون وهكذا طويت صفحة وجرحت كرامة الروم وعلم الناس أن الجيش الإسلامي اليوم يتحدى أكبر الدول وأعظم القوى بل بشر النبي أصحابه بعد هذا بفتح بيت المقدس وبشرهم بفتح القسطنطينية وفتح رومية التي تسمى اليوم روما حتى سئل أيهما يفتح أولًا القسطنطينية أو رومية قال بل القسطنطينية وفعلًا فتحت وبشرهم بفتح روما وهكذا رفع النبي معنوياته مع أنهم جرح منهم من جرح وأصيب منهم من أصيب لكن المسلمين ليس لهم إلا احدى الحسنيين</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الرابعة والعشرون: عمرة القضاء ومعركة مؤتة»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch23.html"><div class="sira-num">٢٣</div><div><b>الحلقة السابقة: فتح خيبر</b><small>٣٢:٤٧ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

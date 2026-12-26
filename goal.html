@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>هدفي وخطتي — الماهر</title>
+<meta name="description" content="حدد هدفك في الحفظ — آيات أو أرباع أو أجزاء، أسبوعيًا أو شهريًا — والموقع يوزّعه على أيامك ويكرمك بوسام عند الإتمام.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/goal.css">
+<link rel="stylesheet" href="/assets/card.css">
+<link rel="stylesheet" href="/assets/check.css">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="gl">
+  <div class="gl-head">
+    <div><h1 class="gl-title">هدفي وخطتي</h1><p class="gl-sub">هدفك مقسوم على أيام — كل يوم وقفته الصغيرة.</p></div>
+    <span class="gl-streak" id="streak" hidden></span>
+  </div>
+  <div class="orn"><i></i><b></b><i></i></div>
+  <section id="hero"></section>
+  <section id="newgoal" style="display:none">
+    <div class="card" id="createcard">
+      <h3>هدف جديد</h3>
+      <div class="row mt" style="flex-wrap:wrap;gap:12px">
+        <label class="badge" style="cursor:pointer"><input type="radio" name="g-period" value="week" checked> أسبوعي (٧ أيام)</label>
+        <label class="badge" style="cursor:pointer"><input type="radio" name="g-period" value="month"> شهري (٣٠ يومًا)</label>
+      </div>
+      <div class="row mt" style="flex-wrap:wrap;gap:12px">
+        <label>المقدار<br><input type="number" id="g-amount" min="1" value="10" style="width:90px"></label>
+        <label>الوحدة<br><select id="g-unit" style="min-width:130px">
+          <option value="ayah">آيات</option>
+          <option value="rub">أرباع (ربع الحزب)</option>
+          <option value="juz">أجزاء</option>
+        </select></label>
+        <label>أيام الحفظ في الأسبوع<br><select id="g-dpw" style="min-width:90px"></select></label>
+      </div>
+      <div class="row mt" style="flex-wrap:wrap;gap:12px" id="g-startrow"></div>
+      <p class="muted" id="g-preview" style="font-size:.9rem"></p>
+      <button class="btn btn-gold mt" id="g-create">أنشئ خطتي</button>
+      <span id="g-msg"></span>
+    </div>
+
+    
+  </section>
+  <section id="mapwrap"></section>
+  <section id="todaywrap"></section>
+  <section id="achwrap"></section>
+  <section id="nextwrap"></section>
+  <p class="demo-note" id="demonote" hidden></p>
+</main>
+<div id="ftr"></div>
+
+<div class="sheet-bd" id="sheetbd" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT">
+    <div class="handle"></div>
+    <h3 id="sheetT">اكتب اسمك على الكارت</h3>
+    <p>الاسم بس — مفيش أي بيانات تانية، وكله بيتحفظ على جهازك.</p>
+    <div class="prevwrap" id="prevwrap"></div>
+    <input id="childName" type="text" maxlength="24" autocomplete="off" dir="rtl" placeholder="الاسم" autofocus>
+    <div class="row2"><button class="gl-btn gold" id="dlBtn" disabled>حمّل الكارت</button><button class="gl-btn ghost" id="cancelBtn">إلغاء</button></div>
+    <p id="sheetMsg" style="margin-top:10px"></p>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<div id="cardStage"></div>
+<script src="/assets/core.js"></script>
+<script src="/assets/goals.js"></script>
+<script src="/assets/card.js"></script>
+<script src="/assets/check.js"></script>
+<script src="/assets/html2canvas.min.js"></script>
+<script src="/assets/cardcanvas.js"></script>
+<script src="/assets/goal.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السابعة عشرة: غزوة أحد | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-4">السيرة النبوية</a><span>›</span><span>الحلقة السابعة عشرة</span></div>
+<h1 class="sira-h1">غزوة أحد</h1>
+<div class="sira-meta"><span>الحلقة السابعة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٤:٣١ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الرابع: بدر وأحد والأحزاب</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep17/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s01.mp3" data-label="١" data-range="0:00–3:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">التقى الجيشان وتدان الفريقان في أحد. الكل منهم…</h3>
+  <p>التقى الجيشان وتدان الفريقان في أحد. الكل منهم ينظر إلى الآخر. ٣٠٠٠ مشرك أمام ٧٠٠ مؤمن. المؤمنون يقاتلون في سبيل الله وأولئك يقاتلون في سبيل الطاغوت. بدات المعركة خرج أحد المشركين اسمه طلحة ابن أبي طلحة خرج ينادي من يبارز؟ وكان طلحة قويا مبارزا شجاعا بطلا يعرفه الناس، فقام إليه الزبير بن العوام رضي الله عنه قال أنا لك يا عدو الله. فتبارز الاثنان مبارزة خطيرة حامية، لكن الزبير كان مستعينا بربه فصرعه على الأرض ووضع السيف عليه حتى اخترقه.</p><p>فكبر النبي ﷺ. هذه بداية المعركة، الله أكبر، فكبر المسلمون، الله أكبر، قال النبي أن لكل نبي حواري، وحواري الزبير بن العوام، ثم قام المسلمون والتحم الصفان، شعار المسلمين بعد التكبير، الله أكبر، الله أكبر، يوم يلتحم جيش المؤمنين مع جيش الكافرين. أما الكفار فإذا بهم يحملون الراية ستة من بيت واحد، كلما حمل الراية احدهم صرع في الأرض، ثم حملها الآخر فصرع، ستة من بيت واحد، ثم حمل راية الكافرين كلهم عشرة من بني عبد الدار، كلما حمل الراية رجل صرع على الأرض، وقد كان المؤمنون يقاتلون قتالا لا يبالون بهذه الدنيا.</p><p>إن الله اشترى من المؤمنين أنفسهم وأموالهم بأن لهم الجنة، يقاتلون في سبيل الله فيقتلون ويقتلون. أما أبو دجانة الذي أخذ سيف رسول الله ﷺ وقد ربط عصابة الموت الحمراء على رأسه، أخذ يقاتل، يقول الصحابة راينا قتاله عرفنا أنه يستحق السيف في ذلك اليوم، يضرب هذا ويقتل هذا ويصرع هذا، يقول أبو دجانة عن نفسه فرأيت فارسا ملثما يحمي نساء المشركين، يقول فذهبت إليه وتوجهت إليه، يقول فلما وصلت عنده ورفعت السيف على رأسه ولول، يقول فلما كشفت اللثام</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:04 – 6:25</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s02.mp3" data-label="٢" data-range="3:04–6:25">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">عرفت أنها امرأة ولم يكن رجلا، كانت هند…</h3>
+  <p>عرفت أنها امرأة ولم يكن رجلا، كانت هند بنت عتبة، يقول أكرمت سيف رسول الله أن أقتل به امرأة في تلك المعركة مع أنها تقاتل، وتركها ثم ذهب يقول الزبير أنا قريب لرسول الله ما أعطاني السيف، أعطاه لأبي دجانة، يقول فلما رأيت أبا دجانة كيف يقاتل القوم علمت أنه يستحق هذا السيف، وكان في المسلمين بطل يخوض غمار في المعركة كالأسد، يسير بينهم لا يبالي بمن يواجهه، كلما رأى فارسا من المشركين صرعه، كلما رأى مقاتلا من أعداء الله سفك دمه، من؟ إنه أسد الله، إنه أسد رسوله، إنه حمزة بن عبد المطلب يقاتل في سبيل الله.</p><p>قتال الأبطال، ها هو المؤمنون إذا تواجهوا مع المشركين في المعركة الواحد منهم أمام أضعاف من المشركين. [إنشاد] اشتدت المعركة وحمي الوطيس. عباد الرحمن يقاتلون أولياء الشيطان. ها هو حمزة بن عبد المطلب يقاتل قتالا شرسا. تبعه أحد المشركين لم يأت للقتال إنما أتى لقتله وحشي بن حرب. كان ثمن قتله لحمزة بن عبد المطلب أن يعتق من رقه. يقول فجهزت حربتي وكان راميا للحراب.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:25 – 9:38</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s03.mp3" data-label="٣" data-range="6:25–9:38">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">جاء من الحبشة يقول اتحين فرصة ليقتل حمزة،…</h3>
+  <p>جاء من الحبشة يقول اتحين فرصة ليقتل حمزة، رأيته كالجمل الاورق في المعركة، لا يقوم إليه أحد من المشركين إلا صرعه، يقول اختبئ وراء الحجر، اختبئ وراء الشجر، انتظر فرصة، يقول حتى رأيت فرصة والغدر لا حيلة له، يقول فاخذت حربتي فرميتها فانفذتها في احشاء حمزة بن عبد المطلب، اسد الله واسد رسوله، يقول فقام إلى ينؤ يريد أن يصل إلى لكنه غلب وسقط على الأرض، فلما علمت أنه مات اخذت حربتي وهربت من المعركة، لم اكن أريد إلا قتل حمزة، انتشر بين المسلمين خبر مقتل اسد الله واسد رسوله، لكن مع هذا كانوا يقاتلون لانهم انما يقاتلون لاجل الله عز وجل، ها هو أبو بكر، هذا عمر، وهذا علي، وهذا سعد، وهذا طلحة، وهذا الزبير، وهذا مصعب، الكل يقاتل قتالا كالأسود في المعركة، لا يهابون إلا الله عز وجل، يبحثون عن الموت والموت يفر منهم، ها هم أبطال الرحمن، منهم رجل اسمه حنظلة، حنظلة كانت معركة أحد ليلة عرسه، فلما سمع بالقتال ومنادي الجهاد يا خيل الله اركبي، أسرع راكضا إلى المعركة ولم يغتسل من جنابة، اخترق الصفوف حتى وصل إلى أبي سفيان قائد قوات المشركين، أسرع إليه فرفع السيف ليقتله، فلما أراد أن يقتله قتل غدرا من وراء ظهره، استشهد حنظلة فراه النبي بين السماء والأرض تغسله الملائكة، فسمي من ذلك اليوم حنظلة الغسيل، ها هي المعركة، ها هي دماء المسلمين المشركين تسيل على الأرض، ها هم المسلمون يقتلونهم واحدا بعد الآخر، ها هي راية المشركين سقطت على الأرض لا تجد من يحملها، خالد بن الوليد يحاول أن يخترق الصفوف فلم يستطع، فالرماة كانوا قد حموا ظهر المسلمين حماية، لم يستطع لا خالد ولا كتيبة من كتائب المشركين أن تخترق ظهر المسلمين، فالرماة كانوا يحمون المسلمين حماية، ها هم المشركون يفرون من المعركة يخلفون وراءهم ما يخلفون والمسلمون يجمعون غنائمهم، يجمعون غنائمهم، راى هذه الحال وهذه الصورة، الرماة على جبل الرماة لما راوا هذه الحال قالوا الغنيمة الغنيمة الغنيمة الغنيمة وأخذوا ينزلون وقائدهم عبد الله بن جبير، يقول يا عباد الله اثبتوا، يا أيها الناس اثبتوا واسمعوا كلام رسول الله وهم ينزلون وما بقي مع عبد الله إلا قلة قليلة.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:38 – 12:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s04.mp3" data-label="٤" data-range="9:38–12:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">حتى إذا فشلتم وتنازعتم في الأمر وعصيتم من…</h3>
+  <p>حتى إذا فشلتم وتنازعتم في الأمر وعصيتم من بعد ما أراكم ما تحبون. راى هذا المنظر خالد بن الوليد مع كتيبته، راى ظهر المسلمين قد انكشف، فإذا به يلف من وراء الجبال ليرجع إلى ظهر المسلمين الذي انكشف ولم يبقى إلا عبد الله بن جبير وثله قليله من المؤمنين. جاء خالد وقتل المؤمنون جميعا، من الذي نزل؟ يا ليتهم ما نزلوا. منكم من يريد الدنيا نزلوا ومنكم من يريد الآخرة ثبتوا، لكنهم استشهدوا وقتلوا.</p><p>خالد بن الوليد استغل هذه الفرصة فاخترق ظهر المسلمين والمسلمين قد وضعوا أسلحتهم والمشركون قد فروا، ها هم يجمعون الغنائم والكل قد اطمأن بالنصر، لكن فجأة يخترق الصفوف خالد بن الوليد ويكشف ظهر المسلمين وتدخل فرسانه إلى ساحة المعركة يبحثون عمن؟ يبحثون عن رسول الله ﷺ. دخلت كتيبة خالد معه فرسان المشركين والنبي ﷺ في بضع من أصحابه أما أكثرهم فهم منشغلون عنه بعيدون. انتبه النبي ﷺ لاختراق المشركين لصفوف المؤمنين وهم على غفلة فإذا به ينادي أصحابه من بعيد يا عباد الله يا عباد الله هلموا إلى فسمعه خالد وسمع المشركون صوت رسول الله فعرفوا أنه في هذا الاتجاه فاسرعوا إليه يريدون قتله وليس عنده إلا سبعة من الأنصار واثنان من المهاجرين.</p><p>فلما اقترب المشركون بفرسانهم وسلاحهم وعددهم الكبير قال النبي ﷺ لأصحابه من يردهم عنا وله الجنة؟ من يردهم عنا وهو رفيقي في الجنة؟ فإذا بأحد الأنصار يقوم فيقاتل يردهم حتى قتل والثاني يردهم حتى قتل والثالث والرابع حتى مات السبعة جميعهم والنبي عن يمينه سعد بن أبي وقاص وعن يساره طلحة بن عبيد الله ومن مثل طلحة في ذلك اليوم؟ فإذا بالنبي ينفر النبال لسعد بن أبي وقاص</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:55 – 16:33</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s05.mp3" data-label="٥" data-range="12:55–16:33">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقول له ارم فداك أبي وامي، ارم فداك…</h3>
+  <p>يقول له ارم فداك أبي وامي، ارم فداك أبي وامي، وما جمع النبي اباه وأمة إلا لسعد بن أبي وقاص رضي الله عنه، وإذا بالمشركين يصلون إلى رسول الله ويرمونه بالحجارة وبالسهام والنبال، فجرح وجهه ﷺ وجبينه وسال الدم وكسرت رباعيته، ووصل إليه رجل من المشركين ابن قمئة على فرسه، فلما وصل للنبي اصاب درعه، فدخلت حلقتان من المغفر في وجنتي رسول الله، فلما نظر النبي إليه قال قمئك الله، قمئك الله، ثم مسح النبي الدم عن وجهه وهو ينظر إلى القوم فيقول كيف يفلح قوم شجوا وجه نبيهم، كيف يفلح قوم شجوا وجه نبيهم، فأنزل الله ليس لك من الأمر شيء أو يتوب عليهم أو يعذبهم فإنهم ظالمون، فقال النبي اللهم اغفر لقومي فانهم لا يعلمون، اللهم اغفر لقومي فانهم لا يعلمون، كادوا أن يصلوا إلى رسول الله ﷺ، اجتمع حوله مجموعة أخرى من الأنصار، فقال النبي ﷺ من للقوم؟ فقال طلحة أنا، قال لا أجلس يا طلحة فأسرع أحد الأنصار يصدهم ويردهم حتى يأتي باقي الصحابة إلى رسول الله، وقتل هذا الانصاري، ثم الثاني فقتل حتى قتل العشرة كلهم، فإذا بطلحة يقول لم يبق إلا طلحة، قال أنا لهم يا رسول الله، قال الآن يا طلحة، الآن يا طلحة، فإذا بطلحة يرد المشركين عن رسول الله، يضرب هذا ويمنع هذا ويطعن ويضرب ويجرح جرحا شديدا حتى قطعت اصابع طلحة رضي الله عنه، فقال حس أي كلمة ألم، قال النبي له لو قلت بسم الله لرفعتك الملائكة والناس ينظرون، لرفعتك الملائكة والناس ينظرون، من المؤمنين رجال صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا، يقاتلون عن رسول الله ﷺ، أما طلحة فقد شلت يده في ذلك اليوم أكثر من ٣٠ ضربة في جسمه وهو صابر يقاوم ويقاتل دون رسول الله ﷺ، ولما راى الصحابة من بعيد هذه الثلة المؤمنة تتساقط واحدا تلو الآخر تذود عن رسول الله والصحابة قد أذهلهم دخول خالد وكتيبة المشركين اسرعوا راكضين إلى رسول الله، نفديك بابائنا وامهاتنا يا رسول الله، اختلطت الصفوف لا يدري احدهم أين أصحابه من أعدائه</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:33 – 19:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s06.mp3" data-label="٦" data-range="16:33–19:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وإذا بالصفوف تتشابك، وإذا بالمشركين يقتلون في المسلمين…</h3>
+  <p>وإذا بالصفوف تتشابك، وإذا بالمشركين يقتلون في المسلمين شر قتلة، وكادوا أن يصلوا إلى رسول الله، لولا أن ثلة مؤمنة كانت ولا تزال تحمي رسول الله ﷺ. [إنشاد] اشتدت المعركة حول رسول الله ﷺ. كل المشركين يريدون الوصول إليه لقتله، فإنهم يعرفون ما معنى قتل محمد ﷺ والنبي حوله قلة قليلة من المؤمنين يدفعون عنه وهو يسير إذ سقط في حفرة ﷺ وإذا بالإمام علي يأخذ بيده فيخرجه وطلحة يحتضنه والدم ينزف من رسول الله ﷺ رآه على هذه الحال أبو عبيدة ابن الجراح حلقتان في وجنته لم يخرجهما ﷺ فإذا بأبي عبيدة يخرج الحلقتين بأسنانه حتى سقط بعض أسنانه وكان يفتخر بهذا طوال عمره، الدم ينزف ويسيل والصحابة حول رسول الله يتجمعون، أبو طلحة وصل إلى رسول الله وكان راميا ماهرا فكان النبي ينثر النبل له وهو يرمي عن رسول الله ﷺ وكان النبي يرفع رأسه لينظر ماذا يصنع أبو طلحة فكان يضع صدره أمام رسول الله وعنقه أمام رسول الله وهو يقول نحري دون نحرك يا رسول الله.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:53 – 23:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s07.mp3" data-label="٧" data-range="19:53–23:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يريدون نحرك يا رسول الله، لا تشرف إلى…</h3>
+  <p>يريدون نحرك يا رسول الله، لا تشرف إلى أن ترفع راسك حتى لا يصيبك القوم، رآه أبو دجانة من بعيد والنبال تتطاير على رسول الله، فركض أبو دجانة وأسرع إلى رسول الله ﷺ، ووضع جسده أمام النبي والنبال تتساقط على ظهر أبي دجانة، النبال تلو النبال ولا يتحرك أبو دجانة أبدا، كل هذا حبا في رسول الله ودفاعا عن رسول الله ﷺ، حتى أم عمارة لما رات هذا الأمر حصل والمسلمون قد تزعزعوا والمشركون وصلوا إلى رسول الله، قامت امراة تقاتل مع المسلمين لما رات ما اصاب المسلمين، أما مصعب بن عمير وما ادراك ما مصعب بن عمير، فقد كان يحمل اللواء ووصل إليه المشركون فإذا بالنبال تتقاطر عليه والسهام والرماح كلها تصيبه أكثر من ٨٠ ضربة على مصعب بن عمير فقطعوا يده اليمنى فمسك اللواء بيده اليسرى ثم قطعوا يده اليسرى ثم احتضن اللواء بصدره والرماح تتكسر على من؟ على مصعب بن عمير ذلك الشاب المترف ذلك المنعم في مكة، أما الآن فأن جسده يتقطع من اجل من؟ من اجل رسول الله، من اجل هذا الدين، فما وهنوا لما أصابهم في سبيل الله وما ضعفوا وما استكانوا، كان الواحد منهم يقاتل وهو يعلم أنه ميت لا محالة، يتجمع المسلمون حول رسول الله اختلطت الصفوف لا يدري احدهم من المسلم ومن المشرك، بل أن حذيفة بن اليمان راى اباه من بعيد قد تجمع المسلمون عليه يريدون قتله، فقال حذيفة أنه أبي أنه أبي لكنه لم يدرك اباه ظنه المسلمون أنه من المشركين فقتلوه مع المشركين، قال غفر الله لكم أنه أبي، حتى بعض المسلمين مات بسبب بعض المسلمين لأن الصفوف اختلطت احدهم لا يدري أين يذهب لا يعرفون أين رسول الله ﷺ، خباه بعض المسلمين يحمونه أما بقية المسلمين لا يدرون، فصاح الشيطان بينهم في ذلك الوقت أن محمدا قد قتل أن محمدا قد قتل، وظنه ابن قميئة لما قتل مصعب أنه رسول الله، فصاح قتلت محمدا قتلت محمدا فإذا بالنفوس تنهار.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">23:00 – 26:20</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s08.mp3" data-label="٨" data-range="23:00–26:20">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وإذا بالهمم تتضاعف وتضعف، وإذا بالخور يصيب بعض…</h3>
+  <p>وإذا بالهمم تتضاعف وتضعف، وإذا بالخور يصيب بعض المسلمين، مات رسول الله، فقعد بعضهم وجلس بعضهم يبكي، واعتزل بعضهم أن حبيبه قد مات، فإذا بأنس بن النضر يرى المسلمين يتراجعون، يقول لهم ماذا تفعلون؟ قالوا مات رسول الله، قال وما تصنعون بالحياة بعد رسول الله؟ وما تصنعون بالحياة بعد رسول الله؟ فأخذ سيفه ورمى كل شيء وتقدم إلى صفوف المشركين، فرأى سعد بن معاذ، قال يا سعد ما أجلسك؟ قال مات رسول الله يا أنس، مات رسول الله، قال وما نصنع بالحياة بعد رسول الله؟ يا سعد واه لريح الجنة، واه لريح الجنة، إني أشمها، إني أجدها دون أحد، فرفع السيف وتقدم إلى صفوف المشركين، يضرب ويتقدم، يجرح ويتقدم، يلكم ويتقدم حتى سقط على الأرض صريعا، يا حبذا الجنة واقترابها، طيبة وبارد شرابها، هكذا بايع الصحابة رسول الله على الموت في سبيل الله، أحد الأنصار وهو يقتل يقول لمن حوله، يقول إن كان محمد إن كان رسول الله قد مات فقد بلغ، فقوموا موتوا على ما مات عليه، فقوموا فموتوا على ما مات عليه، يقاتلون في سبيل الله فيقتلون ويقتلون، وصل رجل من المشركين اسمه أبي بن خلف، علم أن رسول الله لم يمت، فإذا به يصل إلى الزمرة التي تحمي رسول الله، قال أين محمد؟ لا نجوت إن نجا، لا نجوت إن نجا، وهم يعلمون أنه مجروح، فقال الصحابة نقوم إليه يا رسول الله، قال لا، فأخذ النبي رمحا وهو مجروح، فذهب إليه فرماه بالرمح فأصاب عنقه، فجرح وأخذ يصرخ ويذهب إلى قومه يقول قتلني محمد، قتلني محمد، قتلني محمد، فإذا به يموت بعد سويعات، ولما انحاز كل صف إلى فريقه، وذهب المسلمون منهم من احتمى بالجبل ومنهم مع رسول الله ومنهم من اعتزل ومنهم من قتل، أخذ هذا المشركون يشوهون الجثث، حتى جاءت هند بنت عتبة إلى جثة حمزة بن عبد المطلب، تلوك كبده وتقطع أذنه وتجدع أنفه وتشوه جثته، كل هذا حقدا على رسول الله وعلى الإسلام والمسلمين.</p><p>انحاز المسلمون إلى رسول الله ﷺ يحمونه من المشركين، وظن المشركون أنهم</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">26:20 – 29:51</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s09.mp3" data-label="٩" data-range="26:20–29:51">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قد انتصروا وقد قتلوا محمدا ﷺ. النبي بين…</h3>
+  <p>قد انتصروا وقد قتلوا محمدا ﷺ. النبي بين أصحابه معه الأمام علي يصب الماء عليه وفاطمة تغسل الدم عن وجهه ﷺ حتى رات فاطمة أن الدم يزيد ويزيد فاخذت قطعة من حصير فاحرقتها ثم فتتها ووضعتها على الدم حتى توقف. هكذا كان يرعى النبي ﷺ. فقام أبو سفيان في جيش المشركين فإذا به يسال يريد أن يتثبت فقال افيكم محمد؟ فلم يجبه أحد من المسلمين. ثم قال افيكم ابن أبي قحافة يعني ابا بكر؟ فلم يجبه أحد من المسلمين.</p><p>ثم قال افيكم عمر؟ فإذا بهم لم يجبهم أحد من المسلمين. ثم قام عمر فقال لابي سفيان قائد الشرك قال له قد ابقى الله لك ما يسوءك يا ابا سفيان قد ابقى الله لك ما يسوءك. ثم قال أبو سفيان بكل عز وغرور قال اعل هبل. فقال النبي لأصحابه إلا تجيبوه؟ قالوا ما نقول يا رسول الله؟ قال قولوا له الله اعلى واجل. فقال الصحابة الله اعلى واجل. ثم قال أبو سفيان لنا العزى ولا عزى لكم. قال اجيبوه. قالوا ما نقول يا رسول الله؟ قال قولوا الله مولانا ولا مولى لكم.</p><p>إذا عندكم العزى نحن عندنا رب العالمين. ثم قال أبو سفيان يوم بيوم بدر. فقال عمر له لا سواء قتلانا في الجنة وقتلاكم في النار لا سواء بيننا وبينكم. ثم قال أبو سفيان وقد نادى عمر اخرج لي يا عمر. فقال النبي لعمر بن الخطاب اخرج إليه يا عمر. فخرج عمر إلى أبي سفيان قال ما تريد؟ قال انشدك الله يا عمر انشدك الله امحمد حي فيكم؟ قال نعم وهو الآن يسمعك. فقال أبو سفيان أنت اصدق عندي من ابن قميئة ذلك المشرك الذي أظهر تلك الاشاعة.</p><p>ثم قال أبو سفيان موعدكم العام القادم في بدر. فقال النبي لأصحابه قال قولوا له نعم هو بيننا وبينك فالمعركة لم تنتهي في أحد لنصر حاسم من أحد الطرفين فتواعدوا على السنة القادمة. ثم لما انحاز كل طرف إلى معسكره أرسل النبي أصحابه ليتفقدوا قتلى المسلمين. لينظروا من مات ٧٠ رجلا من المسلمين قتل واستشهد في ذلك اليوم. أرسل النبي أصحابه إلى تلك المعركة ارسلهم يسال يسالهم عن سعد بن الربيع. قال لهم ابحثوا عن سعد بن الربيع واقرؤوه مني السلام وقولوا له أن رسول الله يسالك كيف تجدك؟ بحثوا بين القتلى فوجدوا سعد بن الربيع في الرمق الاخير فقالوا له يا سعد أن رسول الله يسالك كيف تجدك؟ كيف أنت؟</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">29:51 – 34:31</div>
+    <button class="seg-play" type="button" data-src="audio/ep17/s10.mp3" data-label="١٠" data-range="29:51–34:31">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فقال ابلغوا رسول الله مني السلام وأخبروه أني…</h3>
+  <p>فقال ابلغوا رسول الله مني السلام وأخبروه أني أجد رائحة الجنة، إني أجد رائحة الجنة، ثم اذهبوا إلى قومي الأنصار وقولوا لهم لا خير فيكم إن يخلص إلى رسول الله وفيكم عين تطرف، لا خير فيكم إن يخلص إلى رسول الله وفيكم عين تطرف، ثم توفي رضي الله عنه من المؤمنين رجال قالوا صدقوا ما عاهدوا الله عليه فمنهم من قضى نحبه ومنهم من ينتظر وما بدلوا تبديلا ووجدوا رجلا اسمه الأصيرم ما نظروا إليه في اللحظات الأخيرة يلفظ أنفاسه الأخيرة قالوا يا أصيرم رجل يدعونه للإسلام فترة طويلة ولم يسلم ما كان يريد الإسلام قالوا جئت حدابا عن قومك، أم أنك ترغب بالإسلام؟ قال والله رغبت بالإسلام، آمنت بالله وبرسوله، ثم مات فقال النبي هو في الجنة ولم يركع لله ركعة، ووجدوا بين القتلى رجلا يهوديا اسمه مخيريق، هم هذا مخيريق رجل يهودي لما رأى القتال قال لقومه اليهود، قال تعلمون أن نصر محمد عليكم حق لابد أن تنصروه، فأخذ سلاحه، قالوا له يا مخيريق إن اليوم السبت قاتلا تقبلكم، وإن أصبت فمالي لمحمد.</p><p>يهودي قاتل مع المسلمين، فلما مات رآه النبي فقال مخيريق خير يهود، مخيريق خير يهود، رأوا القتلى من المسلمين، فلما رأى النبي حمزة دمعت عيناه، مثل جسده، قطع أنفه وأذنه وخرق ومثل به حتى أحشاؤه أخرجت من جسده، يا الله. ثم قال والله لأمثلن بثلاثين منهم فأنزل الرب وإن عاقبتم فعاقبوا بمثل ما عوقبتم به ولئن صبرتم لهو خير للصابرين قال النبي اصبر وترك الأمر لله عز وجل، فجاءت صفية أخت حمزة عمة النبي تبحث عن أخيها، فقال النبي لابنها الزبير بن العوام لا تدع أمك تراه، فإن رأته لتفعلن، قال يا أماه لا تفعلي لا ترينه فقد مثل به، قالت سوف أصبر، فلما رأته صبرت واحتسبت الأجر عند الله، القتلى والجرحى لم يجدوا حتى شيئا يكفنونهم به، حتى أن مصعب بن عمير لم يجدوا شيئا يكفنوه به لو غطوا [إنشاد] عليهم.</p><p>كانت المصيبة أليمة، لكن الرب عز وجل أراد أن يرفع درجاتهم وأن يتخذ منهم شهداء.</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السابعة عشرة: غزوة أحد»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch16.html"><div class="sira-num">١٦</div><div><b>الحلقة السابقة: جلاء يهود بني قينقاع</b><small>٣٥:٠٨ · ١١ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المكتبة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.lib-wrap{padding:22px 16px 54px;max-width:980px}
+.lib-wrap.narrow{max-width:820px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.crumbs a{color:var(--green)}
+.crumbs .sep{color:#b9a880}
+.page-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 6px}
+.page-sub{font-size:.95rem;color:var(--muted);margin:0 0 20px;line-height:1.85}
+.src{font-size:.78rem;line-height:1.9;color:var(--muted);margin:18px 0 0}
+/* ---------- المكتبة ---------- */
+.topics{display:grid;gap:12px}
+.topic{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;color:inherit;text-decoration:none;transition:border-color .15s ease}
+.topic:hover{border-color:var(--gold)}
+.topic-mark{flex:none;width:52px;height:52px;border-radius:12px;background:var(--green-soft);color:var(--green-dark);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;font-weight:800}
+.topic-mark b{font-size:1.12rem}
+.topic-mark span{font-size:.62rem;font-weight:700;color:var(--green);margin-top:2px}
+.topic-body{min-width:0}
+.topic-body b{display:block;font-size:1.1rem;color:var(--ink-strong);margin-bottom:3px}
+.topic-body small{display:block;color:var(--muted);font-size:.83rem;line-height:1.7}
+.topic .go{margin-inline-start:auto;flex:none;color:var(--gold-ink);font-size:.84rem;font-weight:700;white-space:nowrap}
+/* ---------- صفحة السيرة ---------- */
+.sira-shell{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px;align-items:start}
+.babs{position:sticky;top:84px;background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:8px}
+.babs-title{font-size:.78rem;font-weight:800;color:var(--gold-ink);padding:8px 12px 9px}
+.bab{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:right;background:none;border:0;border-inline-start:3px solid transparent;border-radius:10px;padding:10px 11px;cursor:pointer;font:inherit;color:var(--ink2);transition:background .15s ease,border-color .15s ease}
+.bab:hover{background:var(--field)}
+.bab.on{background:var(--field);border-inline-start-color:var(--gold)}
+.bab-n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-top:2px}
+.bab.on .bab-n{background:var(--gold-soft);color:var(--gold-ink)}
+.bab-t{display:block;font-weight:700;color:var(--ink-strong);font-size:.94rem;line-height:1.55}
+.bab small{display:block;color:var(--muted);font-size:.76rem;font-weight:400;margin-top:1px}
+.eps{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.eps[hidden]{display:none}
+.eps-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--field);border-bottom:1px solid var(--card-border)}
+.eps-head h2{font-size:1rem;font-weight:800;color:var(--green-dark);line-height:1.6}
+.eps-head .cnt{flex:none;font-size:.78rem;color:var(--muted)}
+.ep{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--card-border);color:inherit;text-decoration:none;transition:background .15s ease}
+.ep:last-child{border-bottom:0}
+.ep:hover{background:var(--field)}
+.ep-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.86rem}
+.ep-body{min-width:0}
+.ep-body b{display:block;font-size:.97rem;font-weight:700;color:var(--ink-strong);line-height:1.55}
+.ep-body small{display:block;color:var(--muted);font-size:.78rem;margin-top:1px}
+.ep .go{margin-inline-start:auto;flex:none;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+@media(max-width:880px){
+  .sira-shell{grid-template-columns:1fr;gap:14px}
+  .babs{position:static;padding:6px}
+  .babs-title{padding:6px 10px 7px}
+  .bab{padding:9px 10px}
+  .ep{padding:11px 14px}
+  .eps-head{padding:12px 14px}
+}
+@media(max-width:600px){
+  .page-h1{font-size:1.42rem}
+  .page-sub{font-size:.9rem}
+  .topic{padding:14px}
+  .topic-mark{width:46px;height:46px;border-radius:10px}
+  .topic-body b{font-size:1.02rem}
+  .ep .go,.topic .go{display:none}
+  .ep-body b{font-size:.93rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container lib-wrap narrow">
+<div class="crumbs"><a href="https://almaher-quran.pages.dev/">الرئيسية</a><span class="sep">›</span><span>المكتبة</span></div>
+<h1 class="page-h1">المكتبة</h1>
+<p class="page-sub">موضوعات مرتبة، كل موضوع مقسّم أبواب وحلقات.</p>
+<div class="topics">
+  <a class="topic" href="sira.html"><span class="topic-mark"><b>٣٠</b><span>حلقة</span></span><span class="topic-body"><b>السيرة النبوية</b><small>سلسلة الشيخ نبيل العوضي · ٦ أبواب · نص وصوت لكل حلقة</small></span><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+})();
+</script>
+</body>
+</html>

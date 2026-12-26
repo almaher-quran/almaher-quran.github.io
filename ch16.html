@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السادسة عشرة: جلاء يهود بني قينقاع | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-4">السيرة النبوية</a><span>›</span><span>الحلقة السادسة عشرة</span></div>
+<h1 class="sira-h1">جلاء يهود بني قينقاع</h1>
+<div class="sira-meta"><span>الحلقة السادسة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٥:٠٨ دقيقة</span><span>·</span><span>١١ مقاطع</span><span>·</span><span>الباب الرابع: بدر وأحد والأحزاب</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep16/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s01.mp3" data-label="١" data-range="0:00–2:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">جلس صفوان بن امية وعمير بن وهب في…</h3>
+  <p>جلس صفوان بن امية وعمير بن وهب في الحجر عند الكعبة يتذاكران مصابهما في بدر وقتلاهم في القليب فاصابههم الهم والغم فإذا بعمير بن وهب الذي كان له ابن أسير عند رسول الله يقول لصفوان لولا دين علي وعيال اخاف العيلة عليهم، لذهبت إلى محمد فقتلته فقال صفوان أما دينك فعلي أنا اقضيه وأما عيالك مع عيالي أنا اواسيهم فذهب عمير بن وهب إلى بيته وشهد سيفه وسممه وانطلق راكبا إلى مدينة رسول الله ﷺ أسرع قد تجهز لقتل الرسول فلما وصل إلى المدينة دخل عند المسجد المسجد، رآه عمر بن الخطاب، قال هذا عدو الله عمير بن وهب، والله ما جاء إلا شر إلا لشر، فامسكه عمر ودخل إلى النبي يقول عدو الله عمير بن وهب جاء معه سيفه فقال النبي لعمر ادخله يا عمر فاوصى عمر بعض الأنصار أن يكونوا عند رسول الله يحمونه إذا أراد عمير شرا فدخل عمر ماسكا بعمير بن وهب من حمالة سيفه في عنقه، فقال النبي لعمر ارسله يا عمر ارسله يا عمر، اتركه يا عمر فدخل عمير فقال انعم صباحا، فقال النبي قد علمنا الله تحية خيرا منها، السلام تحية أهل الجنة، ثم ساله النبي فقال ماذا تفعل بسيفك يا عمير؟ قال وما تغني عنا سيوفنا وما صنعت لنا في بدر يا محمد</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:55 – 6:35</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s02.mp3" data-label="٢" data-range="2:55–6:35">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم ساله النبي فقال ما الذي جاء بك…</h3>
+  <p>ثم ساله النبي فقال ما الذي جاء بك يا عمير؟ قال جئت من اجل ابني أن تحسن إليه وتجمل فيه. فقال النبي له أو ذاك يعني فقط هذا؟ قال نعم. قال لا بل جلست أنت وصفوان بن امية في الحجر عند الكعبة تتذاكران قتلاكم في بدر والقليب ثم قلت لولا دين علي وعيال لذهبت إلى محمد فقتلته فتحمل ذاك عنك صفوان. فلما سمع الخبر عمير بن وهب قال اشهد انك رسول الله والله ما علم أحد بهذا إلا أنا وصفوان كنا نكذبك بخبر السماء أما الآن فلا اكذبك بشيء اشهد أن لا إله إلا الله وانك رسول الله ثم أمر النبي أصحابه أن يعلموه الدين جاء ليقتل رسول الله ﷺ فأسلم وحسن اسلامه ورجع مع ابنه إلى مكة يدعوهم إلى الله عز وجل.</p><p>جاء ليقتل النبي فرجع يدعو إلى النبي وإلى الإسلام هكذا يمكر الله لنبيه بمن أراد به مكرا. بنو قينقاع أخبث يهود يجاورون النبي ﷺ. لما راوا ما حصل في بدر وكيف نصر الله نبيه زادوا غيظا وحنقا على رسول الله. عندهم رجل اسمه شاس بن قيس رجل كبير بالسن خبيث يحمل الحقد على رسول الله وأصحابه. هذا الرجل أرسل شابا يجلس بين الأنصار وأوصاه أن يذكرهم بحروبهم القديمة وبيوم اسمه يوم بعاث وهكذا طبيعة اليهود تثير الفتن بين المؤمنين وقاعدتهم الشهيرة فرق تسد.</p><p>فإذا بالشاب يجلس بين الأنصار بين الأوس وبين الخزرج يقول شعرا ايام حروبهم ويذكرهم بتلك الأيام فتكلم الأوس وتكلم الخزرج ورد بعضهم على بعض وثارت الحمية. فإذا بهم يتذكرون تلك الأيام فقال أحدهم للآخر إن شئتم أرجعناها جذعة يعني مرة أخرى. فإذا بهم يتواعدون في منطقة وثاو إلى السلاح. الأوس والخزرج نعم الأوس والخزرج فعل من؟ بنو قينقاع. فسمع النبي بهذا انهم يريدون القتال فجاء بينهم قال يا معشر المسلمين أبي دعوى الجاهلية وأنا بين اظهركم؟ أبعد أن من الله عليكم بالإسلام والف بين قلوبكم أبي دعوى الجاهلية؟ هكذا كان يصنع بنو قينقاع قلوبهم الخبيثة تدس بين المؤمنين السم.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:35 – 10:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s03.mp3" data-label="٣" data-range="6:35–10:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما راوا نصر الله عز وجل في بدر…</h3>
+  <p>لما راوا نصر الله عز وجل في بدر قالوا يا محمد لا يغرنك انك قاتلت اغرارا لا يعرفون القتال، لأن قاتلتنا لتعرفن أنا نحن الناس، كانهم يهددون بالقتال. فقال لهم النبي أسلموا قبل أن يصيبكم ما اصابهم وأنزل الرب عز وجل قل للذين كفروا ستغلبون وتحشرون إلى جهنم وبئس المهاد قد كان لكم آية في فئتين التقتا فئة تقاتل في سبيل الله وأخرى كافرة أي في بدر، رايتم ما حصل رايتم كيف ايد الله عز وجل عباده ولكن أنى لبني قينقاع أن يفهموا انظروا ماذا صنعوا أيضا بنو قينقاع يعملون بالاسواق وعندهم سوق شهيره ياتيهم الناس وكانوا يبيعون الذهب والصاغة وكانوا يصنعون السلاح ومعهم ٧٠٠ مقاتل، جاءت امرأة يوم من الأيام تريد أن تشتري من صائغ فارادوا كشف وجهها فابت فحاولوا فرفضت امرأة عفيفه فجاء رجل من خلفها فربط ثيابها فلما قامت كشفت سوءتها فأخذوا يضحكون عليها ويتحرشون بها فقام رجل من المسلمين أخذته الغيرة فضرب الصائغ فقتله فثار اليهود على هذا الرجل فقتلوه مع أنه كان يحمي عرض هذه المرأة فبلغ النبي أو النبي الخبر فنادى أصحابه إلا عهد بيننا وبين بني قينقاع قوم خبثاء لا عهد بيني وبينهم فخلف على المسلمين ابا لبابه وجعل اللواء لحمزه وسار إلى حصونهم فاحتموا بحصونهم أين مقاتلوكم؟ أين رجالكم؟ أين سلاحكم؟ خافوا واختبئوا فحاصرهم النبي ١٥ ليله وقذف الله في قلوبهم الرعب وبعد ١٥ ليله استسلموا لرسول الله لم يستطيعوا أن يقاتلوا ولا يوما واحدا استسلموا كلهم وكتفهم النبي جميعا فلما أراد أن ينزل فيهم الحكم تدخل من؟ عبد الله بن أبي بن سلول قال تريد أن تقتل موالي ٤٠٠ رجل مسلح و٣٠٠ دارع أي بالدروع تقتلهم في غداه واحده؟ قال إني اخشى الدوائر اتركهم لي يا رسول الله، اعف عنهم والنبي يلتفت عنه ويصد وعبد الله بن أبي لتوي أسلم ما مضى عليه شهر حتى قبل النبي شفاعته</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">10:07 – 13:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s04.mp3" data-label="٤" data-range="10:07–13:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">رجاء أن يحسن إسلامه ثم عفا عنهم وأمرهم…</h3>
+  <p>رجاء أن يحسن إسلامه ثم عفا عنهم وأمرهم أن يخرجوا من المدينة فخرجوا جميعا. كعب بن الأشرف رجل من أخبث يهود على رسول الله وعلى المسلمين كان يكثر الشعر ويعرف الشعر ويسب المسلمين في شعره ويحرض الناس عليهم، لما سمع بانتصار المسلمين في بدر زاد حقده على المسلمين وقال عن قريش هم ملوك العرب وساداتها فإن وقع ما وقع لبطن الأرض خير من ظهرها ثم ذهب إلى مكة يثيرهم ويذكرهم بقتلاهم ويحرضهم على الانتقام من المسلمين لقد آذى الله ورسوله حتى نساء المسلمين لم يسلمن منه ومن شعره قام النبي يوما بين أصحابه فقال من لكعب بن الأشرف؟ فقال محمد بن مسلمة قال أنا له يا رسول الله أتاذن لي في قتله؟ قال النبي نعم قال وأن أقول شيئا أتكلم فيه؟ قال نعم فإذا بكعب بن محمد بن مسلمة يقوم وتقوم معه مفرزة من المسلمين، فرسان قاموا معه منهم عباد بن بشر ومنهم رجل يقال له أبو نائلة قاموا مع محمد بن مسلمة يريدون قتل كعب بن الأشرف وكان محمد ذكيا جاء إلى كعب بن الأشرف فقال له يا كعب إن صاحبنا قد أثقل علينا بالصدقات يبين له كنه متثاقل ومتأفف من شرائع الإسلام خدعة ثم قال له والحرب خدعة قال له ما رأيك لو تقرضنا وسقا أو وسقين؟ فقال كعب بن الأشرف وترهنوني نسائكم؟ قالوا نرهنك نساءنا وأنت أجمل العرب قال إذا ارهنوني أبناءكم قالوا كيف نرهنك أبناءنا؟ فيقال يوما ويعيرون قد رهنوا بوسق أو وسقين، قال فما ترهنونني؟ قالوا نرهنك أسلحتنا فقبل الرجل</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">13:06 – 16:29</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s05.mp3" data-label="٥" data-range="13:06–16:29">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وجاءه أبو نائلة. فقال له قريبا مما قال…</h3>
+  <p>وجاءه أبو نائلة. فقال له قريبا مما قال محمد بن مسلمة. فكأنه وثق بأبي نائلة ووثق بمحمد بن مسلمة. حتى جاءت ساعة الصفر. في ليلة مقمرة. في ليلة ودع النبي فيها هذه المفرزة. فهم يذهبون إلى رجل متحصن. إلى رجل سيد من سادات يهود. إلى رجل متدرع بالأسلحة والحراس وغيرها. بل يجلس في حصن من الحصون. فودعهم النبي ﷺ وشيعهم عند بقيع الغرقد. ثم قال لهم انطلقوا بسم الله. واستعينوا بالله. ثم لما ذهبت هذه المفرزة.</p><p>جلس النبي طوال الليل يصلي ويدعو الله عز وجل لهم. وصلت هذه المجموعة إلى حصن كعب بن الأشرف. فصاح أبو نائلة بأعلى صوته يا كعب بن الأشرف. يا كعب بن الأشرف. قال من؟ قال أنا أبو نائلة. قالت زوجته ويحك ماذا تريد أن تفعل؟ قال أذهب إليه. قالت زوجته أسمع صوتا يقطر منه الدم. فقال لا عليك. إنه صاحبي أبو نائلة ومعه صاحبي محمد بن مسلمة. وثق فيهما الآن. كعب بن الأشرف. فنزل إلى المفرزة. وقال لهم قبلها أبو نائلة.</p><p>قال لا تقتربوا منه حتى أتمكن من رأسه. فلما مشى معهم في تلك الليلة المظلمة المقمرة. حتى ابتعدوا عن الحصن شيئا. ودخلوا طريقا لا أحد يمشي فيه. قال أبو نائلة لكعب بن الأشرف. قال ما أجمل رائحتك. قال نعم إنه من أعطر العطر. قال أتاذن لي أن أشمه؟ قال نعم. فأدخل يده في رأسه. ثم شمه وقال ما أجمل هذه الرائحة. ثم لما مشى فترة من الزمن قال أتاذن لي أن أشمه مرة أخرى؟ قال نعم. فوضع يده وشمه. فلما كانت الثالثة مسك رأسه.</p><p>وصرخ بالمفرزة. فقاموا إليه يضربونه ضربا صرع الرجل وقطعوا رأسه عدو الله ورسوله. فصيحة قبل أن يقتل سمعته كل حصون يهود وأشعلوا النيران. ثم أسرعوا به وقد جرح أحد الصحابة من صاحبه من أخيه فأسرعوا إلى رسول الله والنبي ينتظرهم فرآهم من بعيد يكبرون الله أكبر الله أكبر فلما سمع النبي تكبيرهم كبر معهم وقال الله أكبر أفلحت الوجوه الله أكبر أفلحت الوجوه قالوا ووجهك يا رسول الله. فنظر النبي إلى جرح الرجل ذلك الصحابي الذي جرح فدعا له ومسح بيده فبرئت كأن لم يكن به شيء.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:29 – 19:34</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s06.mp3" data-label="٦" data-range="16:29–19:34">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وبعدها سمعت يهود بالخبر وعلمت أنه كل من…</h3>
+  <p>وبعدها سمعت يهود بالخبر وعلمت أنه كل من يؤذي الله ورسوله سيكون له مثل هذا المصير من المؤمنين رجال صدقوا ما عاهدوا الله عليه. أما قريش فقد كانت تتالم وتحترق غيظا على قتلاها في بدر حتى إنها منعت نفسها من البكاء حتى يزداد الألم وتشعر برغبتها بالثار والانتقام. أكثر من كان يحرك الناس عكرمه بن أبي جهل فقد قتل ابوه. وصفوان بن أمية فقد قتل ابوه واخوه. وكذلك أبو سفيان بن حرب وغيرهم من المشركين كانوا يؤججون الناس للثار من قتلاهم في بدر.</p><p>بل حجزوا العير التي فلتت في وقت بدر وكانت بقيادة أبي سفيان، حجزوا هذه العير للانفاق بها في قتال محمد ﷺ وأصحابه. وكانت هذه القافلة وهذه العير فيها حمل ١٠٠٠ بعير و٥٠ ألف دينار انفقوها كلها للتجهيز بجيش ليقاتلوا به النبي وأصحابه وأنزل الله فيهم أن الذين كفروا ينفقون أموالهم ينفقون أموالهم ليصدوا عن سبيل الله فسينفقونها ثم تكون عليهم حسرة ثم يغلبون والذين كفروا إلى جهنم يحشرون. وارسلوا الشعراء في القبائل يحرضوهم على القتال وعلى الأخذ بالثار شعراء وكانت الشعراء في العرب تفعل افعالها فاجتمع في مكة ما يقارب ٣٠٠٠ مقاتل كلهم يريدون قتال النبي وأصحابه يملاهم الغيظ والحقد وطلب الانتقام.</p><p>وجاءوا بـ ٣٠٠٠ بعير محمله كلها للذهاب معهم و٢٠٠ فارس و٧٠٠ درع كل هذا الجيش العرمرم لمن؟ لقتال محمد وأصحابه. وفعلا سار هذا الجيش الكبير بقياده أبي سفيان بن حرب</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:34 – 22:46</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s07.mp3" data-label="٧" data-range="19:34–22:46">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وكان يقود الفرسان خالد بن الوليد ومعه عكرمة…</h3>
+  <p>وكان يقود الفرسان خالد بن الوليد ومعه عكرمة بن أبي جهل. سار الجيش إلى المدينة لقتال محمد وأصحابه. من علم بالخبر ومن أرسل الخبر عم النبي العباس وكان قد كتم إسلامه، كتب رسالة وأعطاها لرجل ليسرع بها إلى الرسول يحذره أن جيش مكة قد خرج وهذا تعداده وقوامه. دخل المرسال، وجد النبي في مسجد قباء، أسرع إليه برسالة عمه العباس بن عبد المطلب. وصل المرسال إلى المدينة الذي أرسله العباس يخبر النبي ﷺ بنية قريش وعزمها على محاربة النبي وأصحابه.</p><p>جمع النبي بعض الصحابة وأخبرهم بالأمر فباتت المدينة في حالة استنفار عام. جاءت كتيبة تحمي النبي وتحرسه كل ليلة فيهم سعد بن عبادة وسعد بن معاذ وأسيد بن حضير وبعض أصحابه يحرسون النبي كل ليلة. خرجت دوريات تستكشف الطريق وتأتي بأخبار قريش. الطوارئ عامة في مكة كلها. الناس مستعدون لا يبيتون إلا في سلاحهم ينتظرون الأخبار. جيش مكة يقترب شيئا فشيئا من المدينة حتى وصل إلى الأبواء المكان الذي ماتت فيه أم النبي آمنة.</p><p>فلما علمت بذلك هند زوجة أبي سفيان هند بنت عتبة أرادت أن تنبش قبر أم النبي ﷺ فمنعها سادة قريش حتى لا تتخذ عادة عند العرب. اقترب جيش مكة حتى وصل بالقرب من جبل أحد وعسكر هناك. فجاءت العيون والأخبار تخبر النبي بهذا بمعسكر قريش. فجمع النبي مجلسا استشاريا جمع فيه بعض أصحابه يستشيرهم ماذا يفعل. قال لهم إني قد رأيت رؤيا رأيت بقرا يذبح ورأيت ثلمة في سيفي ورأيت أني أدخل يدي في درع حصينة. قالوا بما أولته يا رسول الله؟ قال أما البقر الذي يذبح فنفر من أصحابي يذبحون.</p><p>وأما الثلمة في سيفي فأحد أصحابي من أهل بيتي سيصاب.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">22:46 – 26:16</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s08.mp3" data-label="٨" data-range="22:46–26:16">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قالوا والدرع الحصينة، قال هي المدينة. فأشار عليهم…</h3>
+  <p>قالوا والدرع الحصينة، قال هي المدينة. فأشار عليهم النبي ألا يخرجوا من المدينة أن يبقوا فيها ويحموا أنفسهم ويقاتلوا أعداءهم، فقام الذين تخلفوا عن بدر فاتهم حظهم في بدر، قالوا يا رسول الله كنا نتمنى ونرجو الله موقعة مثل هذه أفنتخلف عنها الآن؟ والله لنخرجن إليهم وجاء حمزة رضي الله عنه أيضا فقال يا رسول الله لنخرجن إليهم ونجالدهم بسيوفنا ونقتلهم يا رسول الله. فقام الكثيرون يريدون الخروج للمشركين، فتنازل النبي لرأيهم وصلى بهم الجمعة ووعظ الناس وشجعهم للجهاد في صلاة العصر تجمع المجاهدون كلهم مستعدون للقتال، فدخل النبي إلى بيته وتجهز ولبس درعه، فلما خرج جاء الأنصار يعتذرون من الرسول بأنهم اقتنعوا برأيه أن يمكثوا في المدينة، قال ما كان لنبي إذا لبس لأمة يعني درعه أن يضعها حتى يحكم الله بيننا.</p><p>قسم الجيش إلى ثلاث المهاجرون لواؤهم عند مصعب بن عمير الأوس عند أسيد بن حضير الخزرج عند الحباب بن المنذر وانطلق جيش الإسلام لا يريد إلا الله والدار الآخرة. وانطلق الجيش الإسلامي قوامه ألف مقاتل مسلحون مدرعون يريدون الجهاد في سبيل الله. جاء شباب صغار يريدون أن يجيزهم النبي ﷺ في المعركة فلم يجزهم لصغر سنهم إلا أن رافع بن خديج وسمرة بن جندب وكانا صاحبين جاء للنبي ﷺ فأراد أن يذهب للجهاد معه فلم يأذن النبي لهما فقال رافع يا رسول الله إني رام ماهر أستطيع أن أرمي بسهمي فأصيب فإذا بالنبي يختبره فرآه راميا ماهرا فأجازه، فجاء سمرة قال وأنا يا رسول الله قال هو رام قال سمرة لكنني أصرعه فإذا بالنبي يختبرهما فرأى سمرة قوي الجسم جلدا مستعدا للقتال فأجازه ﷺ كذلك، فأجاز اثنين من أصغر المجاهدين في سبيل الله، وانطلق الجيش ألف مقاتل وهو في الطريق يسير رأى كتيبة مسلحة تريد أن تنضم لجيش المسلمين، فسأل النبي ﷺ قال من هؤلاء؟ قالوا إنهم من يهود من حلفاء الخزرج يريدون أن يقاتلوا معهم فقال النبي للصحابة وهل أسلموا؟</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">26:16 – 30:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s09.mp3" data-label="٩" data-range="26:16–30:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال الصحابة لا يا رسول الله. قال فإن…</h3>
+  <p>قال الصحابة لا يا رسول الله. قال فإن الله غني عنهم. أنا لا نستعين بمشرك. أنا لا نستعين بمشرك أي حتى يسلموا وحتى يدخلوا في الدين فاعتذر الصحابة منهم. أراد النبي ثلة مؤمنة خالصة فقط هي التي تقاتل معه في سبيل الله عز وجل. وانطلق الجيش واقترب من جيش أهل مكة. وهنا في الطريق بدأ عبد الله بن أبي بن سلول راس النفاق بدأ يثير الشك بين الصفوف. بدأ يثبط الهمم. بدأ يقنع أصحابه بالانسحاب. فإذا به يقول للنبي إني راجع.</p><p>ومعي من سيرجع فإذا بثلث الجيش كله يقرر الانسحاب. ٣٠٠ مقاتل مع راس النفاق ينسحبون من الجيش والثلث كثير. أي خور فيهم أنه النفاق إذا تاصل بالقلب. حتى طائفتان طائفة من الأوس وطائفة من الخزرج لما رات هذا الذي حصل كادت أن تنسحب مع المنافقين لولا أن الله ثبتهما. إذ همت طائفتان منكم أن تفشلا والله وليهما وعلى الله فليتوكل المؤمنون. الله عز وجل يثبتهم. فإذا بالجيش يبقى فيه ٧٠٠ مقاتل من ١٠٠٠ مقاتل.</p><p>الأمر صعب. ويتقدم الجيش الاسلامي. فمر على حائط لأحد المنافقين. وعبد الله بن أبي يحرض المنافقين على الانسحاب. وفعلا ينقسم الجيش ويمر الجيش على حائط للمنافقين في نفس الوقت. حتى أن هذا المنافق الذي مروا على حائطه رماهم بالتراب وقال لا احل لكم أن تدخلوا حائطي. المنافقون رفعوا رؤوسهم فقال الصحابة يا رسول الله انضرب عنقه انقتله؟ قال دعوة. دعوة فأنه أعمى البصر وأعمى البصيرة. أما عبد الله بن حرام رضي الله عنه فلحق جيش المنافقين.</p><p>لحق عبد الله بن أبي بن سلول تبعه وهو يصرخ عليه يقول يا عبد الله ماذا تصنع؟ أيها الناس ماذا تفعلون؟ تعالوا قاتلوا في سبيل الله أو على الاقل ادفعوا عنا. وعبد الله بن أبي بن سلول يقول لعبد الله بن حرام يقول لو نعلم قتالا لاتبعناكم لكن ندري لم يحصل هناك قتال فقط أراد عذرا ليتهرب من القتال. لما راى الموت بعينه وليعلم الذين نافقوا وقيل لهم تعالوا قاتلوا في سبيل الله أو ادفعوا قالوا لو نعلم قتالا لاتبعناكم هم للكفر يومئذ أقرب منهم للإيمان.</p><p>وإذا بجيش الإسلام يصفى. المنافقون انسحبوا كلهم. بقي ٧٠٠ لكنهم من الخلص.</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">30:00 – 32:52</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s10.mp3" data-label="١٠" data-range="30:00–32:52">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما وصل النبي إلى منطقه عند جبل أحد…</h3>
+  <p>لما وصل النبي إلى منطقه عند جبل أحد وزع الجيش وعباه وجهزه جعل ٥٠ من الرماه جعلهم على جبل عليهم عبد الله بن جبير وقال لهم اياكم أن تغادروا مكانكم لا تبرحوا مكانكم مهما حصل لو رايتمونا تتخطفنا الطير يعني نموت ونتقطع لا تبرحوا مكانكم لو رايتمونا هزمناهم وهربوا وغنمناهم لا تبرحوا مكانكم حتى أرسل اليكم وحذرهم النبي من هذا أن يغادروا هذا الجبل لأنه يحمي ظهور المسلمين ثم جاء إلى الجيش وقسمهم الميمنه عليهم المنذر بن عمرو والميسره عليهم الزبير بن العوام وجعل أشجع الناس في المقدمه ليحموا المسلمين فقد كان المسلمين الرجل منهم عن ١٠٠٠ رجل العدد أقل من المشركين نعم والسلاح أقل والعده أقل لكن الإيمان أكبر بكثير وهكذا جهز النبي جيشه لقتال المشركين.</p><p>حشد الكفار حشد المنتقم اعلنوا الحرب وجهزوا الرحال بلغ الأمر النبي عندها عبا الجيش وهيئ الرجال أمر الرماه أن لا يبرحوا جبلا يحضن ساحه القتال التقى الجيشان والنصر بدأ مثل بدر الليل ساعه قبل بدايه المعركه شجع النبي ﷺ الصحابه للقتال ثم اخرج سيفا صارما مسلولا وقال لأصحابه من ياخذ هذا السيف؟ فقال الصحابه نحن ناخذه فقال من ياخذ هذا السيف بحقه؟ فتراجع القوم ولم يبق إلا كبارهم كعلي وعمر والزبير ابطالهم فقال النبي ﷺ من ياخذ هذا السيف بحقه؟ فقام أبو دجانه فقال وما حقه يا رسول الله؟ ما حق هذا السيف؟ قال أن تضرب به وجوه العدو حتى ينحني أي ينحني هذا السيف فقال أبو دجانه أنا اخذه يا رسول الله.</p>
+</section><section class="seg" id="s11">
+  <div class="seg-head">
+    <div class="seg-num">١١</div>
+    <div class="seg-time">32:52 – 35:08</div>
+    <button class="seg-play" type="button" data-src="audio/ep16/s11.mp3" data-label="١١" data-range="32:52–35:08">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فأعطاه النبي لأبي دجانة، فارتبط على رأسه عصابة…</h3>
+  <p>فأعطاه النبي لأبي دجانة، فارتبط على رأسه عصابة حمراء، وأخذ يمشي متبخترا بين الصفوف يحمل سيف رسول الله ﷺ وهو يمشي متبخترا، فلما رآه النبي قال إن هذه مشية يبغضها الله إلا في مثل هذا الموضع. أما على الطرف الثاني، أما على الجهة الأخرى، فكان أبو سفيان بن حرب يعبئ الجيش وهو القائد العام للمعركة، جعل على الميمنة خالد بن الوليد، وعلى الميسرة عكرمة بن أبي جهل، وعلى المشاة صفوان بن أمية، والغريب أن هؤلاء الأربع كلهم أسلموا بعد فترة من الزمن.</p><p>عبأ الجيش وأعطى كل واحد لواءه وكتيبته، ثم قام أبو سفيان يفت في صفوف المسلمين، فقال أيها الناس، أيها الناس يخاطب الأنصار، قال خلوا بيننا وبين بني عمنا فإننا لا نريدكم، يريد أن يفرق الصف، فرد عليه الأنصار ردا أسكتوه به. فقام أبو عامر الفاسق، كان من الأوس والتحق بالمشركين، فذهب إلى قومه قال يا معشر الأوس، يا معشر الأوس، أنا أبو عامر، وكان مطاعا فيهم، قالوا لا أنعم الله بك، قبحك الله من عين يا فاسق.</p><p>فقال لقد أصاب قومي بعدي شر، ثم التحق بالمشركين، حاولوا أن يفتوا عضد المسلمين لكنهم لم يستطيعوا. استعبأ جيش المشركين قوام ٣٠٠٠ مقاتل واقتربت المعركة وسيبدأ القتال الآن وكل الفريقين يريد أن ينتصر لكن الله عز وجل مع المؤمنين.</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١١ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السادسة عشرة: جلاء يهود بني قينقاع»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch15.html"><div class="sira-num">١٥</div><div><b>الحلقة السابقة: غزوة بدر الكبرى</b><small>٣٨:٠٩ · ١٢ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

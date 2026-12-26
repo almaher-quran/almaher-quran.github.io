@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta name="theme-color" content="#0b2e26">
+<meta name="robots" content="noindex">
+<title>المتون العلمية — الماهر</title>
+<meta name="description" content="قارئ المتون: تحفة الأطفال، الجزرية، الشاطبية، طيبة النشر. الأبيات شطرين في كل سطر مع أرقامها وأبوابها وتكبير الخط.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+#hdr{position:sticky;top:0;z-index:50}
+.mt{max-width:1080px;margin:0 auto;padding:0 14px 90px}
+.mt-head{text-align:center;margin:18px 0 6px}
+.mt-head h2{margin:0;color:var(--ink-strong);font-size:1.5rem}
+.mt-head p{margin:6px auto 0;max-width:640px;color:var(--ink2);font-size:.92rem;line-height:1.9}
+/* بطاقات المتون */
+.mcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
+.mcard{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--card-border);border-top:4px solid var(--gold);border-radius:16px;padding:16px 16px 14px;box-shadow:var(--shadow);transition:transform .12s}
+.mcard:active{transform:scale(.995)}
+.mcard .t{font-family:'Amiri','Amiri Quran',serif;font-size:1.5rem;color:var(--green-dark);font-weight:700;line-height:1.5}
+.mcard .f{font-size:.82rem;color:var(--muted);margin-top:2px;line-height:1.7}
+.mcard .a{font-size:.9rem;color:var(--copper);font-weight:700;margin-top:8px}
+.mcard .b{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.mcard .b span{font-size:.74rem;font-weight:700;background:var(--gold-soft);color:var(--gold-ink);border-radius:999px;padding:3px 10px}
+.mcard .b span.g{background:var(--green-soft);color:var(--green)}
+.cont{margin:16px 0 0;background:var(--card);border:1px dashed var(--card-border);border-radius:14px;padding:12px 14px;display:none;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cont.on{display:flex}
+.cont b{color:var(--green-dark)}
+.cont button{font:inherit;font-weight:700;background:var(--green-dark);color:#f8f3e2;border:0;border-radius:999px;padding:7px 18px;cursor:pointer}
+/* القارئ */
+body.reading .mt-head{display:none}
+.reader{display:none}
+.reader.on{display:block}
+.rbar{position:sticky;top:calc(var(--hdr,0px));z-index:40;background:var(--bg);border-bottom:1px solid var(--card-border);padding:8px 0 6px;margin:0 -14px 10px;padding-inline:14px}
+.rbar .row1{display:flex;align-items:center;gap:8px}
+.rbar .back{background:transparent;border:1px solid var(--ghost-border);color:var(--ghost-ink);border-radius:10px;width:34px;height:34px;font-size:1.1rem;cursor:pointer;flex:none;line-height:1}
+.rbar .nm{flex:1;min-width:0}
+.rbar .nm b{display:block;font-family:'Amiri',serif;font-size:1.15rem;color:var(--green-dark);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rbar .nm i{font-style:normal;font-size:.72rem;color:var(--muted)}
+.zb{display:flex;align-items:center;gap:4px;flex:none}
+.zb button{width:30px;height:30px;border-radius:9px;border:1px solid var(--ghost-border);background:transparent;color:var(--ghost-ink);font:inherit;font-size:1rem;font-weight:700;cursor:pointer;line-height:1}
+.zb button:disabled{opacity:.4}
+.rbar .row2{display:flex;align-items:center;gap:8px;margin-top:6px}
+.rbar select{flex:1;min-width:0;max-width:100%;text-overflow:ellipsis;font:inherit;font-size:.88rem;padding:6px 8px;border-radius:9px;border:1px solid var(--field-border);background:var(--field);color:var(--ink)}
+.rbar .pos{font-size:.74rem;color:var(--muted);white-space:nowrap}
+.rgrid{display:grid;grid-template-columns:230px 1fr;gap:16px;align-items:start}
+.side{position:sticky;top:calc(var(--hdr,0px) + 74px);max-height:calc(100vh - 120px);overflow:auto;background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:8px}
+.side h4{margin:6px 8px 8px;font-size:.82rem;color:var(--muted);font-weight:700}
+.side a{display:block;text-align:right;padding:6px 9px;border-radius:9px;color:var(--ink2);font-size:.86rem;line-height:1.6;text-decoration:none}
+.side a:hover{background:var(--gold-soft);color:var(--gold-ink)}
+.side a.on{background:var(--green-dark);color:#f8f3e2}
+.side a small{color:inherit;opacity:.65;font-size:.7rem;margin-inline-start:5px}
+.verses{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:6px 6px 14px;box-shadow:var(--shadow)}
+.chap{margin:18px 10px 4px;padding:10px 0 4px;border-top:2px solid var(--gold-soft);scroll-margin-top:calc(var(--hdr,0px) + 150px)}
+.chap h3{margin:0;font-family:'Amiri',serif;font-size:1.12rem;color:var(--green-dark);font-weight:700}
+.chap span{font-size:.72rem;color:var(--muted)}
+.chap{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.chap h3{flex:1 1 auto}
+.chap-sh{font-size:.74rem;font-weight:700;color:var(--green-dark);background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:3px 10px;text-decoration:none;white-space:nowrap}
+.bayt{display:flex;align-items:flex-start;gap:6px;padding:7px 4px;border-bottom:1px dashed var(--card-border);border-radius:8px;scroll-margin-top:calc(var(--hdr,0px) + 150px)}
+.bayt:last-child{border-bottom:0}
+.bayt .n{flex:none;width:30px;text-align:center;font-family:'Amiri',serif;font-size:.82rem;color:var(--gold-ink);padding-top:6px}
+.bayt .h{flex:1;min-width:0;font-family:'Amiri','Amiri Quran',serif;font-size:calc(1.12rem * var(--mz,1));line-height:2.15;color:var(--ink-strong)}
+.bayt .h.a{text-align:left}
+.bayt .h.b{text-align:right}
+.bayt .s{flex:none;color:var(--gold);font-size:.7rem;padding-top:10px;opacity:.85}
+.bayt.hl{background:var(--gold-soft)}
+.mfoot{margin:16px 2px 0;font-size:.78rem;color:var(--muted);line-height:1.9;border-top:1px dashed var(--card-border);padding-top:10px}
+.mfoot a{color:var(--green)}
+@media(min-width:761px){.rbar .row2 select{display:none}}
+@media(max-width:760px){
+  .rgrid{grid-template-columns:1fr}
+  .side{display:none}
+  .bayt .n{width:24px;font-size:.74rem}
+  .bayt .h{font-size:calc(.9rem * var(--mz,1));line-height:2.05}
+  .verses{padding:4px 2px 10px}
+  .rbar{margin:0 -10px 8px;padding-inline:10px}
+  .bayt .s{font-size:.6rem;padding-top:8px}
+  .rbar .row2 .side-tog{display:block}
+}
+.side-tog{display:none;background:transparent;border:1px solid var(--ghost-border);color:var(--ghost-ink);border-radius:9px;padding:6px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+
+/* شريط الصوت */
+.mbar{position:fixed;right:0;left:0;bottom:0;z-index:60;background:var(--green-dark);color:#f8f3e2;padding:7px 10px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25);display:none}
+.mbar.on{display:block}
+.mbar .r1{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.mbar button{border:none;background:rgba(255,255,255,.12);color:#f8f3e2;width:34px;height:34px;border-radius:50%;font-size:.95rem;cursor:pointer;font-family:inherit;flex:none;line-height:1}
+.mbar button.big{background:var(--gold);color:#152a21;width:40px;height:40px;font-size:1.05rem}
+.mbar button:disabled{opacity:.4}
+.mbar select{background:rgba(255,255,255,.12);color:#f8f3e2;border:none;border-radius:999px;padding:5px 8px;font:inherit;font-size:.78rem;max-width:40vw;min-width:0}
+.mbar select option{color:#111}
+.mbar .who{font-size:.72rem;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+.mbar .r2{display:flex;align-items:center;gap:8px;margin-top:5px}
+.mbar input[type=range]{flex:1;accent-color:var(--gold);height:18px;min-width:0}
+.mbar .tm{font-size:.72rem;opacity:.85;white-space:nowrap}
+.mbar #partSel{max-width:50vw}
+.mbar #recSel{max-width:34vw}
+body.reading .mt{padding-bottom:120px}
+body.reading #al-install-launcher{display:none!important}
+.mcard .rc{font-size:.78rem;color:var(--muted);margin-top:6px}
+.mcard .rc b{color:var(--copper);font-weight:700}
+.mbar .cr{font-size:.74rem;color:#cfe0d8;margin:5px 2px 0;line-height:1.7}
+.mbar .cr a{color:#f0d79a;text-decoration:underline}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="mt">
+  <div class="mt-head">
+    <h2 class="section-title">المتون العلمية</h2>
+    <p class="section-sub">تحفة الأطفال والجزرية والسلسبيل الشافي في التجويد، والشاطبية والدرة المضية وطيبة النشر في القراءات. الأبيات شطرين في كل سطر، بأرقامها وأبوابها، وتكبير للخط.</p>
+  </div>
+
+  <div id="hub">
+    <div class="cont" id="cont"><div>آخر وقفة: <b id="contName"></b></div><button id="contGo">أكمل</button></div>
+    <div class="mcards" id="cards"></div>
+    <p class="note" style="margin-top:16px">النصوص مشكولة ومنسوبة لمصادرها أسفل كل متن، ويُستحسن مراجعة متخصص قبل الاعتماد عليها في التحفيظ.</p>
+  </div>
+
+  <div class="reader" id="reader">
+    <div class="rbar">
+      <div class="row1">
+        <button class="back" id="back" aria-label="رجوع">→</button>
+        <div class="nm"><b id="rTitle">—</b><i id="rAuthor"></i></div>
+        <div class="zb"><button id="zo" aria-label="تصغير">−</button><button id="zi" aria-label="تكبير">+</button></div>
+      </div>
+      <div class="row2">
+        <select id="chapSel" aria-label="الأبواب"></select>
+        <div class="pos" id="pos"></div>
+      </div>
+    </div>
+    <div class="rgrid">
+      <aside class="side" id="side"><h4>الأبواب</h4><div id="sideList"></div></aside>
+      <div class="verses" id="verses"></div>
+    </div>
+    <div class="mfoot" id="mfoot"></div>
+  </div>
+</div>
+
+<div class="mbar" id="mbar">
+  <div class="r1">
+    <button class="big" id="pp" aria-label="تشغيل">▶</button>
+    <button id="pv" aria-label="الجزء السابق">⏮</button>
+    <button id="nx" aria-label="الجزء التالي">⏭</button>
+    <select id="partSel" aria-label="الجزء"></select>
+    <select id="recSel" aria-label="القارئ"></select>
+    <span class="who" id="who"></span>
+  </div>
+  <div class="r2" id="r2">
+    <span class="tm" id="tm">٠:٠٠</span>
+    <input type="range" id="seek" min="0" max="1000" value="0" aria-label="موضع التشغيل">
+    <span class="tm" id="dur">٠:٠٠</span>
+  </div>
+  <div class="cr" id="cr" style="display:none"></div>
+</div>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+document.getElementById('hdr').innerHTML = AL.renderHeader('/mutoon.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+(function(){
+  var AR=function(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})};
+  var NOTASH=function(t){return t.replace(/[\u064B-\u0652\u0670\u06D6-\u06ED]/g,'')};
+  var $=function(id){return document.getElementById(id)};
+  var IDX=[],D=null,AUD=null,AU=null,TR=[],TI=0,RECS=[],RI=0,MID=null,ZOOM=parseFloat(localStorage.getItem('al.matn.zoom')||'1')||1;
+  var lastPos=0, curChap=-1, ticking=false;
+
+  document.documentElement.style.setProperty('--mz',ZOOM);
+
+  function hub(){return fetch('/data/matn/index.json').then(function(r){return r.json()})}
+  function load(id){return fetch('/data/matn/'+id+'.json').then(function(r){return r.json()})}
+
+  function renderHub(){
+    var c=$('cards'); c.innerHTML='';
+    IDX.forEach(function(m){
+      var a=document.createElement('a');
+      a.className='mcard'; a.href='?m='+m.id;
+      a.innerHTML='<div class="t">'+m.title+'</div>'+
+        '<div class="f">'+m.full+'</div>'+
+        '<div class="a">'+m.author+' <span style="color:var(--muted);font-weight:400">('+m.died+')</span></div>'+
+        '<div class="b"><span>'+m.field+'</span><span class="g">'+(m.count===1?'بيت واحد':AR(m.count)+' بيتًا')+'</span><span class="g">'+AR(m.chapters)+' بابًا</span><span>بحر '+m.meter+'</span></div>'+((AUD&&AUD[m.id])?'<div class="rc">قراءة: <b>'+AUD[m.id].reciter+'</b></div>':'')+'</div>';
+      a.addEventListener('click',function(e){e.preventDefault();history.pushState({},'','?m='+m.id);openMatn(m.id)});
+      c.appendChild(a);
+    });
+    var sh=document.createElement('a');
+    sh.className='mcard'; sh.href='/mutoon-sharh.html'; sh.style.borderTopColor='var(--green)';
+    sh.innerHTML='<div class="t">شرح المتون</div>'+
+      '<div class="f">شرح التحفة والجزريّة والشاطبية، بيتًا بيتًا، مع الفوائد والتنبيهات التجويدية</div>'+
+      '<div class="a">افتح صفحة الشرح ←</div>'+
+      '<div class="b"><span class="g">شرح</span><span>بيتًا بيتًا</span><span>تجويد وقراءات</span></div>';
+    c.appendChild(sh);
+    var last=JSON.parse(localStorage.getItem('al.matn.last')||'null');
+    if(last&&last.id){
+      var mm=IDX.filter(function(x){return x.id===last.id})[0];
+      if(mm){ $('contName').textContent=mm.title+' — البيت '+AR(last.v); $('cont').classList.add('on');
+        $('contGo').onclick=function(){history.pushState({},'','?m='+last.id+'&v='+last.v);openMatn(last.id,last.v)}; }
+    }
+  }
+
+  function openMatn(id,verse){
+    load(id).then(function(d){
+      D=d; $('hub').style.display='none'; $('reader').classList.add('on');
+      $('rTitle').textContent=d.title;
+      $('rAuthor').textContent=d.author+' ('+d.died+') — '+(d.count===1?'بيت واحد':AR(d.count)+' بيتًا')+'، بحر '+d.meter;
+      var v=$('verses'); v.innerHTML='';
+      var side=$('sideList'); side.innerHTML='';
+      var sel=$('chapSel'); sel.innerHTML='';
+      var frag=document.createDocumentFragment(), sfrag=document.createDocumentFragment();
+      var chapAt={};
+      d.chapters.forEach(function(c,i){chapAt[c.s]=i});
+      d.v.forEach(function(pair,i){
+        var n=i+1;
+        if(chapAt[n]!==undefined){
+          var ci=chapAt[n], ch=d.chapters[ci];
+          var h=document.createElement('div'); h.className='chap'; h.id='ch'+ci;
+          h.innerHTML='<h3>'+NOTASH(ch.t)+'</h3><span>'+(ch.c===1?'بيت واحد':AR(ch.c)+' بيتًا')+'</span>';
+          var shb=document.createElement('a');
+          shb.className='chap-sh'; shb.href='/mutoon-sharh.html?m='+id+'&v='+ch.s;
+          shb.textContent='شرح الباب';
+          h.appendChild(shb);
+          frag.appendChild(h);
+          var s=document.createElement('a'); s.href='#ch'+ci; s.dataset.i=ci;
+          s.innerHTML=NOTASH(ch.t)+' <small>'+AR(ch.c)+'</small>';
+          s.addEventListener('click',function(e){e.preventDefault();var el=$('ch'+this.dataset.i);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+          sfrag.appendChild(s);
+          var o=document.createElement('option'); o.value=ci; o.textContent=NOTASH(ch.t); sel.appendChild(o);
+        }
+        var b=document.createElement('div'); b.className='bayt'; b.id='b'+n;
+        b.innerHTML='<div class="n">'+AR(n)+'</div><div class="h a">'+pair[0]+'</div><div class="s">✽</div><div class="h b">'+pair[1]+'</div>';
+        b.addEventListener('click',function(){
+          var all=v.querySelectorAll('.bayt.hl'); for(var k=0;k<all.length;k++)all[k].classList.remove('hl');
+          this.classList.add('hl'); savePos(id,+this.id.slice(1));
+        });
+        frag.appendChild(b);
+      });
+      v.appendChild(frag); side.appendChild(sfrag);
+      sel.onchange=function(){var el=$('ch'+this.value); if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};
+      $('mfoot').innerHTML='';
+      document.title=d.title+' — الماهر';
+      curChap=-1; lastPos=0; $('pos').textContent='البيت ١ من '+AR(d.count);
+      document.body.classList.add('reading');
+      setupAudio(id);
+      window.scrollTo(0,0);
+      if(verse){setTimeout(function(){var el=$('b'+verse); if(el){el.scrollIntoView({block:'start'}); el.classList.add('hl');}},120);}
+    });
+  }
+
+  function savePos(id,v){
+    localStorage.setItem('al.matn.last',JSON.stringify({id:id,v:v}));
+    var mm=IDX.filter(function(x){return x.id===id})[0];
+    $('contName').textContent=(mm?mm.title:id)+' — البيت '+AR(v); $('cont').classList.add('on');
+  }
+
+  function onScroll(){
+    if(!D) return;
+    if(ticking) return; ticking=true;
+    requestAnimationFrame(function(){
+      ticking=false;
+      var bs=document.querySelectorAll('.bayt'); if(!bs.length) return;
+      var top=130, cur=1;
+      var lo=0, hi=bs.length-1;
+      while(lo<=hi){var mid=(lo+hi)>>1; if(bs[mid].getBoundingClientRect().top<=top){cur=mid+1;lo=mid+1}else{hi=mid-1}}
+      if(cur!==lastPos){lastPos=cur; $('pos').textContent='البيت '+AR(cur)+' من '+AR(D.count);}
+      var ci=-1;
+      for(var i=0;i<D.chapters.length;i++){ if(D.chapters[i].s<=cur) ci=i; else break; }
+      if(ci!==curChap){curChap=ci; var links=$('sideList').children;
+        for(var k=0;k<links.length;k++)links[k].classList.toggle('on',+links[k].dataset.i===ci);
+        if(ci>=0)$('chapSel').value=ci;
+      }
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  function setZoom(z){ZOOM=Math.max(.75,Math.min(2,z));document.documentElement.style.setProperty('--mz',ZOOM);localStorage.setItem('al.matn.zoom',ZOOM);$('zi').disabled=ZOOM>=2;$('zo').disabled=ZOOM<=.75;}
+  $('zi').onclick=function(){setZoom(ZOOM+.1)}; $('zo').onclick=function(){setZoom(ZOOM-.1)};
+  setZoom(ZOOM);
+  function setHdrH(){var h=document.querySelector('header.site');if(h)document.documentElement.style.setProperty('--hdr',h.offsetHeight+'px');}
+  setHdrH(); window.addEventListener('resize',setHdrH); setTimeout(setHdrH,600);
+  $('back').onclick=function(){history.pushState({},'','/mutoon.html');showHub()};
+  function showHub(){pauseAudio();document.body.classList.remove('reading');$('reader').classList.remove('on');$('hub').style.display='';document.title='المتون العلمية — الماهر';window.scrollTo(0,0);}
+
+
+  /* ===== الصوت ===== */
+  function fmt(t){t=Math.floor(t||0);var m=Math.floor(t/60),x=t%60;return AR(m)+':'+AR(x<10?('0'+x):x)}
+  function setupAudio(id){
+    MID=id; var a=AUD&&AUD[id]; var bar=$('mbar');
+    if(!a){ bar.classList.remove('on'); if(AU){AU.pause();} return; }
+    bar.classList.add('on'); $('who').textContent='قراءة: '+a.reciter;
+    var cr=$('cr');
+    if(cr){ if(/islamweb/i.test(a.page||'')){ cr.innerHTML='التلاوة: '+a.reciter+' — <a href="'+a.page+'" target="_blank" rel="noopener">إسلام ويب</a>'; cr.style.display=''; } else { cr.innerHTML=''; cr.style.display='none'; } }
+    if(!a.tracks||!a.tracks.length){
+      TR=[]; ['pp','pv','nx','partSel','recSel','r2'].forEach(function(k){$(k).style.display='none'});
+      if(AU){AU.pause();}
+      return;
+    }
+    ['pp','pv','nx','partSel','r2'].forEach(function(k){$(k).style.display=''});
+    RECS=[{name:a.reciter,tracks:a.tracks,titles:a.titles}].concat((a.alternates||[]).map(function(x){return {name:x.reciter,tracks:x.tracks,titles:x.titles}}));
+    var rs=$('recSel'); rs.innerHTML='';
+    RECS.forEach(function(r,i){var o=document.createElement('option');o.value=i;o.textContent=r.name;rs.appendChild(o)});
+    rs.style.display=RECS.length>1?'':'none'; rs.value=0; RI=0;
+    $('who').style.display=RECS.length>1?'none':'';
+    TI=parseInt(localStorage.getItem('al.matn.part.'+id)||'0',10)||0;
+    if(!AU){
+      AU=new Audio(); AU.preload='none';
+      AU.addEventListener('timeupdate',onTime); AU.addEventListener('loadedmetadata',onTime);
+      AU.addEventListener('ended',function(){ if(TI<TR.length-1) setTrack(TI+1,true); });
+      AU.addEventListener('play',function(){$('pp').textContent='❚❚'});
+      AU.addEventListener('pause',function(){$('pp').textContent='▶'});
+      AU.addEventListener('error',function(){$('who').textContent='تعذّر تشغيل التسجيل، جرّب تاني';});
+    } else { AU.pause(); }
+    $('pp').textContent='▶';
+    buildParts(); setTrack(TI,false);
+  }
+  function buildParts(){
+    TR=RECS[RI].tracks; var TT=RECS[RI].titles||[]; var ps=$('partSel'); ps.innerHTML='';
+    TR.forEach(function(u,i){var o=document.createElement('option');o.value=i;o.textContent=AR(i+1)+(TT[i]?' — '+TT[i]:'');o.title=TT[i]||'';ps.appendChild(o)});
+    ps.value=TI; $('pv').disabled=TI<=0; $('nx').disabled=TI>=TR.length-1;
+  }
+  function setTrack(i,play){
+    if(!TR.length) return;
+    TI=Math.max(0,Math.min(TR.length-1,i));
+    AU.src=TR[TI]; AU.load();
+    try{localStorage.setItem('al.matn.part.'+MID,TI)}catch(e){}
+    $('partSel').value=TI; $('pv').disabled=TI<=0; $('nx').disabled=TI>=TR.length-1;
+    $('tm').textContent='٠:٠٠'; $('dur').textContent='٠:٠٠'; $('seek').value=0;
+    if(play){var p=AU.play(); if(p&&p.catch)p.catch(function(){});}
+  }
+  function onTime(){
+    var d=AU.duration||0,c=AU.currentTime||0;
+    $('tm').textContent=fmt(c); if(d)$('dur').textContent=fmt(d);
+    if(d)$('seek').value=Math.round(c/d*1000);
+  }
+  function pauseAudio(){ if(AU&&!AU.paused) AU.pause(); }
+  $('pp').onclick=function(){ if(!AU||!TR.length)return; if(AU.paused){var p=AU.play(); if(p&&p.catch)p.catch(function(){})} else AU.pause(); };
+  $('pv').onclick=function(){setTrack(TI-1,true)};
+  $('nx').onclick=function(){setTrack(TI+1,true)};
+  $('partSel').onchange=function(){setTrack(+this.value,true)};
+  $('recSel').onchange=function(){RI=+this.value;TI=0;$('who').textContent='قراءة: '+RECS[RI].name;buildParts();setTrack(0,true)};
+  $('seek').oninput=function(){ if(AU&&AU.duration) AU.currentTime=this.value/1000*AU.duration; };
+
+  Promise.all([hub(),fetch('/data/matn/audio.json').then(function(r){return r.json()}).catch(function(){return null})]).then(function(res){var list=res[0];AUD=res[1];IDX=list;renderHub();
+    var p=new URLSearchParams(location.search); var m=p.get('m');
+    if(m){openMatn(m,parseInt(p.get('v')||'0',10)||0)}
+  });
+  window.addEventListener('popstate',function(){var p=new URLSearchParams(location.search);var m=p.get('m');if(m)openMatn(m,parseInt(p.get('v')||'0',10)||0);else showHub();});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثانية والعشرون: صلح الحديبية | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-5">السيرة النبوية</a><span>›</span><span>الحلقة الثانية والعشرون</span></div>
+<h1 class="sira-h1">صلح الحديبية</h1>
+<div class="sira-meta"><span>الحلقة الثانية والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٧:٤٢ دقيقة</span><span>·</span><span>١١ مقاطع</span><span>·</span><span>الباب الخامس: من الحديبية إلى فتح مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep22/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:27</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s01.mp3" data-label="١" data-range="0:00–3:27">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ﷺ رؤيا افرحته فجمع أصحابه يقص عليهم هذه…</h3>
+  <p>ﷺ رؤيا افرحته فجمع أصحابه يقص عليهم هذه الرؤيا راى أنه معهم وزار البيت الحرام الكعبة وأخذ مفاتيحها وطافوا بالبيت وسعوا ثم حلقوا وقصروا لتدخلن المسجد الحرام إن شاء الله آمنين محلقين رؤوسكم ومقصرين لا تخافون ففرح الصحابه وكبروا أنهم سيزورون البيت الحرام طالما اشتاقوا إليه فأذن النبي لهم أن يتجهزوا للذهاب للعمره فتجهز الناس واستعدوا ولبس النبي أحسن لباسه وركب ناقته واسمها القصواء ركبها وأمرهم إلا ياخذوا من السلاح إلا ما ياخذه الراكب فهم لم يخرجوا لحرب أو معركه إنما خرجوا لزيارة البيت الحرام ولما وصل ذي الحليفه أهل النبي ﷺ بالعمره وأهل الصحابه معه بالعمره وأخذ معه الهدي وقلده واشعره ثم انطلقوا إلى البيت الحرام ملبين يقولون لبيك اللهم لبيك لبيك لا شريك لك لبيك أن الحمد والنعمة لك والملك لا شريك لك إنها سنوات تلو سنوات لم يروا بيت الله الحرام طالما اشتاقوا إليه وحنوا إليه في الطريق جاءه الخبر من أحد الرجال من خزاعه أن الاحابيش يا رسول الله قد تجمعوا يريدون صدك عن المسجد الحرام فسال النبي أصحابه اترون أن نميل عليهم فنصيبهم أو اننا نتجاوزهم إلى البيت الحرام فجاءه أبو بكر الصديق رضي الله عنه فقال يا رسول الله الله ورسوله اعلم لكن إنما جئنا نام البيت الحرام</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:27 – 6:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s02.mp3" data-label="٢" data-range="3:27–6:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ولا نود أن نقاتل إلا من صدنا. فأن…</h3>
+  <p>ولا نود أن نقاتل إلا من صدنا. فأن رأيت فذاك راينا. فنزل النبي عند رأيهم وأمرهم شورى بينهم وانطلقوا كل منهم يلبس ثياب الاحرام محرم لله جل وعلا ملبين مهللين يتوجهون إلى البيت الحرام لكنه في الطريق من كان ينتظرهم؟ خالد بن الوليد بـ٢٠٠ فارس يريد أن يقطع عليهم الطريق وكان يتحين فرصة لما يصلون فيها كان ينتظر خالد أن يصلي الصحابه فيغير عليهم وقت الصلاة لكن أنزل الله ايه صلاة الخوف فلم يدع الصحابه سلاحهم حتى وهم يصلون وكان بعضهم قائما وبعضهم ساجدا فلم يستطع خالد أن يفعل شيئا ورجع إلى مكة يحذرهم.</p><p>توجه النبي ﷺ مع أصحابه المحرمين قاصدين بيت الله الحرام يريدون العمرة لا يبغون القتال وخالد بن الوليد يرقبهم. راهم يسلكون طريقا غير الطريق الرئيسي غير الطريق المعتاد فخاف أن في الأمر شيء فأسرع إلى قريش ينذرهم بأن محمدا قد سلك طريقا غير الطريق المعتاد وفي طريقه ﷺ بركت ناقته ولم تتحرك واسمها القصواء فقال الصحابه خلئت القصواء قال لا والله ما خلئت وليس لها بخلق لكن حبسها حابس الفيل في مثل هذا المكان حبس الفيل الذي جاء به أبرهة ثم زجرها النبي فتحركت حتى وصلوا منطقة تسمى الحديبية.</p><p>ﷺ مع أصحابه المحرمين ومعه البدن والهدي يريدون التضحية بها لله جل وعلا. عسكر في الحديبية فاصاب النبي وأصحابه العطش ولم يجدوا ماء فجاءوا إلى رسول الله ﷺ يشتكون اننا عطشنا سنهلك من العطش وليس في الناس ماء بقي فقال هل بقي لكم شيء من ماء؟ فجاءوا له بآخر قربة فيها ماء ووضعوها في إناء هذا آخر ماء بقي لهم. فوضع النبي ﷺ في الحديبية وضع يديه الشريفتين في الماء</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:53 – 10:34</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s03.mp3" data-label="٣" data-range="6:53–10:34">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما وضعهما في الماء أخذ الماء ينبع. وأخذ…</h3>
+  <p>فلما وضعهما في الماء أخذ الماء ينبع. وأخذ الناس يملؤون قربهم واوانيهم فشرب الناس وشربت الدواب ورووا جميعا وفاض الماء بعد هذا. وما أرسلناك إلا رحمة للعالمين. هنا بدات الرسل تتوسط بين الفريقين. جاء رجل من خزاعه وكانت خزاعه لها علاقه حسنه برسول الله وأصحابه يسمى بديل بن ورقاء. فجاء إلى النبي ﷺ قال يا محمد تعلم أن قريش يريدون قتالك وصدك عن البيت. يريد اقناعه أن يرجع. فقال رسول الله قال يا بديل تعلم اننا ما جئنا نقاتل بل جئنا معتمرين.</p><p>انظر للناس انظر للبدن نحن جئنا معتمرين وما جئنا للقتال وأن قريشا انهكتهم الحرب. يعني يعرفون من يقاتلون. فأن شاءوا خلوا بيننا وبين الناس. وأن شاءوا دخلوا فيما دخل فيه الناس. فأن ابوا إلا القتال فهو الذي نفسي بيده لاقاتلنهم حتى تنفرد سالفتي حتى تنقطع رقبتي أو لينفذن الله أمره. فرجع بديل إلى قريش يخبرهم بأمر رسول الله. فارسلوا قريش رجلا آخر يتوسط بينهم وبين رسول الله. ثم ارسلوا رجلا ثالث الحليس ومكرز.</p><p>حتى لم يستطيعوا اقناع النبي فارسلوا رجلا اسمه عروه بن مسعود الثقفي. لما جاء عروه أخذ ينظر في الصحابه محرمين ينظر إلى النبي ﷺ فجاء يقنع النبي بالتراجع قال يا محمد انك أن قتلت قريشا وحصتهم هل سمعت احدا من العرب حصد أهله؟ هذا لأهلك. قال وأن كانت الأخرى فإني لا ارى وجوها إنما ارى اوباشا حري أن يفروا ويدعوك. يعني هذول ما راح يقاتلون. هذا اللي يهربون ويتركونك. فغضب عليهم من أبو بكر. وتكلم عليه بكلام شديد.</p><p>ثم قال انحن نفر عنه؟ احنا نفر عن رسول الله؟ انسيتم بدر؟ إلا تذكرون أحد ماذا فعلنا؟ هل تناسيتم الخندق وثبات الصحابه انحن نفر عنه؟ وكان عروه كلما أراد أن يكلم الرسول مسك لحيته. وكان في واحد من الصحابه عند الرسول اسمه المغيره بن شعبه يضرب النبي بمؤخره يضرب الرجل بمؤخره السيف. يضرب الرجل حتى لا يصيب لحيه رسول الله. يضربه وكلما أراد أن يمس لحيته يضربه وكلما أراد أن يمس لحيته يضربه. قال من الرجل؟ قالوا أنه المغيره بن شعبه.</p><p>فالمغيره ابن اخي عروه بن مسعود. فرجع عروه إلى قريش فقال يا معشر قريش لقد دخلت على الملوك قيصر وكسرى والنجاشي. ما رأيت ملكا يعظمه أصحابه كما يعظم أصحاب محمد محمدا. أنهم يتقاتلون على وضوئه.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">10:34 – 14:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s04.mp3" data-label="٤" data-range="10:34–14:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">إذا تكلم نفذ أمره وإذا سمعوا صوته خفضوا…</h3>
+  <p>إذا تكلم نفذ أمره وإذا سمعوا صوته خفضوا اصواتهم ما رأيت احدا يعظم ملكه وسيدة كما يعظم أصحاب محمد محمدا ثم عرض عروه على قريش الصلح. لما علم شباب قريش الطائشون أن قريشا ستصالح النبي ﷺ وأصحابه لم يرضوا بهذا. اخذهم حماسهم الطائش فجمعوا فرقه من ٧٠ أو ٨٠ رجلا من شباب قريش من المشركين وتسللوا من وراء مكة ليقاتلوا النبي ﷺ. فاستقبلهم من محمد بن مسلمه رضي الله عنه وكان قائدا لفرقه تحرس النبي وأصحابه فلما راوا أولئك الشباب اسرهم جميعا وجاء بهم إلى النبي ﷺ فأنزل الله وهو الذي كف أيديهم عنكم وأيديكم عنهم ببطن مكة من بعد أن أظفركم عليهم أي أن الله عز وجل صرف كل طرف عن الآخر.</p><p>هكذا كان الوضع متوترا النبي ﷺ مع أصحابه في مكان وقريش تنتظر ماذا سيفعل محمد وأصحابه. في هذه اللحظات قرر النبي ﷺ أن يرسل رسولا من عنده إلى قريش يختار من؟ فإذا به يختار عثمان بن عفان لأن له عشيره في مكة تحميه. فخرج عثمان ودخل إلى مكة فاستقبله كفار قريش قالوا ماذا تريد يا عثمان؟ ما الذي ادخلك عندنا؟ قال أنا رسول رسول الله ﷺ جئت اعرض عليكم صلحا فجاء عثمان فاجاره أحد المشركين واركبه الفرس وادخله إلى مكة قال أن شئت يا عثمان أن تطوف بالبيت تفعل قال لا والله لا اطوف قبل رسول الله أما أن يطوف أو لا نطوف جميعا.</p><p>وجلس عندهم عثمان يفاوضونه. الآن هذا أول سفير في هذه الايام يخرج من الرسول إلى كفار قريش. جلس عندهم عثمان والصحابه ينتظرون ما رجع.</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">14:04 – 17:24</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s05.mp3" data-label="٥" data-range="14:04–17:24">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">طالت المدة ما راجع لأن المحادثات كانت طويلة…</h3>
+  <p>طالت المدة ما راجع لأن المحادثات كانت طويلة حتى اشيع بين الناس أن عثمان قتل وانتشر الخبر بين المسلمين ولم يكن قتل فإذا بالنبي ﷺ يقول والله لا نبرح هذا المكان حتى نناجزهم قتلوا رسولنا جاءت منهم رسل ما مثلناها بسوء فيقتلون رسولنا وكانت اشاعة قد انتشرت بين الناس فإذا بالنبي يامر الصحابة بالبيعة البيعة على القتال وكان عندهم شجرة في ذلك المكان تسمى سميت بعد هذا شجرة الرضوان وكان النبي تحتها فجاء الصحابة يبايعون رسول الله واحدا واحدا واحدا تلو الآخر يبايعون الرسول على الموت دونه لأن عثمان قتل كما اشيع فبايع الصحابة جميعا على الموت فأنزل الرب عز وجل لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة فعلم ما في قلوبهم فأنزل السكينة عليهم وأثابهم فتحا قريبا بل حتى عثمان قال يا رسول الله وعثمان وضع النبي يده بيد نفسه وقال هذه عن عثمان تسلم بايع النبي ثلاث مرات على الموت كل منهم يريد الموت في سبيل الله لاجل هذا الدين ولهذا أنزل الله رضاه عن هذه القلة المؤمنة لكن بعد البيعة ها هو عثمان يقبل إليهم جاءهم عثمان ففرح الصحابة رضي الله عنهم أن عثمان لم يقتل جاء عثمان بن عفان واخبرهم بكلام النبي ﷺ لما طلبه منه أن يناقش فيه قريش وكيف ردت عليه قريش انتظر الصحابة قريش الآن تريد الصلح قريش لا تريد القتال قريش لا زالت خائفة من رسول الله ومن أصحابه لا زالت تذكر بدرا واحدا وبدرا الثانية والخندق فلهذا هي لا تريد قتالا ارسلت رجلا يفاوض الآن خلاص الآن بدأت المفاوضات الآن يريدون الصلح من ارسلوا؟ ارسلوا سهيل بن عمرو فلما رأى النبي سهيلا من بعيد قال هذا سهيل سهل لكم امركم ماذا عندك يا سهيل؟</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">17:24 – 20:39</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s06.mp3" data-label="٦" data-range="17:24–20:39">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال جئت اعرض لكم الصلح. ما هو الصلح…</h3>
+  <p>قال جئت اعرض لكم الصلح. ما هو الصلح الذي تطلبون؟ قال لهم أن ترجعوا عامكم هذا. هذه السنه لا تعتمرون. لا تدخلون إلى الحرم. أن ترجعوا عامكم هذا فتاتوا في العام المقبل. لا تحملون من السلاح إلا ما يحمل سلاح الراكب. ثانيا من شاء أن يدخل في حلفكم دخل ومن شاء أن يدخل في حلف قريش دخل. ثلاثه أن تضع الحرب بيننا وبينكم عشر سنين. اربعه هذه الثلاث معقوله. أما الرابعه من خرج من قريش هاربا بغير أذن وليه إلى محمد رد إلى قريش.</p><p>ومن خرج من محمد إلى قريش فأنه لا يرد. هذا البند فيه ظلم للمسلمين. مع هذا قبل النبي ﷺ لأنه أراد الصلح. أراد هدايه الناس. أراد دعوة الناس. قال اكتب كتابا فجاء النبي بعلي بن أبي طالب ليكتب الكتاب. فكتب بسم الله الرحمن الرحيم. قال أما الرحمن يقول سهيل فأنا لا نعرفه. فاكتب باسمك اللهم. قال النبي لعلي اكتب باسمك اللهم. هذا ما صالح عليه محمد رسول الله ﷺ فكتبها علي. فقال سهيل لو علمنا انك رسول الله ما قتلناك.</p><p>وما صددناك عن البيت بل اكتب محمد بن عبد الله. قال علي والله لا امحوها. فقال النبي لعلي اشر لي بها. فاشار علي إلى كلمه رسول الله فمحاها النبي ﷺ. انظروا للتواضع. وهم يكتبون الكتاب جاء رجل هارب من قريش أسلم اسمه أبو جندل. ابن من؟ ابن سهيل نفسه الذي يعقد الصلح. جاء هاربا في قيده فوصل إلى المسلمين ورمى نفسه على المسلمين فقال يا معشر المسلمين اتدعون ارد إلى قريش يفتنونني عن ديني؟ فلما رآه ابوه سهيل قال هذا أول ما اقاضيك عليه.</p><p>قال الرسول لسهيل لم نقض الكتاب بعد. قال أما أن ترد علي هذا يعني ابنه وإلا لا صلح بيننا وبينكم. فحاول النبي به أن يقنه فلم يرض. فإذا بابي جندل يقول يا معشر المسلمين كيف ترضوا أن ارد إلى المشركين؟ والنبي يقول له اصبر يا ابا جندل. اصبر فأن الله جاعل لك وللمستضعفين فرجا. وعمر يمشي عنده ووضع السيف نصل السيف عنده حتى ربما ياخذ السيف منه. وعمر يقول له إنما هم مشركون وإنما نحن مؤمنون ولن تنصر.</p><p>وتم الصلح ورجع سهيل وأخذ ابنه معه فقال النبي للصحابه</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">20:39 – 23:43</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s07.mp3" data-label="٧" data-range="20:39–23:43">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بعد أن حلق الصحابه رؤوسهم وعادوا قافلين إلى…</h3>
+  <p>بعد أن حلق الصحابه رؤوسهم وعادوا قافلين إلى المدينة نزل عليهم هم وغم هم كيف أنهم لم يطوفوا بالبيت كما وعدوا والهم الآخر هذا الصلح الذي ظنوه في بادئ الأمر ذلا لهم فإذا بعمر بن الخطاب يأتي إلى النبي ﷺ فيقول له يا رسول الله السنا على الحق وهم على الباطل قال بلى يا عمر قال الست أنت رسول الله قال بلى يا عمر يقرر عمر هذه الامور ثم قال يا رسول الله اليس قتلانا في الجنة وقتلاهم في النار قال بلى يا عمر قال فلما نرضى بالدنيه من ديننا ليش نرضى بالذل يا رسول الله وعمر كان عزيز نفس كان يريد قتالهم وكان يريد الدخول إلى مكة ولو عنوه قال فلما نرضى بالدنيه من ديننا فرد النبي على عمر وقال يا عمر أنا رسول الله ولست عاصيه وأن الله ناصري وأن الله ناصري فقال عمر ألم تعدنا يا رسول الله أنا ناتي البيت نطوف به</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">23:43 – 27:24</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s08.mp3" data-label="٨" data-range="23:43–27:24">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال اخبرتك انك اتيه العام يعني هذه السنه…</h3>
+  <p>قال اخبرتك انك اتيه العام يعني هذه السنه قال لا قال فانك اتيه ومطوف به يا عمر يعني راح تاتي إلى البيت وتطوف بالبيت وتعتمر لكن لم اعدكم هذه السنه ثم ذهب عمر إلى أبي بكر يساله نفس الأسئلة وأبو بكر يجيب عمر بنفس اجابات الرسول له ثم لما انتهى قال أبو بكر لعمر يا عمر الزم غرز رسول الله ﷺ أي كن كما كان رسول الله ما قال افعل وما أمر اعتمر به ولا تجادل في هذا عمر يقول لازلت اندم على أسئلتي هذه لرسول الله طوال عمري ولازلت اعمل من الأعمال الصالحه رجاء أن يكفر الله عني تلك الأسئلة فلما رجع النبي والصحابه إلى المدينة أنزل الرب عز وجل أنا فتحنا لك فتحا مبينا أي هذه المعاهده التي في ظاهرها ذل للمسلمين هذا هو فتح مبين للمؤمنين إنا فتحنا لك فتحا مبينا ليغفر لك الله ما تقدم من ذنبك وما تأخر ويتم نعمته عليك ويهديك صراطا مستقيما وينصرك الله نصرا عزيزا لما نزلت هذه الآيات فرح المسلمون ومنهم عمر واطمأنت قلوبهم أن الحديبيه ستكون نصرا للمؤمنين أول من جاء النساء مهاجرات من مكة إلى المدينة والبند يقول من جاء من مكة إلى رسول الله لكن لما جاء النساء قال النبي لا هؤلاء نسوه ونص البند في عهد وصلح الحديبيه ينص على الرجال لا ينص على النساء فاستقبلهم رسول الله وأمره الرب عز وجل إلا يرجعوهن إلى الكفار يا أيها الذين آمنوا إذا جاءكم المؤمنات مهاجرات فامتحنوهن الله اعلم بايمانهن فأن علمتموهن مؤمنات فلا ترجعوهن إلى الكفار لا هن حل لهم ولا هم يحلون لهن لا ترجعوا النساء إلى الكفار بل ابقوهن عندكم وهكذا فعل النبي جاء رجل يهرب من مكة أسلم اسمه أبو بصير إلى رسول الله ﷺ فلما وصل واحتمى برسول الله تبعه اثنان من المشركين ولما وصل إلى المدينة قال يا رسول الله يا محمد نطالبك بهذا من أبو بصير</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">27:24 – 30:22</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s09.mp3" data-label="٩" data-range="27:24–30:22">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فسلمه النبي لهما يا الله. أبو بصير يسلم…</h3>
+  <p>فسلمه النبي لهما يا الله. أبو بصير يسلم الآن لرجلين مشركين هذا عهد والنبي لا يخلف عهده أبدا فسلمه لهما وفي الطريق وهما عائدان به إلى مكة استغل الفرصة فأخذ السيف وقتل واحدا منهما وهرب الآخر ورجع إلى المدينة فلما رآه النبي قال راى هذا ذعرا فلما وصل قال يا محمد صاحبك قتل صاحبي ويريد قتلي إني لمقتول وبعد فترة يسيرة وصل أبو بصير فلما رآه النبي قال ويل أمة مسعر حرب لو كان معه أحد فخرج أبو بصير حتى لا يحرج رسول الله ﷺ خرج من المدينة وذهب إلى مكان بين مكة والمدينة فتبعه أبو جندل بن سهيل وكلما أسلم واحد من المؤمنين ما جاء للمدينة لكن لحق بابي بصير وكونوا مجموعة قطعت الطريق على أهل مكة فجاء وفد من قريش إلى رسول الله يرجونه أن يلغي هذا البند في صلح الحديبية أنه من جاء منا اليك مؤمنا بك فدعه عندك لا نريد أن ترجعه ايانا قريش بنفسها تريد أن تبطل هذا البند وهنا بداية النصر لما امن النبي ﷺ مكر قريش وبعد صلح الحديبية بعد أن ضمن هذه الجبهة بدأ النبي بمراسلة الملوك في الجزيرة وفي خارجها فكل الدول العظمى وجه النبي إليهم خطابا يدعوهم فيه إلى الإسلام قبل هذا قال له أصحابه يا رسول الله أن هؤلاء الملوك لا يقبلون كتابا إلا ما كان فيه ختم فإذا بالنبي يصنع له ختم فيه ثلاث كلمات محمد رسول الله لكنها رتبت فوق بعضها محمد رسول الله فكان في كل رسالة يكتبها كان يختم بختمه ﷺ وبدأ بارسال الكتب</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">30:22 – 33:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s10.mp3" data-label="١٠" data-range="30:22–33:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وأرسل في من أرسل له النجاشي الذي استقبل…</h3>
+  <p>وأرسل في من أرسل له النجاشي الذي استقبل المؤمنين في الحبشة فكتب النبي له كتابة وأرسلها مع عمرو بن أمية الضمري كتب فيها بسم الله الرحمن الرحيم من محمد رسول الله إلى النجاشي عظيم الحبشة وكان اسمه أصحمة أرسل له هذا الكتاب وأعطاه قدره ومنزلته إلى النجاشي عظيم الحبشة أسلم تسلم وإلا فإنما عليك إثم النصارى من قومك وقال قبلها السلام على من اتبع الهدى ثم قال يا أهل الكتاب تعالوا إلى كلمة سواء بيننا وبينكم ألا نعبد إلا الله ولا نشرك به شيئا ولا يتخذ بعضنا بعضا أربابا من دون الله فإن تولوا فقولوا اشهدوا بأنا مسلمون ما أعظمها من رسالة ما أعظمه من كتاب تعالوا إلى أمر نتفق فيه وإياكم أن نوحد الله ولا نشرك به شيئا لما قرأ النجاشي الرسالة دمعت عيناه ثم أرسل إلى رسول الله رسالة بأنه يؤمن بالله ربا ويوحده ويشهد أن محمدا رسول الله وأنه ما جئت به يا محمد به عيسى بن مريم فكلاهما يخرج من مشكاة واحدة وأنه أكرم ابن عمه جعفر وأصحابه فأرسل النبي إليه رسالة يدعوه فيها إلى أن يرجع أصحابه فأرسلهم النجاشي في سفينتين وأكرمهم وأعطاهم من الخير الكثير فكان خير رجل آمن بمحمد ﷺ ثم أرسل النبي رسالة إلى المقوقس عظيم القبط بسم الله الرحمن الرحيم من محمد رسول الله إلى المقوقس عظيم القبط السلام على من اتبع الهدى أسلم تسلم وإلا يصيبك إثم النصارى من قومك القبط</p>
+</section><section class="seg" id="s11">
+  <div class="seg-head">
+    <div class="seg-num">١١</div>
+    <div class="seg-time">33:18 – 37:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep22/s11.mp3" data-label="١١" data-range="33:18–37:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم قرأ عليه الآية يا أهل الكتاب تعالوا…</h3>
+  <p>ثم قرأ عليه الآية يا أهل الكتاب تعالوا إلى كلمة سواء بيننا وبينكم، فلما قرأ الكتاب وكان مع دحية الكلبي قرأ المقوقس فإذا به يقول والله إنه لا يدعو إلا إلى أمر مرغوب ولا ينهى إلا عن أمر مزهود فيه قرأت كلامه ليس بكلام ساحر وليس بكلام كاهن مع أنه لم يسلم إلا أنه أكرم رسول رسول الله وأرسل معه جاريتين مارية وسيرين وأهداه بغلة فتسر النبي بمارية وأنجبت له ابنه إبراهيم ابن النبي ﷺ أكرم الرسول وأعطاه من الهدايا والله أعلم بإيمانه هل دخل في الإسلام أو لم يدخول وأرسل النبي إلى كسرى عظيم فارس رسالة مع عبد الله بن حذافة السهمي فلما قرأ الرسالة غضب ومزق الرسالة وألقاها على الأرض وقال عبد من رعيتي يقدم اسمه على اسمي ماذا قال أو يجرؤ كسرى على هذا الكلام ثم أرسل رسولا إلى عامله على اليمن اسمه باذان قال أرسل رجلين إلى محمد فليأتني به فلما جاء النبي الرجلان وعلم النبي بالخبر قال أما كسرى فمزق الله ملكه، ثم مزق الرسالة دعا النبي عليه وفعلا لما جاءه الرجلان يقولان إن كسرى أمرنا أن نأتيك به تأتيان بمن بالذي يحميه الرب عز وجل فقال النبي لهما تأتيان غدا تعالا غدا لم يعنف عليهما فلما جاءه في الغد قال أتعلمان ماذا حصلا لكسرى قالوا لا قال مزق الله ملكه قتله ابنه وفعلا وإذا بكسرى يقتل على يد ابنه ويدمر الله ملكه كيف رد على رسول الله هذا الرد أما قيصر أرسل النبي إليه رسالة فإذا به يسأل هل في الشام أحد من قومه قالوا أبو سفيان فنادى أبا سفيان فجاء به وأخذ يسأله أسئلة ولم يكذب أبو سفيان قال لولا أن يؤثر قومي علي كذبا لكذبت الكذب عندهم عيب قال سأله أسئلة منها قال هل هو فيكم ذو نسب قال نعم هو فينا ذو نسب قال أكان أحد من آبائهم ملك قال لا قال هل جربتم عليه كذبا قال لا قال أتباعه ضعفاء أم شرفاء قال ضعفاء قال أيزيدون أم ينقصون قال يزيدون قال يرتد منهم أحد سخطة عن دينه قال لا أخذ يسأل أسئلة هذه الأسئلة قال قيصر لأبي سفيان كذلك الأنبياء تبعث في نسب من قومها وأتباعها الضعفاء ولا يرتد منهم أحد سخطة عن دينه كذلك الإيمان إذا دخل في القلوب أخذ يجيبه على الأسئلة حتى قال في نهاية الأمر قيصر يقول إن كان حقا ما تقول فسيملك موضع قدمي هاتين ولو كنت عنده لغسلت عن قدميه فارتفع لغط الناس وارتفع صياحهم فخرج أبو سفيان وهو يقول لقد أمر أمر ابن أبي كبشة يعني عظم أمره هكذا بدأ النبي بمكاتبة الملوك إلى ملك البحرين وعمان وغيرهم من الدول ليقيم عليهم حجة الله البالغة</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١١ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثانية والعشرون: صلح الحديبية»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch21.html"><div class="sira-num">٢١</div><div><b>الحلقة السابقة: غزوة بني المصطلق</b><small>٣٨:٥١ · ١٢ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

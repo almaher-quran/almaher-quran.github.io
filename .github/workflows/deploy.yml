@@ -1,0 +1,56 @@
+name: Deploy mirror to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 3 * * *'      # daily 03:00 UTC
+  workflow_dispatch:          # manual run
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the deployed site and check pages return 200
+        run: |
+          set -e
+          BASE="https://almaher-quran.github.io"
+          for i in $(seq 1 20); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/" || true)
+            [ "$code" = "200" ] && break
+            echo "waiting for deploy ($code)"; sleep 15
+          done
+          fail=0
+          for p in "/" "/surahs.html" "/surah.html?n=2" "/library.html" "/sira.html" "/ch1.html" \
+                   "/mutoon.html" "/mutoon-sharh.html" "/tafsir.html?s=1" "/mutashabihat.html" \
+                   "/qiraat.html" "/arbaeen.html" "/tahaddi.html" "/how.html" "/qurra/" \
+                   "/lawh.html" "/goal.html" "/review.html" "/data/surah-002.json" "/assets/core.js"; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE$p" || true)
+            echo "$code  $p"
+            [ "$code" = "200" ] || fail=1
+          done
+          [ "$fail" = "0" ] || { echo "::error::one or more mirror pages are not returning 200"; exit 1; }

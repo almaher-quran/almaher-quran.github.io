@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السادسة والعشرون: غزوة حنين | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-6">السيرة النبوية</a><span>›</span><span>الحلقة السادسة والعشرون</span></div>
+<h1 class="sira-h1">غزوة حنين</h1>
+<div class="sira-meta"><span>الحلقة السادسة والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٠:١٧ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب السادس: حنين وتبوك والوداع</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep26/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s01.mp3" data-label="١" data-range="0:00–2:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بعد أن فتحت مكة وتمت نعمة الله عز…</h3>
+  <p>بعد أن فتحت مكة وتمت نعمة الله عز وجل على عباده ودخل الناس في دين الله أفواجا سمع النبي ﷺ أن القبائل كلها استسلمت ورضخت إلا قبيلة واحدة أو قبيلتان هوازن ودخلت معها ثقيف وجاءها بعض البطون من العرب يريدون قتال النبي، أخذتهم العزة بالإثم فجمعوا ما جمعوا من المقاتلين وخرجوا لملاقاة النبي واصحابه في شهر شوال من السنة الثامنة للهجرة بعد أن مكث النبي ١٩ يوما في مكة أمر الصحابة بالاستعداد للقتال والخروج لمواجهة هوازن ١٠٠٠٠ جاءوا معه لفتح مكة مستعدين وانضم إليهم ١٠٠٠ رجل ممن أسلموا حديثا من أهل مكة وخرجوا ليواجهوا قبيله هوازن التي طغت وتجبرت وتكبرت أما هوازن فقد خرجوا بمقاتليهم وبنسائهم وبأبنائهم وبكل ما يملكون من أموال اعترض البعض من الحكماء عندهم على هذا الفعل قالوا لا لن نتنازل أو نتخاذل بما أن معنا الأولاد والنساء والأموال سنقاتل حتى النهاية اعترض البعض لكنهم أصروا خرجوا إلى منطقة اسمها أوطاس وخرج النبي في ١٢٠٠٠ مقاتل يدكون الأرض دكا فيهم ٢٠٠٠ ممن أسلموا حديثا للتو قد أسلموا متوجهين إلى حنين لملاقاة تلك القبيلة المتجبرة المعركة ستكون شرسة فالعدد كبير هوازن خرجت بكل ما تحمل وبكل ما تملك أما النبي وأصحابه خرجوا في ١٢٠٠٠ لأول مرة هذا العدد الكبير يخرجون في هذه المعركة</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:53 – 5:43</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s02.mp3" data-label="٢" data-range="2:53–5:43">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يلاقوا بعضهم البعض في منطقة اسمها حنين. أما…</h3>
+  <p>يلاقوا بعضهم البعض في منطقة اسمها حنين. أما المشركون، أما هوازن نزلوا في مكان قبل حنين اسمه أوطاس. أما الصحابة في طريقهم لقوا شجرة. كان المشركون يتبركون بها. هذه الشجرة كان يضع المشركون عليها سلاحهم ويذبحون عندها ويتبركون بها في القتال. فرأى بعض الذين أسلموا حديثا هذه الشجرة فقالوا لرسول الله: اجعل لنا ذات أنواط كما لهم ذات أنواط. كما كان قبل الإسلام شجرة اسمها ذات أنواط، اجعل لنا شجرة مثلها.</p><p>فغضب النبي ﷺ غضبا شديدا، قال الله أكبر. الله أكبر. إنها السنن. قلتم والذي نفسي بيده كما قال قوم موسى لموسى اجعل لنا إلها كما لهم آلهة. هذا الفعل عبادة من دون الله. جعلتم شجرة إلها من دون الله. اجعل لنا إلها كما لهم آلهة. إنكم قوم تجهلون. لتتبعن سنن من كان قبلكم. حذو القذة بالقذة. حتى لو دخلوا جحر ضب لدخلتموه. غضب النبي على قولهم هذا. نعم ما ارتدوا لأنهم كانوا جاهلين، لكن الكلام شديد والكلام خطير أن يتبرك الإنسان بجماد أو بشجرة.</p><p>أكمل الصحابة طريقهم. يريدون أن يكسروا هذه الشوكة الأخيرة. فقال قائلهم: لن نغلب اليوم من قلة. عددنا كبير ولا يستطيع أحدنا أحد من الناس أن يهزمنا. أعجبوا بكثرتهم فكأن النبي أزعجه هذا الكلام وأغضبه لكنه أكمل المسير لملاقاة هوازن في حنين. فقدم جيش المسلمين باتجاه حنين ١٢ ألف مقاتل. فلما حل السحر بدأ النبي بترتيب الجيش وتعبئته أنتم في الميمنة وأنتم في الميسرة وأنتم في المقدمة وأنتم في المؤخرة.</p><p>وفي الجيش أناس للتو أسلموا، أسلموا حديثا. فكثر الكلام بينهم أننا غدا منتصرون لا محالة. فهذه الكثرة وهذه القوة وهذه المنعة لا أحد يقف أمامها. وهكذا انتشر الحديث بينهم.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:43 – 9:03</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s03.mp3" data-label="٣" data-range="5:43–9:03">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في الليل لما جهز النبي الجيش كان مالك…</h3>
+  <p>في الليل لما جهز النبي الجيش كان مالك بن عوف زعيم هوازن وثقيف زعيم المشركين أيضا يجهز جيشه وأمر أصحابه أن يختبئوا في أطراف وادي حنين وإلا يظهروا أبدا فإذا تجمع جيش المسلمين في الوادي أن يظهروا فجأة ويرمي المسلمين رميا بالسهام والنبال يرشقونهم بالسهام والنبال وفعلا في الصباح تقدم جيش المسلمين ودخلوا إلى ذلك الوادي وادي حنين اثنا عشر الف مقاتل من المسلمين فجاه قام المشركون من اطراف الوادي يرشقون المسلمين بالسهام والنبال والمسلمون لا يدرون من أين تأتيهم هذه السهام وهذه النبال امطرتهم مطرا تتساقط عليهم النبال من كل اتجاه فنظروا حولهم لا يدرون وإذا بالجيش الإسلامي بدأ ينسحب جزؤه ثم الجزء الآخر ثم الجزء الآخر وارتفع الصياح والصراخ والهروب من جيش حنين وإذا بالنبي يناديهم يقول لهم أنا رسول الله، هلموا إلى عباد الله أنا رسول الله ولا أحد يسمعه فالصراخ قد ارتفع والناس يهربون ويولون وإذا بقائل يقول بطل السحر اليوم من أسلم حديثا وآخر يقول لا تنتهي الهزيمة إلا عند البحر وآخر يصرخ وإذا بالناس يتراجعون ويوم حنين إذ أعجبتكم كثرتكم فلم تغني عنكم شيئا وضاقت عليكم الأرض بما رحبت لم يبق من اثني عشر ألفا من المقاتلين إلا تسعة من المؤمنين تسعة وهنا ظهرت شجاعة رسول الله ﷺ على بغلته يضربها ويتقدم لوحده المسلمون انسحبوا وامامه جيش الكافرين والنبي يتقدم ويضرب بغلته وهو يقول أنا النبي لا كذب أنا ابن عبد المطلب أنا النبي لا كذب وعنده سفيان بن الحارث يمسك بزمام بغلته يمنعه يقول يا رسول الله ماذا تصنع ماذا تفعل لكنها الشجاعة ثم قال للعباس يا عباس نادي أصحاب السمرة فنادى أصحاب رسول الله يا أصحاب بيعة الرضوان يا أصحاب السمرة وإذا بهم يسمعون الصياح ويسمعون المنادي علموا أن الرسول وراءهم فإذا بهم يلتفتون التفاتة قوية ويعطفون على رسول الله كما تعطف البقر على ولدها حتى أن الراكب على بعيره البعير لم يطاوعه فكان يسير مع القافلة فرمى نفسه من البعير واسرعوا يركضون إلى رسول الله لبيك لبيك يا رسول الله لبيك لبيك يا رسول الله نفديك بآبائنا وأمهاتنا يا رسول الله لم يبق مع رسول الله إلا تسعة في البداية منهم آل بيته لكن المسلمين بداوا يتساقطون مئة مئة يتساقطون على رسول الله</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:03 – 11:51</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s04.mp3" data-label="٤" data-range="9:03–11:51">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم أنزل الله سكينته على رسوله أنزل الله…</h3>
+  <p>ثم أنزل الله سكينته على رسوله أنزل الله سكينته على رسوله وعلى المؤمنين وإذا بالملائكة تتنزل وأنزل جنودا لم تروها وعذب الذين كفروا وعذب الذين كفروا وذلك جزاء الكافرين فإذا بالنبي يرى أصحابه يتجمعون مرة أخرى الآلاف تتراجع مرة أخرى إلى رسول الله حتى أن أحدهم يرمي نفسه من مركبه من بعيره من فرسه ويركض إلى رسول الله بيدهم سلاحهم وبدأت المعركة هنا يقول النبي الآن حمي الوطيس الآن حمي الوطيس ما نفعتهم مكيدتهم وما أغنت عنهم شيئا أولئك المشركين لما رجع أهل الإيمان مرة أخرى ولما أنزل الله سكينته على عباده هنا حمي الوطيس فأخذ النبي حفنة من تراب فإذا به يرميها في وجوه المشركين ويقول الله أكبر شاهت الوجوه الله أكبر شاهت الوجوه والتحم الصفان واشتدت المعركة وإذا بالمشركين يتساقطون واحدا تلو الآخر يتساقطون واحدا تلو الآخر والمسلمون ينتصرون وبدأ التكبير يرتفع الله أكبر الله أكبر نعم كان الانسحاب قليلا نعم الله عز وجل علمهم أن الكثرة لن تغني عنكم شيئا إلا إذا نصركم الرب عز وجل نعم تبين الضعف في بداية الأمر لكن المسلمين ما لبثوا أن عادوا إلى رشدهم ليعلم الرب أصحاب نبيه أن النصر وما النصر إلا وما النصر إلا من عند الله وإذا بالمشركين يتزعزعون وإذا بالصفوف تتزعزع وإذا بالقتلى يكثرون وإذا بقاداتهم بدأوا بالانسحاب بدأوا بالفرار فرت بعض سراياهم إلى مدينة تسمى نخلة فتبعهم المسلمون في سراياهم فهزموهم وفرت طائفة منهم إلى مدينة أخرى تسمى أوطاس فتبعهم فلول المسلمين حتى هزموهم أما الطائفة الكبرى بعد أن قاومت</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:51 – 15:09</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s05.mp3" data-label="٥" data-range="11:51–15:09">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وقاومت قاومت علمت إنها لا طاقة لها بالمؤمنين…</h3>
+  <p>وقاومت قاومت علمت إنها لا طاقة لها بالمؤمنين المقاتلين الذين أرادوا الجنة والدار الآخرة ما أرادوا شيئا من هذه الدنيا فروا أكثرهم إلى الطائف أما النبي فأمر الصحابة أن ينتظروا إلا يذهبوا وراءهم إلى الطائف حتى انتهت المعركة ترك المشركون نساءهم تركوا أطفالهم تركوا ذراريهم تركوا غنائمهم كلها وهربوا إلى الطائف فأمر النبي اصحابه أن ينتظروا إلا يذهبوا وراءهم حتى جمع الغنائم كلها غنائم لا حصر لها ٢٤ ألف رأس من الإبل و٤٠ ألفا من الغنم وآلاف من السبايا من النساء والأطفال والأسرى تركهم المشركون وفروا هاربين حتى جيء لرسول الله بامرأة اسمها الشيماء بنت الحارث قالوا إنها اختك يا رسول الله اختي قالوا نعم فإذا هي أخته من الرضاعة فأكرمها النبي وفرش لها رداءه ثم من عليها وأطلقها.</p><p>رأى أخته من الرضاعة شيماء بنت الحارث امرأة سعدية ثم لما جمع الغنائم وضعها في الجعرانة وأمر أحد الصحابة أن يقف عندها ثم أخذ الجيش وتبع المشركين إلى الطائف انطلق جيش المسلمين باتجاه الطائف حيث تحصنت هوازن وثقيف مع قائدهم مالك بن عوف سار في مقدمتهم خالد بن الوليد في ألف مقاتل إلى الطائف ثم تبعهم رسول الله ﷺ للتو قد انتهى من معركة حاسمة صعبة وحرجة وما لبث رسول الله إلا أن تقدم معركة أخرى تتمة للمعركة الأولى كم كان عمر النبي في هذه المرحلة كان أكثر من ٦١ سنة ﷺ ومع هذا أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وإني رسول الله سار النبي مع أصحابه حتى وصلوا إلى الطائف حاصروا حصن المشركين لكن المشركين كانوا متحصنين تحصنا كبيرا رموا المسلمين بالنبال وجرحوا منهم من جرحوا بل قتلوا من المسلمين من قتلوا حاول المسلمون اختراق الحصن لم يستطيعوا هم النبي بحرق أشجارهم وأعنابهم فارسلوا إلى رسول الله</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:09 – 17:49</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s06.mp3" data-label="٦" data-range="15:09–17:49">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ونشدوه الله والرحم إلا يحرق أعنابهم ولا أشجارهم،…</h3>
+  <p>ونشدوه الله والرحم إلا يحرق أعنابهم ولا أشجارهم، ففعل النبي ﷺ ولم يقترب من أشجارهم ولا من أعنابهم. هكذا النبي ﷺ كان يصبر أياما وليالي، قيل ٢٠ يوما وقيل ٤٠ يوما وهو يحاصرهم حتى أرسل إليهم أنه من نزل إلينا من الحصن فإنه حر لوجه الله، فإن النبي يعتقه ولا يمسه بشيء، فنزل ٢٣ رجلا من ثقيف وهوازن نزلوا كلهم إلى رسول الله سلموا أنفسهم فأعتقهم النبي وأرسل كل واحد منهم إلى واحد من المسلمين يمونهم ويعطيه ما يحمله ويرجعه إلى بلاده، وهكذا زعزع النبي صفهم، هكذا جيش المسلمين سار بكل قوة وحاصر المشركين بكل قوة، حاولوا اختراق الحصن لكنه لم يستطيعوا، ومع هذا المشركون كانوا صامدين متحصنين فإذا بالنبي يقول لأصحابه: إنا قافلون غدا.</p><p>فحزن الصحابة، كيف نقتل ولم نهزمهم؟ قال إذا غدا انطلقوا، فلما انطلق الصحابة يريدون اختراق الحصن رماهم المشركون فلم يستطيعوا، فقال للصحابة أنا قافلون غدا قافلون غدا بإذن الله يا رسول الله. وفعلا لما جاء الصباح انطلق النبي عائدا وهو يقول: آيبون تائبون عابدون لربنا حامدونه، فإذا بالصحابة يقول أحدهم: ادع على ثقيف يا رسول الله، فقال النبي ﷺ قال لا اللهم اهد ثقيفا وأت بهم، اللهم اهد ثقيفا وأت بهم وما أرسلناك إلا رحمة، إلا رحمة للعالمين.</p><p>بعد أن رجع النبي ﷺ من الطائف وذهب ليقسم غنائم هوازن على المؤمنين وكانت الغنائم كبيرة جدا. بدأ النبي بالأشراف والرؤساء، أعطى أبا سفيان بن حرب ١٠٠ من الإبل و٤٠ أوقية. قال وابني يزيد قال فأعطاه نفسها. قال وابني معاوية فأعطاه مثلها، جاءه حكيم بن حزام فأعطاه النبي ﷺ</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:49 – 20:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s07.mp3" data-label="٧" data-range="17:49–20:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كمية كبيرة من الإبل بلغت المئة قال زدني…</h3>
+  <p>كمية كبيرة من الإبل بلغت المئة قال زدني فأعطاه مثلها وهكذا بدأ يعطي الرؤساء والأشراف فتجمع الناس عليه حتى قالوا أن محمدا يعطي عطاء من لا يخشى الفقر فإذا بالأعراب يتجمعون حول النبي ﷺ وهو يقسم الغنائم ويوزع الفيء على الناس حتى بلغ انهم تدافعوا عليه فتعلق رداؤه بشجرة من الأشجار فنزع رداؤه فقال أيها الناس أيها الناس ردوا علي ردائي فوالله لو كان عندي مثل عدد شجر تهامة نعما لوزعتها وقسمتها عليكم وما تركت منها شيئا ثم لا تجدوني بخيلا ولا جبانا ولا كذابا وانك لعلى خلق وانك لعلى خلق عظيم الأنصار ينظرون لهذا المنظر النبي يقسم الغنائم على أهل مكة الذين أسلموا حديثا فوجدوا في أنفسهم قالوا نسينا النبي ﷺ تركنا وذهب إلى قومه فجاءه سعد بن عباده فقال له يا رسول الله هذا الحي من الأنصار وجد في نفسه أعطيت وقسمت الغنائم على الناس وتركتهم قال وما تقول أنت يا سعد؟ قال أنا رجل من قومي يعني يقول ما يقوله الناس قال: فاجمع لي قومك في هذا الحائط فجمع الناس في مكان الأنصار دخل بعض المهاجرين فسمح النبي لهم جاء البقية فمنعهم النبي هذا الاجتماع للأنصار لأنهم وجدوا في أنفسهم فلما اجتمعوا قام النبي فيهم خطيبا قال يا معشر الأنصار ما مقاله بلغتني عنكم وجده وجدتموها علي في انفسكم يا معشر الأنصار ألم اتكم ضلالا فهداكم الله بي وعاله فاغناكم الله واعداء فالف الله بين قلوبكم فنادوا كلهم وتكلموا كلهم قالوا: الله ورسوله آمن وأفضل الله ورسوله امن وافضل ثم قال النبي لهم: يا معشر الأنصار، لو شئتم لقلتم ولصدقتم ولصدقتم أتيتنا مكذبا فصدقناك، وطريدا فآويناك، ومخذولا فنصرناك، وعائلا فآسيناك</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:28 – 23:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s08.mp3" data-label="٨" data-range="20:28–23:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وهم يقولون: الله ورسوله آمن وأفضل. طأطأوا رؤوسهم…</h3>
+  <p>وهم يقولون: الله ورسوله آمن وأفضل. طأطأوا رؤوسهم وبدأت عيونهم تذرف. بدأ البكاء يظهر في صفوف الأنصار، ثم قال النبي ﷺ يا معشر الأنصار، أوجدتم علي في لعاعة من الدنيا، أمر تافه من الدنيا، تألفت بها قوما ليسلموا، للتو أسلموا هؤلاء، ووكلتكم إلى إسلامكم. يا معشر الأنصار، ألا ترضون أن يذهب الناس بالشاة والبعير وتذهبون إلى رحالكم برسول الله ﷺ، وهم يقولون: الله ورسوله آمن وأفضل، وبدأ البكاء يزداد بين الأنصار، ثم قال يا معشر الأنصار، والذي نفس محمد بيده، لو سلك الناس شعبا وسلكت الأنصار شعبا لسلكت شعب الأنصار، ولولا الهجرة لكنت امرأ من الأنصار، الناس دثار والأنصار شعار، ثم أخذ يدعو لهم وهم يبكون، اللهم ارحم الأنصار وأبناء الأنصار وأبناء أبناء الأنصار، وهم يبكون ويقولون رضينا برسول الله قسما وحظا، ما نريد شيئا من الدنيا، نريد فقط رسول الله، رضينا برسول الله قسما وحظا.</p><p>لقد جاءكم رسول لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم حريص عليكم بالمؤمنين رءوف رحيم. فخرج الأنصار وهم راضون برسول الله قسما وحظا. لا يؤمن أحدكم حتى أكون أحب إليه من والده وولده والناس أجمعين. هكذا أحب الأنصار رسول الله، فقد ضحوا بأنفسهم، ماذا صنعوا في أحد؟ ماذا فعلوا في بدر؟ كيف كانوا في الخندق؟ كانوا فداء لرسول الله ﷺ، لكن خافوا أن النبي تذكر قومه ونسيهم، لم يكونوا يريدون الشياه ولا البعير ولا الأموال، ولكنهم أرادوا رسول الله ﷺ.</p><p>ثم أكمل النبي ﷺ توزيع الغنائم من الشياه والإبل والأموال، لأن هوازن تركت كل أموالها. قسم الغنائم بعد أن انتظر هوازن أياما طويلة</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:28 – 26:44</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s09.mp3" data-label="٩" data-range="23:28–26:44">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لكنهم لم يأتوا مستسلمين ولم يأتوا مؤمنين مسلمين،…</h3>
+  <p>لكنهم لم يأتوا مستسلمين ولم يأتوا مؤمنين مسلمين، فاضطر النبي أن يقسم أموالهم وغنائمهم على الناس جميعا. بعد أن قسم النبي ﷺ الغنائم جاءته هوازن مؤمنة مسلمة فخيرهم النبي بين أموالهم والغنائم وبين السبي فاختاروا السبي طبعا فقالوا له: يا رسول الله إن فيهم العمات والخالات والأمهات والبنات، فأعتقهم فأطلق النبي سراح كل من كان تحته وتحت بني عبد المطلب، قال أما الناس فإني لا أملكهم لكن الصحابة لما رأوا رسول الله يعتق السبي أعتقوهم جميعا، هذا الدين ما جاء لأجل المال أو لأجل الدنيا إنما جاء رحمة للعالمين.</p><p>ثم بعدها اعتمر النبي ﷺ ثم رجع إلى مدينته إلى طيبة هنا بدأ الآن تطهير الجزيرة العربية من الأصنام والأوثان فبدأ بإرسال السرايا. أرسل النبي سرية عليها عمرو بن العاص أرسلها إلى قبيلة هذيل وكان عندهم سواع صنم يعبد من دون الله جل وعلا. أرسل هذه السرية إليهم فلما جاءهم عمرو بن العاص سأله سادن سواع، أي الخادم أي الحارس على هذا الصنم قال ماذا ستفعل؟ قال إني هادمه قال لا تستطيع قال: لا تستطيع؟ فكانوا يخافون حتى من الصنم خوفا، فقال له عمرو بن العاص قال ويحك إنه حجر لا يضر ولا ينفع فهدمه عمرو وأمر أصحابه فهدموه، دكوه وسووه في الأرض فأسلم السادن الحارس وأسلم الناس وأرسل سعد بن زيد إلى مناة عند ساحل البحر فهدمه وأرسل الإمام علي بن أبي طالب إلى قبيلة طيء أرسله في سرية عليها ١٥٠، منهم ٥٠ فارسا إلى قبيلة طيء فلما جاء علي بن أبي طالب قاومه الناس لكنه هزمهم وهدم صنما عندهم يقال له الفلس، هدمه علي بن أبي طالب وساق الغنائم إلى رسول الله والسبي إلى رسول الله ﷺ وكان مشهورا عندهم آل حاتم الطائي كريم العرب</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">26:44 – 30:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep26/s10.mp3" data-label="١٠" data-range="26:44–30:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فإذا بالنبي ﷺ لا يقسم آل حاتم، أما…</h3>
+  <p>فإذا بالنبي ﷺ لا يقسم آل حاتم، أما عدي بن حاتم فقد فر إلى الشام وبقيت أخته في مدينة رسول الله. أتته أول يوم فقالت: يا رسول الله، يا رسول الله، غاب الوافد وانقطع الوالد وأنا امرأة كبيرة لا أقدر على الخدمة فمن علي من الله عليك. فقال النبي لها: ومن الوافد؟ قالت: أخي عدي، تفر إلى الشام. فتركها النبي ثم جاءت في اليوم الثاني والنبي يعلم أنها بنت حاتم الطائي كريم العرب، فجاءت في اليوم الثاني فقالت: يا رسول الله غاب الوافد انقطع الوالد فمن علي من الله عليك.</p><p>فجاءت في اليوم الثالث فمن الرسول عليها وأطلق سراحها. فقال لها علي بن أبي طالب: سلي رسول الله الحملان شيئا يحملك إلى قريتك إلى قومك. فسألت رسول الله فأكرمها وأعطاها شيئا تركب عليه، فذهبت مسرعة إلى الشام إلى أخيها فقالت: يا عدي، يا عدي، أسرع إلى رسول الله، أسرع، هو والله فعل فعلة لا يفعلها أبوك، أي أكرمني إكراما حتى أبوك لا يفعل هذا، حاتم الطائي، وكان نبينا أكرم من حاتم الطائي. ائتني راغبا يا عدي.</p><p>فأسرع عدي بن حاتم إلى رسول الله في المدينة، فلما جاء إلى النبي وجده يقرأ قول الله عز وجل اتخذوا أحبارهم ورهبانهم أربابا من دون الله، فقال عدي: ما عبدناهم يا رسول الله. قال: أليس يحلون لكم الحرام فتحلونه ويحرمون عليكم الحلال فقال عدي: بلى يا رسول الله. فقال النبي ﷺ: فتلك عبادتهم، هذه عبادة من دون الله. ثم قال: يا عدي أتعلم إلها غير الله؟ قال: لا. قال: أيضرك أن تقول لا إله إلا الله؟ قال: لا.</p><p>قال: أيضرك أن تشهد أني رسول الله؟ قال: لا. فإذا بعدي يقول أشهد أن لا إله إلا الله وأنك رسول الله، فأسلم وتعلم الإسلام وجلس مع رسول الله. [إنشاد] ولترون كنوز كسرى تفتح، ولترون الرجل يعطي ملء يده وكفه ذهبا لا يقبله أحد. يقول عدي: فعشت حتى رأيت الظعينة تخرج من إلى الكعبة لا تخاف. وكنت فيمن افتتح كنوز كسرى، ثم يقول لأصحابه: لئن طالت بكم حياة لترون الرجل ملء كفه ذهبا وفضة لا يقبله أحد من الناس.</p><p>هكذا طهر النبي. [إنشاد]</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السادسة والعشرون: غزوة حنين»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch25.html"><div class="sira-num">٢٥</div><div><b>الحلقة السابقة: فتح مكة</b><small>٣١:١١ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

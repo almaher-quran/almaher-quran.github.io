@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>السورة — الماهر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="container">
+  <section class="block" id="top">
+    <div class="center">
+      <h2 class="section-title" id="sname">…</h2>
+      <p class="section-sub" id="smeta"></p>
+      <div class="row" style="justify-content:center">
+        <span class="muted">تقدمك في السورة:</span>
+        <div class="progress-wrap" style="width:160px"><div class="progress-bar" id="pbar" style="width:0%"></div></div>
+        <span id="ppct" class="badge">٠٪</span>
+      </div>
+      <div class="row mt" style="justify-content:center">
+        <a class="btn btn-gold btn-small" id="testbtn" href="#">اختبر حفظي</a>
+        <button class="btn btn-ghost btn-small" id="hideall">وضع التسميع (إخفاء النص)</button>
+      </div>
+      <div id="lawhpanel" class="card mt" style="display:none;max-width:600px;margin:16px auto 0"></div>
+      <div id="gnextbar" class="card mt" style="display:none;max-width:600px;margin:16px auto 0;text-align:center;border-color:var(--gold-ink)">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" style="vertical-align:-3px" fill="var(--gold)"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg> ما شاء الله، أتممت هذا الجزء!</h3>
+        <a class="btn btn-gold mt" id="gnextbtn" href="/goal.html">الجزء التالي ←</a>
+      </div>
+    </div>
+    <div id="basmala" class="basmala-line" style="display:none"></div>
+    <div id="ayahs" class="quran mt"></div>
+    <div id="finishbar" style="display:none;max-width:600px;margin:22px auto 120px;text-align:center"></div>
+  </section>
+</div>
+<div class="playerbar" id="playerbar">
+  <button class="btn btn-gold btn-small" id="playseg">▶ تشغيل السورة</button>
+  <button class="btn btn-outline btn-small" id="stopbtn" style="border-width:1px">إيقاف</button>
+  <label>القارئ <select id="reciter"></select></label>
+  <label>التكرار <select id="repeat"><option>1</option><option>2</option><option selected>3</option><option>5</option><option>10</option></select></label>
+  <div class="pinfo" id="pinfo">اضغط تشغيل السورة، أو «استمع» على أي آية</div>
+</div>
+<audio id="audio" preload="none"></audio>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+/* شريط التشغيل ثابت تحت، فبنضيف مسافة تحته تساوي ارتفاعه عشان ما يغطّيش آخر آية وأزرارها */
+(function () {
+  function fitPad() {
+    var bar = document.getElementById('playerbar'), box = document.getElementById('ayahs');
+    if (!bar || !box) return;
+    box.style.paddingBottom = (bar.offsetHeight + 28) + 'px';
+  }
+  window.addEventListener('resize', fitPad);
+  window.addEventListener('load', fitPad);
+  document.addEventListener('DOMContentLoaded', fitPad);
+  setTimeout(fitPad, 400);
+})();
+</script>
+<script src="/assets/recite.js"></script> <!-- voice check: remove this line + assets/recite.js to delete -->
+<script src="/assets/repeat.js"></script> <!-- repeat-behind-sheikh mode: remove this line + assets/repeat.js -->
+<script>
+const params = new URLSearchParams(location.search);
+const N = +(params.get('n') || 1);
+const FROM = Math.max(1, +(params.get('from') || 1));
+let TO = +(params.get('to') || 0);
+const LAWH = +(params.get('lawh') || 0);
+const GNEXT = params.get('gnext') || '';
+const GLABEL = params.get('glabel') || '';
+const rangeMode = () => TO > 0 && (FROM > 1 || TO < surah.ayahs.length);
+let surah = null, hideMode = false, EN = null, EN2 = null;
+
+document.getElementById('hdr').innerHTML = AL.renderHeader('/surahs.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+const audio = document.getElementById('audio');
+const pinfo = document.getElementById('pinfo');
+
+const recSel = document.getElementById('reciter');
+recSel.innerHTML = AL.RECITERS.map(r => `<option value="${r.id}">${r.name}</option>`).join('');
+if (!AL.RECITERS.some(r => r.id === AL.state.settings.reciter)) AL.state.settings.reciter = 'ar.alafasy';
+recSel.value = AL.state.settings.reciter;
+const curReciter = () => AL.reciterById(recSel.value);
+const isSurahMode = () => curReciter().type === 'surah';
+recSel.onchange = () => {
+  AL.state.settings.reciter = recSel.value; AL.save();
+  stopPlay();
+  applyReciterMode();
+};
+function applyReciterMode() {
+  const sm = isSurahMode();
+  document.getElementById('repeat').disabled = sm;
+  document.getElementById('playseg').textContent = rangeMode() ? '▶ تشغيل اللوح' : '▶ تشغيل السورة';
+  if (sm) pinfo.textContent = `تلاوة الشيخ ${curReciter().name} متاحة بالسورة كاملة — التكرار بالآية غير متاح لهذا التسجيل`;
+  else pinfo.textContent = 'اضغط تشغيل السورة، أو «استمع» على أي آية';
+}
+document.getElementById('repeat').value = AL.state.settings.repeat;
+document.getElementById('repeat').onchange = e => { AL.state.settings.repeat = +e.target.value; AL.save(); };
+
+let play = { active: false, list: [], idx: 0, repeatLeft: 0 };
+function stopPlay() { play.active = false; audio.pause(); audio.removeAttribute('src'); markPlaying(-1); pinfo.textContent = 'توقف التشغيل'; }
+document.getElementById('stopbtn').onclick = stopPlay;
+
+function markPlaying(ayahN) {
+  document.querySelectorAll('.ayah').forEach(el => el.classList.toggle('playing', +el.dataset.ayah === ayahN));
+  if (ayahN > 0) {
+    const el = document.querySelector(`.ayah[data-ayah="${ayahN}"]`);
+    if (el) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+}
+function playCurrent() {
+  const a = play.list[play.idx];
+  if (!a) { pinfo.textContent = 'انتهت السورة — أحسنت'; play.active = false; markPlaying(-1); return; }
+  audio.src = a.basmala ? AL.audioUrl(curReciter(), 1, { n: 1, g: 1 }) : AL.audioUrl(curReciter(), surah.number, a);
+  audio.play().catch(() => { pinfo.textContent = 'تعذر تشغيل الصوت — تحقق من الاتصال'; play.active = false; });
+  markPlaying(a.basmala || isSurahMode() ? -1 : a.n);
+  pinfo.textContent = a.basmala
+    ? 'البسملة'
+    : isSurahMode()
+    ? `السورة كاملة — ${curReciter().name}`
+    : `الآية ${AL.toAr(a.n)} — تكرار ${AL.toAr(play.repeatLeft)} من ${AL.toAr(document.getElementById('repeat').value)}`;
+}
+audio.onended = () => {
+  if (!play.active) return;
+  const curItem = play.list[play.idx];
+  if (!curItem || !curItem.basmala) {
+    if (play.repeatLeft > 1) { play.repeatLeft--; playCurrent(); return; }
+    if (isSurahMode()) { play.active = false; pinfo.textContent = 'انتهت التلاوة'; markPlaying(-1); return; }
+  }
+  play.idx++;
+  play.repeatLeft = +document.getElementById('repeat').value;
+  playCurrent();
+};
+audio.onerror = () => { if (play.active) { pinfo.textContent = 'خطأ في تحميل الصوت، جارٍ التخطي…'; play.idx++; playCurrent(); } };
+
+function playRange(from, to) {
+  if (isSurahMode()) {
+    play.list = [surah.ayahs[0]];
+    play.idx = 0; play.repeatLeft = 1; play.active = true;
+    playCurrent();
+    return;
+  }
+  play.list = surah.ayahs.filter(a => a.n >= from && a.n <= to);
+  if (surah.number !== 9 && !(surah.number === 1 && from === 1)) play.list.unshift({ basmala: true, n: 0, g: 1 });
+  play.idx = 0; play.repeatLeft = +document.getElementById('repeat').value; play.active = true;
+  playCurrent();
+}
+document.getElementById('playseg').onclick = () => playRange(FROM, TO || surah.ayahs.length);
+
+function renderAyahs() {
+  const box = document.getElementById('ayahs');
+  box.innerHTML = surah.ayahs.filter(a => a.n >= FROM && a.n <= (TO || surah.ayahs.length)).map(a => {
+    const mem = (AL.state.memorized[N] || []).includes(a.n);
+    const dif = (AL.state.difficult[N] || []).includes(a.n);
+    const words = a.text.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+    return `<div class="ayah" data-ayah="${a.n}" id="a${a.n}">
+      <span class="atext">${words} <span class="anum">${AL.toAr(a.n)}</span></span>
+      ${AL.lang === 'en' && EN2 && EN2[a.n - 1] ? `<div class="aen" dir="ltr" data-noi18n><b>English (ClearQuran):</b> ${EN2[a.n - 1].replace(/</g, '&lt;')}</div>` : ''}
+      <div class="veil" data-peek="${a.n}">اضغط لإظهار الآية ثم سمّعها من ذاكرتك</div>
+      <div class="atools">
+        <button data-act="play" data-n="${a.n}">▶ استمع</button>
+        <button data-act="mem" data-n="${a.n}" class="${mem ? 'on' : ''}">${mem ? '✓ محفوظة' : 'حفظتها'}</button>
+        <button data-act="dif" data-n="${a.n}" class="${dif ? 'on' : ''}">${dif ? '⚠ صعبة' : 'صعبة عليّ'}</button>
+      </div>
+    </div>`;
+  }).join('');
+  box.querySelectorAll('button[data-act]').forEach(b => b.onclick = () => {
+    const n = +b.dataset.n, act = b.dataset.act;
+    if (act === 'play') { playRange(n, TO || surah.ayahs.length); }
+    if (act === 'mem') {
+      const on = !(AL.state.memorized[N] || []).includes(n);
+      AL.markMemorized(N, n, on);
+      b.classList.toggle('on', on); b.textContent = on ? '✓ محفوظة' : 'حفظتها';
+      updateProgress();
+    }
+    if (act === 'dif') {
+      const on = !(AL.state.difficult[N] || []).includes(n);
+      AL.markDifficult(N, n, on);
+      b.classList.toggle('on', on); b.textContent = on ? '⚠ صعبة' : 'صعبة عليّ';
+    }
+  });
+  box.querySelectorAll('.veil').forEach(v => v.onclick = () => {
+    const el = v.closest('.ayah');
+    el.classList.remove('hidden-text');
+    setTimeout(() => { if (hideMode) el.classList.add('hidden-text'); }, 6000);
+  });
+  if (hideMode) box.querySelectorAll('.ayah').forEach(el => el.classList.add('hidden-text'));
+}
+function updateProgress() {
+  let pct;
+  if (LAWH) {
+    const l = AL.lawhById(LAWH);
+    pct = l ? AL.lawhProgress(l) : 0;
+    if (l && pct >= 100 && !l.done) { AL.updateLawh(LAWH, { done: true }); renderLawhPanel(true); }
+  } else {
+    pct = AL.surahProgress(N, surah.ayahs.length);
+  }
+  document.getElementById('pbar').style.width = pct + '%';
+  document.getElementById('ppct').textContent = AL.toAr(pct) + '٪';
+  const mem = (AL.state.memorized[N] || []).length;
+  if (mem >= surah.ayahs.length) AL.completeSurah(N);
+  else AL.touchSurah(N);
+  renderGnext();
+}
+function renderGnext() {
+  const el = document.getElementById('gnextbar');
+  if (!el) return;
+  if (!GNEXT || GNEXT[0] !== '/' || GNEXT.startsWith('//') || !rangeMode() || !surah) { el.style.display = 'none'; return; }
+  const mem = new Set(AL.state.memorized[N] || []);
+  const end = TO || surah.ayahs.length;
+  let all = true;
+  for (let a = FROM; a <= end; a++) if (!mem.has(a)) { all = false; break; }
+  el.style.display = all ? 'block' : 'none';
+  if (all) {
+    const btn = document.getElementById('gnextbtn');
+    btn.href = GNEXT;
+    btn.textContent = GLABEL || 'الجزء التالي ←';
+  }
+}
+function renderLawhPanel(justDone) {
+  const l = AL.lawhById(LAWH);
+  const p = document.getElementById('lawhpanel');
+  if (!l && !rangeMode()) { p.style.display = 'none'; return; }
+  p.style.display = 'block';
+  const pct = l ? AL.lawhProgress(l) : 0;
+  const done = l && l.done;
+  p.innerHTML = `<h3>${done ? '🎉 ما شاء الله، أتممت اللوح!' : 'رحلة اللوح'}</h3>
+    <p class="muted" style="margin-top:4px">${l ? `الآيات ${AL.toAr(l.from)}–${AL.toAr(l.to)} — تقدمك ${AL.toAr(pct)}٪` : `الآيات ${AL.toAr(FROM)}–${AL.toAr(TO || surah.ayahs.length)}`}</p>
+    ${done ? `<p class="mt">خطوة رائعة! حدد اللوح التالي لتكمل بلا توقف.</p>
+      <div class="row mt" style="justify-content:center"><a class="btn btn-gold btn-small" href="/lawh.html">حدد اللوح التالي</a></div>`
+    : `<div class="row mt" style="justify-content:center;flex-wrap:wrap">
+        <span class="badge">١ استمع وكرّر</span><span style="color:var(--gold-ink)">←</span>
+        <span class="badge">٢ سمّع من ذاكرتك</span><span style="color:var(--gold-ink)">←</span>
+        <span class="badge">٣ اختبر نفسك</span>
+      </div>
+      <p class="muted mt" style="font-size:.9rem">استمع لكل آية بالتكرار، ثم أخفِ النص وسمّعها بصوتك، واضغط «حفظتها». عند اكتمال اللوح اختبره من الزر بالأعلى — خطوات قصيرة متنوعة حتى لا تمل.</p>`}`;
+  renderFinish();
+}
+function renderFinish() {
+  const el = document.getElementById('finishbar');
+  const l = LAWH ? AL.lawhById(LAWH) : null;
+  if (!el || !l || l.type !== 'new') { if (el) el.style.display = 'none'; return; }
+  el.style.display = 'block';
+  if (l.done) {
+    el.innerHTML = `<div class="card" style="border-color:#1c6a4f"><div style="color:#1c6a4f;font-weight:800;font-size:1.1rem">✓ تم تسجيل اللوح في «أتممتها»</div>
+      <a class="btn btn-green mt" href="/lawh.html?tab=done">شوف ألواحك المتممة</a></div>`;
+  } else {
+    el.innerHTML = `<button type="button" id="finishbtn" class="btn btn-gold btn-lg" style="width:100%;max-width:420px">✓ أتممت اللوح</button>
+      <p class="muted" style="font-size:.85rem;margin-top:8px">اضغطه لما تخلص الخطوات الثلاث، وهيتسجل اللوح في «أتممتها».</p>`;
+    document.getElementById('finishbtn').onclick = () => {
+      const cur = AL.lawhById(LAWH);
+      if (!cur || cur.done) { renderFinish(); return; }
+      AL.updateLawh(LAWH, { done: true });
+      renderLawhPanel(true); renderFinish();
+    };
+  }
+}
+document.getElementById('hideall').onclick = () => {
+  hideMode = !hideMode;
+  document.querySelectorAll('.ayah').forEach(el => el.classList.toggle('hidden-text', hideMode));
+  document.getElementById('hideall').textContent = hideMode ? 'إظهار النص' : 'وضع التسميع (إخفاء النص)';
+};
+
+(async () => {
+  const idx = await AL.loadIndex();
+  const meta = idx.surahs.find(s => s.n === N);
+  if (!meta) { document.getElementById('sname').textContent = 'سورة غير موجودة'; return; }
+  surah = await AL.loadSurah(N);
+  document.title = meta.name + ' — الماهر';
+  document.getElementById('sname').textContent = meta.name;
+  if (TO) { TO = Math.min(TO, surah.ayahs.length); if (FROM === 1 && TO === surah.ayahs.length) TO = 0; }
+  document.getElementById('smeta').textContent = `${meta.rev === 'Meccan' ? 'مكية' : 'مدنية'} — ${AL.toAr(meta.ayahs)} آية — الجزء ${AL.toAr(meta.juzStart)}` + (rangeMode() ? ` — اللوح: الآيات ${AL.toAr(FROM)}–${AL.toAr(TO)}` : '');
+  document.getElementById('testbtn').href = `/test.html?n=${N}` + (rangeMode() ? `&from=${FROM}&to=${TO}` : '') + (LAWH ? `&lawh=${LAWH}` : '');
+  if (N !== 1 && N !== 9) {
+    const b = document.getElementById('basmala');
+    b.textContent = idx.basmala;
+    b.style.display = 'block';
+  }
+  if (AL.lang === 'en') {
+    try { EN2 = await (await fetch('/data/en/clear-' + String(N).padStart(3, '0') + '.json')).json(); } catch (e) { EN2 = null; }
+    const nm = document.getElementById('sname');
+    nm.insertAdjacentHTML('afterend', `<p class="sen" style="text-align:center;margin:-6px 0 8px;color:var(--muted)" data-noi18n>${meta.en} · ${meta.tr}</p>`);
+  }
+  renderAyahs();
+  if (AL.lang === 'en') document.getElementById('ayahs').insertAdjacentHTML('afterend', '<p class="muted center mt" style="font-size:.85rem" data-noi18n dir="ltr">English meanings: ClearQuran translation by Talal Itani, <a href="https://clearquran.com" target="_blank" rel="noopener">ClearQuran.com</a> (CC BY-ND 4.0, wording unchanged). A translation of the meanings, not a substitute for the Arabic text.</p>');
+  updateProgress();
+  renderLawhPanel(false);
+  applyReciterMode();
+  if (params.get('hide') === '1') document.getElementById('hideall').click();
+  if (params.get('a')) {
+    const el = document.getElementById('a' + params.get('a'));
+    if (el) el.scrollIntoView({ block: 'center' });
+  }
+})();
+</script>
+</body>
+</html>

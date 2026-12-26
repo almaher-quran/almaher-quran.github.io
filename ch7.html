@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السابعة: تآمر المشركين على النبي ﷺ | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-2">السيرة النبوية</a><span>›</span><span>الحلقة السابعة</span></div>
+<h1 class="sira-h1">تآمر المشركين على النبي ﷺ</h1>
+<div class="sira-meta"><span>الحلقة السابعة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٢٩:٤٠ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الثاني: البعثة والدعوة في مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep7/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:13</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s01.mp3" data-label="١" data-range="0:00–3:13">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قريش بدأت تخاف من دعوة النبي ﷺ. فدعوته…</h3>
+  <p>قريش بدأت تخاف من دعوة النبي ﷺ. فدعوته الجهرية بدأت تنتشر وبدأت تؤتي ثمارها. المصيبة الكبرى بالنسبة لقريش أن الناس سيقبلون للحج بعد أيام. فإذا قدموا إلى الحج سمعوا من النبي دعوته وربما تأثروا به. ماذا يصنعون وماذا يفعلون؟ نادوا رجلاً عندهم اسمه الوليد بن المغيرة. قالوا يا وليد سمعت ما فعل محمد بنا ورأيت ماذا فعل بالأخ وأخيه والابن وأبيه قل فيه قولاً تسمعه عنك العرب وتنقلُه عنك. قال قولوا وأسمع منكم.</p><p>أخبروني رأيكم أولاً. قالوا ما رأيك؟ نقول بأن ما يفعله كهانة بأنه كاهن. قال أعرف الكهانة والكهان. أعرف زمزمة الكاهن وسجعه والله إنه ليس بكاهن. قولوا قولاً غيره. قالوا نقول مجنون. قال والله ليس بجنون. أعرف الجنون وخنقه ووسوسته ليس ما يفعله جنوناً. قالوا نقول شعراً. قال أعرف الشعر هزجه ورجزه ومقبوضه ومبسوطه والله ما يقوله ليس بالشعر. قالوا نقول ساحر. قال أعرف السحار والسحر نفثهم وعقدهم والله إن ما يفعله ليس بالسحر.</p><p>قالوا ما تقول أنت يا وليد؟ ما تقول أنت بقول محمد؟ قال والله سمعت كلامه. قالوا هيه وماذا تقول؟ قال والله إن فيه لحلاوة وإن عليه لطلاوة وإن أسفله لمغدق وإن أعلاه لمثمر وإنه يعلو ولا يعلى عليه وإنه ليحطم ما تحته. قالوا يا وليد ماذا تقول؟ وكان رجلاً مشركاً لكنه لما سمع القرآن عجب منه لأنه عربي فصيح يعرف لغة العرب ويعرف كلام النبي ﷺ. قال فيه هذا القول. قالوا يا وليد قل فيه قولاً غيره يعني أي شيء خلاص.</p><p>ولو كان كذباً ولو لم يكن حقيقة. أخذ يفكر ويقدر وينظر ويبسر ويعبس ثم التفت قال يا وليد قل فيه قولاً ثم رجع إليهم فقال قال قولوا سحر يعني اكذبوا وقولوا سحر وهو يعلم أنه ليس بالسحر. قال قولوا للناس إنه سحر فرق بين الابن وأبيه والأخ وأخيه والرجل وزوجته والمرء وعشيرته.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:13 – 6:19</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s02.mp3" data-label="٢" data-range="3:13–6:19">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فأنزل الرب عز وجل فيه ذرني ومن خلقت…</h3>
+  <p>فأنزل الرب عز وجل فيه ذرني ومن خلقت وحيدا يعني الوليد بن المغيره وجعلت له مالا ممدودا وبنين شهودا ومهدت له تمهيدا ثم يطمع أن أزيد كلا إنه كان لآياتنا عنيدا والرب عز وجل الآن يصف الوليد وهو يتكلم ويفكر بما يتهم نبينا ﷺ إنه فكر وقدر. فقتل كيف قدر. ثم قتل كيف قدر. ثم نظر. ثم عبس وبسر. ثم أدبر واستكبر. فقال إن هذا إلا سحر يؤثر. إن هذا إلا قول البشر قال الرب عز وجل في الوليد سأصليه سقر.</p><p>وما أدراك ما سقر. لا تبقي ولا تذر فإذا بكفار قريش يصدقون الأمر وياخذون هذه التهمه وينشرونها بين الناس والوفود قدمت إلى الحج والنبي يقدم إلى خيامهم أبو بكر معه يفتح خيمه خيمه يقول أيها الناس قولوا لا إله إلا الله تفلحوا من يؤويني ابلغ دعوة ربي فأن قريشا منعتني ابلغ دعوة ربي وخلفه أبو لهب يقول ما عليكم منه أنه ابن اخي أنه مجنون فنشرت قريش في الناس أن هذا الرجل ساحر يفرق بين الأب وابنه والأخ وأخيه تهمه اتهموا بها نبينا محمدا لكن أن لهم أن يغلبوا بتهمتهم هذه بينما كان المشركون جلوسا عند الكعبه يتكلمون في النبي ﷺ قال قائلهم ما راينا مثل صبرنا على محمد سب ديننا وشتم آلهتنا وسفه احلامنا وصبرنا عليه بينما هم يتكلمون عليه اذ طلع عليهم ﷺ واتجه إلى الركن فاستلمه عند الكعبه ركن الكعبه الحجر ثم بدأ بالطواف لا يبالي بأصنامهم ولا يبالي بهم بأبي هو وامي ﷺ كان يعتز بدينه وباسلامه ولا يبالي بالناس</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:19 – 9:15</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s03.mp3" data-label="٣" data-range="6:19–9:15">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما طاف الشوط الأول ومر عليهم غمزوه. سبوه…</h3>
+  <p>فلما طاف الشوط الأول ومر عليهم غمزوه. سبوه وتكلموا عليه ولم يرد عليهم. تغير وجهه ﷺ. فلما جاء الشوط الثاني، الطواف الثاني فإذا بهم يغمزونه ويتكلمون عليه ولم يرد عليهم. فلما جاء الشوط الثالث غمزوه وسبوه فتوجه نحوهم وهم يسبونه ويشتمونه. فلما اقترب منهم سكتوا. قال تسمعون معشر قريش؟ تسمعون؟ والذي نفس محمد بيده لقد جئتكم بالذبح. لقد جئتكم بالذبح. سيأتي يوم بيننا وبينكم قتال في سبيل الله.</p><p>جهاد في سبيل الله. يقول الراوي رأيت أشدهم عليه وساة يعني سبا وشتمًا كان على رؤوسهم الطير. سكنوا وجمدوا خوفًا وفزعًا حتى قال قائلهم انصرف أبا القاسم راشدًا فوالله ما كنت جهولًا. فوالله ما كنت جهولًا. في اليوم الثاني تداعوا مرة أخرى للنبي ﷺ فإذا بهم يتكلمون ويحرض بعضهم بعضًا على رسول الله فرأوا النبي عند الكعبة يمشي فقام أشقى القوم. ومسك بمجمع ردائه. فلفه على رقبة النبي ﷺ ثم خنقه.</p><p>خنق من؟ أشرف الخلق. خنق من؟ خليل الله. خنق من؟ الرحمة التي أرسلها الله للعالمين. خنقه حتى كاد أن يموت ﷺ. من رآهم؟ أبو بكر الصديق. أسرع إليه فدفع الرجل، ضربه ودفعه عن رسول الله. أنقذ النبي. ثم قال أبو بكر أتقترلون رجلًا؟ أتقترلون رجلًا أن يقول ربي الله وقد جاءكم بالبينات من ربكم؟ فترك الناس المشركون رسول الله ثم اندفعوا إلى أبي بكر يضربونه حتى سقط أبو بكر على الأرض صريعًا والدم يسيل منه وظن الناس أن أبا بكر مات.</p><p>فحمل أبو بكر إلى بيته وفي الليل وجد أمه ولم تكن أسلمت. قالت يا بني كل شيئًا. قال والله لا أذوق طعامًا يا أمي حتى أرى رسول الله. فاحتمل أبو بكر في آخر الليل إلى النبي ﷺ في بيته وفي دار الأرقم. فلما دخل انكب أبو بكر على رسول الله يقبله ويبكي. هكذا أوذي النبي ﷺ. قالوا عنه ساحر. قالوا عنه مجنون. قالوا عنه كاهن. والرب عز وجل يقول إنا كفيناك</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:15 – 12:15</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s04.mp3" data-label="٤" data-range="9:15–12:15">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">إنا كفيناك المستهزئين. يستهزأ عليه ويسب ويضرب ويشتم…</h3>
+  <p>إنا كفيناك المستهزئين. يستهزأ عليه ويسب ويضرب ويشتم كل شيء فعلوه مع النبي ﷺ ومع هذا كان صابرا كان ثابتا يتحمل كل الصعاب. في يوم من الأيام خرج من بيته إلى الكعبة فازداد السب والشتم والأذى لرسول الله ﷺ فازداد الهم وازداد الضيق في صدره فذهب إلى البيت دخل إلى بيته ﷺ ثم تدثر بردائه تغطى ﷺ فأنزل الرب عز وجل له يا أيها المدثر أي المتغطي بردائه المتغطي بثوب المتغطي بلحاف قم ولا تنم ولا تسكن ولا تفتر.</p><p>يا أيها المدثر قم فأنذر وربك فكبر وثيابك فطهر والرجز فاهجر ولا تمنن تستكثر. ولربك فاصبر. اصبر يا محمد فقط لله عز وجل اصبر وما صبرك إلا بالله ولا تحزن عليهم ولا تك في ضيق مما يمكرون إن الله مع الذين اتقوا والذين هم محسنون. استمر النبي ﷺ بدعوته لا يبالي ولا يهتم بأذاهم يسبونه ويشتمونه حتى أعينهم وإن يكاد الذين كفروا ليزلقونك بأبصارهم. حتى العين ما سلم منها ﷺ من أعينهم لكن الرب عز وجل كافيه وحافظه.</p><p>لما بدأ الإسلام ينتشر في مكة ويقوى شيئا فشيئا قال سيد من ساداتها وهو أبو الوليد عتبة بن ربيعة قال لقومه قد رأيتم ما صنع محمد فيكم فإن رأيتم أن أعرض عليه عرضا قالوا اذهب يا أبا الوليد. فجاء إلى نبينا ﷺ فقال له يا ابن أخي قد رأيت ما صنعت في قومك فرقت بين جماعتهم سببت آلهتهم ودينهم وكفرت آباءهم وفعلت ما فعلت</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:15 – 15:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s05.mp3" data-label="٥" data-range="12:15–15:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فإن رأيت أن أعرض عليك عرضا قال قل…</h3>
+  <p>فإن رأيت أن أعرض عليك عرضا قال قل يا أبا الوليد. فتكلم عتبة بن ربيعة وقال يا محمد إن كان الذي جئت به تريد به مالا جمعنا لك من أموالنا فصرت أكثرنا مالا. وإن كنت تريد شرفا سودناك علينا فلا نقطع أمرا دونك. وإن كان الذي تريد ملكا ملكناك علينا. وإن كان الذي بك رئيا تراه لا تستطيع رده جئنا لك بأفضل طبيب فطببناك. وأخذ يعرض على رسولنا ﷺ. فلما انتهى قال أفرغت يا أبا الوليد؟ قال نعم. قال أقول؟ قال قل يا ابن أخي.</p><p>فتكلم النبي ﷺ فقط بالقرآن. لم يرد عليه بأي كلام بل بكتاب الله. قال بسم الله الرحمن الرحيم. حم. تنزيل من الرحمن الرحيم. كتاب فصلت آياته قرآنا عربيا لقوم يعلمون. بشيرا ونذيرا فأعرض أكثرهم فهم لا يسمعون. واسترسل النبي بالقراءة وعتبة يسمع. فقط يتأثر بالكلام فهو عربي يفهم معنى الكلام. حتى وصل النبي ﷺ إلى آية فإن أعرضوا فقل أنذرتكم صاعقة مثل صاعقة عاد وثمود. هنا فزع أبو الوليد عتبة بن ربيعة فقال يا محمد أنشدك الله والرحم أن تقف.</p><p>حسبك حسبك يا محمد قف. خاف أن يستكمل النبي الكلام وهو يعرف ما معنى صاعقة. صاعقة عاد وثمود يعرفها عتبة. قال أنشدك الله والرحم أن تسكت. ثم خرج فرآه كفار قريش وقالوا لقد خرج إليكم عتبة بغير الوجه الذي دخل به على محمد. ثم ذهبوا إليه فقالوا له ما بالك يا أبا الوليد؟ قال والله ليس كلامه بكلام شعر. ولا سحر. ولا كهانة. يا قوم اسمعوا مني ما أقول لكم. خلوا بينه وبين العرب. خلوا بينه وبين العرب.</p><p>فإن غلبته العرب وأصابته كفتكم العرب.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:07 – 18:19</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s06.mp3" data-label="٦" data-range="15:07–18:19">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في ليلة من ليالي مكة اجتمع سادات قريش…</h3>
+  <p>في ليلة من ليالي مكة اجتمع سادات قريش في ظهر الكعبة عتبة بن ربيعة شيبة بن ربيعة النضر بن الحارث أبو جهل أبو البختري بن هشام أبو سفيان العاص بن وائل وغيرهم من سادات قريش فقالوا لو أن كلمنا محمدا لعله يقف عما يفعل وما يقول فنادوا محمدا ﷺ فجلس بينهم في تلك الليلة في ظهر الكعبة فقال ما عندكم قالوا يا محمد قد رأيت ما صنعت بنا وبقومنا فرقت جمعنا وسببت آلهتنا وشتمت ديننا وآباءنا لا نعلم أحدا من الناس فعل بقومه كما فعلت بنا فلو أنك أردت مالا أو ملكا أو امرأة أو ما تريد من الدنيا أعطيناك فرد عليهم ﷺ وقال ما على هذا بعثت إنما بعثني الله عز وجل برسالاته فأنا لكم ناصح أمين أدعوكم لما ترون فإن قبلتم فهذا حظكم في الدنيا والآخرة وإلا فإنني سأصبر حتى يحكم الله بيننا قالوا فإن كان ما تريد وأصررت على دعوتك هذه فإنك ترى مكة قد أحيطت بالجبال فادع ربك أن يزيل هذه الجبال وأن يجعل لنا أنهارا كأنهار الشام والعراق لعلنا نأخذ منها خيرا ومتاعا في هذه الدنيا فرد عليهم ﷺ قال لم أبعث لهذا إنما بعثت برسالات ربي وأنا لكم ناصح أمين وقالوا لن نؤمن لك حتى تفجر لنا من الأرض ينبوعا ثم قالوا له يا محمد نراك تمشي بيننا في الأسواق وتعمل كما نعمل ليس لك فضل علينا فلو كنت نبيا كما تزعم لما لا يجعل الرب لك جنات وخيرات بدل عملك مثلنا</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">18:19 – 21:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s07.mp3" data-label="٧" data-range="18:19–21:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أو تكون لك جنه من نخيل وعنب فتفجر…</h3>
+  <p>أو تكون لك جنه من نخيل وعنب فتفجر الانهار خلالها تفجيرا. قال يا قوم والله ما على هذا بعثت انما بعثت برسالات ربي وأنا لكم ناصح امين فأن قبلتم وإلا فساصبر حتى يحكم الله بيننا. قالوا فأن ابيت يا محمد فانظر إلى السماء أنزل علينا عذابا من السماء كسفا قطعا من السماء فيها عذاب أو لنرى ربنا كما تزعم أو الملائكه أو تسقط السماء كما زعمت علينا كسفا أو تاتي بالله والملائكه قبيلا. قال أما هذه فليست لي هذه إلى الله عز وجل أن شاء فعل وأن شاء لم يفعل وانظروا إلى صبر النبي ﷺ على قومه على سادات قريش وهم يعجزونه وهو يتحملهم بأبي هو وامي ﷺ.</p><p>ثم استرسلوا بطلباتهم قالوا له يا محمد نريد أن يكون لك بيت من ذهب أو ما رايك أن تصعد إلى السماء حتى لو صعدت إلى السماء وفتح لك طريق لن نؤمن حتى ترجع من السماء بكتاب نقرؤه أو يكون لك بيت من زخرف أو ترقى في السماء. ينفتح لك طريق ونراك تصعد إلى السماء ولن نؤمن لرقيك حتى تنزل علينا كتابا نقرؤه. رد عليهم ﷺ وهم جلوس قال لهم سبحإن الله انما أنا بشر قل سبحان ربي هل كنت إلا بشرا هل كنت إلا بشرا رسولا.</p><p>ثم تركهم وانصرف عنهم ﷺ بعد أن بلغهم حجة ربه جل وعلا. كلما تحدى المشركون رسول الله ﷺ جاءهم بما يريدون.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:00 – 23:54</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s08.mp3" data-label="٨" data-range="21:00–23:54">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بل هزمهم ﷺ بحجته ومنطقه اوذي وعذب لكنه…</h3>
+  <p>بل هزمهم ﷺ بحجته ومنطقه اوذي وعذب لكنه كان يستعين بقيام الليل في الصبر عليهم والله عز وجل أنزل عليه فاصبر صبرا جميلا. إنهم يرونه بعيدا ونراه قريبا أي انهم يستبعدون أن تقوم الساعة ويسألون ويبعثون لكن الساعة قريب فاصبر يا محمد. لما رأى المشركون أنهم لن يستطيعوا على محمد ﷺ فكلما طلبوا منه طلبا أفحمهم بحجته نزل القرآن يرد عليهم قالوا ليست لنا حيلة إلا أن نذهب إلى أحبار اليهود في المدينة وأي شأن لأحبار اليهود هناك قالوا نسألهم نستعين بهم على محمد وأصحابه الله أكبر منذ متى يا كفار قريش تستعينون بأحبار يهود وأي علاقة بينكم وبينهم حتى تستعينوا بهم على محمد الذي كنتم تسمونه الصادق الأمين وهو سيد من ساداتكم فأرسل كفار قريش النضر بن الحارث وعقبة بن أبي معيط إلى أحبار اليهود خرجوا من مكة توجهوا إلى المدينة ليسألوا أحبار يهود ماذا نصنع بهذا الرجل وما حقيقته فلما ذهبوا إلى أحبار اليهود وجلسوا معهم قالوا ماذا تريدون قالوا نسألكم عن رجل بيننا يزعم أنه نبي اسمه محمد بن عبد الله واليهود يعلمون أن هذا هو زمان النبي بل عندهم أوصافه في توراتهم وفي كتبهم يعرفونه أكثر مما يعرفون أبناءهم لكنهم حسدا وغيظا أن لم يخرج محمد بينهم قالوا للنضر بن الحارث وعقبة بن أبي معيط سلوا هذا الرجل ثلاثة أسئلة فإن أجابكم فهو نبي أرادوا تعجيزه وإن لم يجبكم فهو يتقول فعلوا به ما تشاءون قالوا وما هذه الثلاثة الأسئلة قالوا السؤال الأول اسألوه عن فتية في الدهر غابوا أمرهم عجب فقط هذا السؤال فتية غابوا في الدهر وأمرهم عجب أي فتية وأي فتية هؤلاء السؤال الثاني قالوا سلوه عن رجل طواف في مشارق الأرض ومغاربها من هذا الرجل الطواف والسؤال الثالث</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:54 – 26:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s09.mp3" data-label="٩" data-range="23:54–26:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قالوا سله عن الروح ما هي؟ ما هذه…</h3>
+  <p>قالوا سله عن الروح ما هي؟ ما هذه الروح؟ إن أجابكم على هذه الأسئلة الثلاث فهو نبي وإلا هو رجل يتقول عليكم فافعلوا به ما شئتم. أخذ الأسئلة النضر وعقبة وعادا إلى مكة بها. جاء الكفار يسألون النبي ﷺ عن الأسئلة الثلاث عن الفتية الذين غابوا في الدهر وأمرهم العجب عن الرجل الطواف في الأرض في مشارق الأرض ومغاربها وعن الروح. فقال لهم النبي ﷺ سأجيبكم غدا فذهب ولم ينزل الوحي. جاءوه في الغد قالوا أين الإجابات؟ قال أجيبكم غدا فلم ينزل الوحي.</p><p>١٥ يومًا وهو يقول لهم أجيبكم غدا ولم يأت وحي يجيبه على هذه الاسئله حتى بدأ الكفار يشككون الناس انظروا كيف أعجزنا محمدا عن الإجابة والرب عز وجل أراد أن يعلم نبيه أنه إذا قال غدا أن يقول إن شاء الله لكنه نسي فجاءه جبريل بعد ١٥ يومًا وقال له أين إجابات هذه الأسئلة؟ لم تأخرت؟ قال جبريل وما نتنزل إلا بأمر ربك له ما بين أيدينا وما خلفنا وما بين ذلك وما كان ربك نسيا. ثم قال له ولا تقولن لشيء إني فاعل ذلك غدا إلا أن يشاء الله.</p><p>أي قل إن شاء الله يأتيك الجواب من عند الله جل وعلا. أما الأسئلة الثلاث فأنزل الله إجابتها. أما الفتية الذين غابوا نحن نقص عليك نبأهم بالحق إنهم فتية آمنوا بربهم وزدناهم هدى. ونزلت سورة الكهف تجيب النبي عن الفتية الذين غابوا في الدهر. أما عن الرجل الطواف قال الله جل وعلا ويسألونك عن ذي القرنين قل سأتلو عليكم منه ذكرا. ثم قص عليهم قصة ذي القرنين. قالوا له وأما الروح فأجابهم ويسألونك عن الروح قل الروح من أمر ربي وما أوتيتم من العلم إلا قليلا.</p><p>بهذه الإجابات الثلاث</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">26:53 – 29:39</div>
+    <button class="seg-play" type="button" data-src="audio/ep7/s10.mp3" data-label="١٠" data-range="26:53–29:39">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ألجم الكفار هذه الإجابات، بدأ القرآن كلما سأل…</h3>
+  <p>ألجم الكفار هذه الإجابات، بدأ القرآن كلما سأل الناس سؤالا أو أثاروا شبهة القرآن يجيبهم، بل إن أبا جهل لما سمع قول الله عز وجل عليها تسعة عشر أي على النار تسعة عشر من الملائكة الزبانية أخذ يستهزئ ويسخر، قال عشرة عليكم والباقي علي أنا، فأنزل الرب عز وجل وما جعلنا الأمر ليس كما يتصور، إنهم زبانية، إنهم ملائكة جهنم، كلما أثاروا شبهة نزل القرآن يجيبهم، بل إن رجلا اسمه النضر بن الحارث كانت عنده مغنية قانية، كلما رأى إنسان يدعوه النبي للإسلام أرسل مغنيته تطربه وتلهيه عن القران ومن الناس من يشتري لهو الحديث ليضل عن سبيل الله بل أكثر من هذا كانوا إذا سمعوا النبي يقرا القران اخذوا يصرخون ويتكلمون حتى يشوشوا على الناس سماع القران يعرفون اثر القرآن في الناس وقالوا لا تسمعوا لهذا القرآن والغوا فيه لعلكم تغلبون ما تركوا شيئا إلا واثاروا شبهة وما سالوا سؤالا أو اثاروا شبهة إلا وينزل القرآن يفحمهم حتى راوا النبي يمشي في الاسواق وياكل الطعام قالوا كيف يكون نبيا ويمشي في السوق، كيف يكون نبيا وياكل الطعام؟ وقالوا ما لهذا الرسول يأكل الطعام ويمشي في الأسواق، الله أكبر، حتى الأكل لا تريدون منه أن يأكل، حتى المشي في الأسواق أنكرتموه عليه، لكن القرآن كان للمشركين بالمرصاد، ولا يأتونك بمثل إلا جئناك بالحق وأحسن تفسيرا [إنشاد]</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السابعة: تآمر المشركين على النبي ﷺ»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch6.html"><div class="sira-num">٦</div><div><b>الحلقة السابقة: الحلقة السادسة: الدعوة إلى الله والجهر بها</b><small>٢٧:٣٦ · ٩ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثالثة عشرة: بداية المرحلة المدنية | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-3">السيرة النبوية</a><span>›</span><span>الحلقة الثالثة عشرة</span></div>
+<h1 class="sira-h1">بداية المرحلة المدنية</h1>
+<div class="sira-meta"><span>الحلقة الثالثة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٥:١٩ دقيقة</span><span>·</span><span>١١ مقاطع</span><span>·</span><span>الباب الثالث: الهجرة وقيام الدولة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep13/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:03</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s01.mp3" data-label="١" data-range="0:00–3:03">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما علم المسلمون بخروج النبي ﷺ من مكة…</h3>
+  <p>لما علم المسلمون بخروج النبي ﷺ من مكة متوجها إلى المدينة فرحوا أي فرح فرحوا. فكانوا يخرجون كل يوم إذا صلوا الصبح عند مشارق المدينة ينتظرون قدوم النبي ﷺ. وكان الجو حارا فإذا ذهب الظل واستوت الشمس رجعوا إلى بيوتهم. كانوا يخرجون كل يوم بعد صلاة الصبح رجالهم، نساؤهم، صبيانهم ينتظرون حبيبهم ﷺ. حتى إذا كان يوم الاثنين الثامن من ربيع الأول سنة الرابعة عشر من النبوة. إذا بالصحابة يرجعون إلى بيوتهم لما استوت الشمس.</p><p>إلى أن هناك يهودي كان على أطم من الآطام فرأى رسول الله ﷺ فصرخ بأعلى صوته يا بني قيلة، يا بني قيلة هذا جدكم الذي تنتظرون فهب الناس من بيوتهم فرحين مكبرين مهللين بقدوم حبيبهم ﷺ. خرج الناس رجالهم ونساؤهم وصبيانهم ينتظرون قدوم النبي يرونه من بعيد ها هو مع أبي بكر الصديق أكثر أهل المدينة لم يروا رسول الله ﷺ لا يعرفون أين الرسول.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:03 – 6:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s02.mp3" data-label="٢" data-range="3:03–6:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">هل هذا هو الرجل الآخر؟ فإذا بأبي بكر…</h3>
+  <p>هل هذا هو الرجل الآخر؟ فإذا بأبي بكر يظلل النبي ﷺ بردائه من الشمس. فلما رأى الناس هذا المنظر علموا من رسول الله ومن أبو بكر الصديق. خرجوا من بيوتهم يترقبون. إنها لحظات عظيمة بالنسبة لهم. ينتظرون حبيبهم، ها هم الآن يرونه. التفوا حوله مكبرين مرحبين. بنبي رسول الله ﷺ فإذا يحيطون به والرب عز وجل ينزل عليه فإن الله هو مولاه وجبريل وصالح المؤمنين والملائكة بعد ذلك ظهير. وهكذا نزل النبي في يوم الاثنين في قباء في بني عمرو بن عوف وظل النبي ﷺ في ذلك المكان لبضعة أيام وفرح واستبشر أهل المدينة جميعا بمقدم رسول الله ﷺ.</p><p>كنور في جنح الظلام جاء الحبيب إلى الأنام هاديا يضيء دروبهم وكأنه بدر السماء، كنور في جنح الظلام جاء الحبيب إلى الأنام هاديا يضيء دروبهم وكأنه بدر السماء، لمحمد خلق عظيم وبحبه من لا يهيم ﷺ. سار النبي ﷺ مع صاحبه إلى المدينة وكانت تسمى يثرب فلما دخلها النبي ثم يأت مدينة رسول الله ثم عرفت المدينة. دخل النبي وهو على ناقته كل الأنصار يتمنون أن ينزل عندهم رسول الله فكانوا يأخذون بخطام من ناقته ويقولون هلم يا رسول الله إلى العدد والعدة والسلاح وهو يقول اتركوها اتركوها فإنها مأمورة.</p><p>هذه الناقة أمرها رب العزة أين تنزل فبركت في مكان</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:23 – 9:29</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s03.mp3" data-label="٣" data-range="6:23–9:29">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم قامت وسارت، تلتفت يمنة ويسرى، ثم رجعت…</h3>
+  <p>ثم قامت وسارت، تلتفت يمنة ويسرى، ثم رجعت إلى مكانها الأول فبركت، فقال النبي ﷺ، أي بيوت أهلنا أقرب منها؟ وكانت نزلت عند بيوت بني النجار أخواله ﷺ، فقال أبو أيوب الأنصاري، يا رسول الله هذا بابي، أنا أقرب البيوت إليها، أنا أقرب البيوت إليها، من شدة فرحه، قال النبي لأبي أيوب، انطلق فهيئ لنا مقيلا، هيئ لنا مكانا ننام فيه، يا الله كم كان أبو أيوب فرحا بدخول النبي إلى بيته، كم كان سعيدا أنه اختار بيته، وفي هذا المكان الذي بركت فيه الناقة، قرر النبي أن يبني مسجدا، دخل النبي المدينة وبعد أيام وصلت زوجته، سودة بنت زمعة رضي الله عنها، ثم قدمت إلى المدينة بناته أم كلثوم وفاطمة، أما زينب فقد حبسها أبو العاص، وقدم أبناء أبي بكر الصديق إلى المدينة شيئا فشيئا، قدم الناس من مكة مهاجرين، تكامل المهاجرون لكن أصابهم مرض في المدينة، وكانت المدينة فيها وباء، إذا دخلها أي غريب عنها أصابه هذا المرض، فأصيب به أبو بكر الصديق، حتى جلس يقول شعرا، كل امرئ مصبح في أهله والموت أدنى من شراك نعله، أما بلال فلما أصيب بمرض المدينة، أخذ يتذكر مكة وما كان فيها، حتى قال النبي، اللهم عليك بفلان، اللهم عليك بفلان، أخرجونا من أرضنا إلى أرض الوباء، ثم قال، اللهم حبب إلينا المدينة كحبنا لمكة، اللهم بارك في صاعها، اللهم بارك في ثمرها، اللهم بارك في مدها، ثم قال، اللهم انقل وباءها إلى الجحفة، أي أخرج أمراض المدينة إلى أرض أخرى، فرأى النبي في المنام أن امرأة سوداء ثائرة الرأس خرجت من المدينة فزعة إلى أرض الجحفة، ففسرها للصحابة أن الله أمر أن يخرج وباء المدينة إلى تلك الأرض، فعوفي الصحابة بعد هذا.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:29 – 13:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s04.mp3" data-label="٤" data-range="9:29–13:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أول ما بدأ به النبي ﷺ في المدينة…</h3>
+  <p>أول ما بدأ به النبي ﷺ في المدينة بناء المسجد، وشجع الصحابة عليه، فقاموا بكل همة ونشاط وحماس يبنون بيتا من بيوت الله جل وعلا، والنبي معهم بل النبي كان أولهم يبني المسجد معهم، فلما رآه الأنصار والمهاجرون قال قائلهم، لأن قعدنا والنبي يعمل لذاك منا العمل المظلل، وقاموا يرجزون، لأن قعدنا والنبي يعمل لذاك منا العمل المظلل، فلما رآهم النبي يقولون هذا وهو يبني معهم قال معهم: اللهم لا عيش إلا عيش الآخرة، فارحم الأنصار والمهاجرة، اللهم لا عيش إلا عيش الآخرة، فارحم الأنصار والمهاجرة، فلما سمع المهاجرون والأنصار النبي يدعو لهم قاموا يقولون مثله، اللهم لا عيش إلا عيش الآخرة وهم يبنون المسجد بكل هم همة وحماس، بل كم كانوا يحبون هذا العمل بناء مسجد رسول الله ﷺ، فالأمة تبنى بداية من هذا المسجد، والدعوة تنطلق من هذا المسجد، وألفة المسلمين موطنها هذا المسجد، كان عمار بن ياسر يحمل حملا ثقيلا ويحمل حملا ثقيلا، فقال لرسول الله قال يا رسول الله قتلوني بالحمل، قتلوني بما يحملوني، فنظر النبي إلى عمار قال ويح عمار، لا تقتلك هذه الفئة، لا يقتلنك أولئك يا عمار، بل تقتلك الفئة الباغية، وكانت من علامات نبوته ﷺ يبنى مسجد رسول الله، من خير من هؤلاء البشر الذين يبنون هذا المكان، انما يعمر مساجد الله من آمن بالله واليوم الآخر، انما يعمر مساجد الله من آمن بالله واليوم الآخر وأقام الصلاة، إلى الآن لم يبنى حتى مسكنه ﷺ، وكان قد نزل عند أبي أيوب الأنصاري، أما أبو أيوب من أخلاقه مع رسول الله كانت عنده غرفتان إحداهما فوق الأخرى، فقال يا رسول الله كن في العلو وأكون وزوجتي في السفل، لا أكون فوقك يا رسول الله، قال بل أرفق بنا وأرحم بنا يا أبا أيوب أن نكون في السفل حتى يخشانا الناس ونجلس مع الناس، فرضي أبو أيوب أن يكون النبي تحته وهو أعلاه، يقول أبو أيوب الأنصاري في يوم من الأيام انكسر حب لنا قربه لنا، فسكب الماء فخفنا أن ينزل على رسول الله ولم يكن عندنا إلا لحاف نتغطى به، فأسرعنا باللحاف ننشف الماء حتى لا يتقاطر على رسول الله، وكنا إذا أوصلنا العشاء له أرجعنا العشاء فنتلمس مواطن يده، فنأكل منها نلتمس بركة</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">13:04 – 16:12</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s05.mp3" data-label="٥" data-range="13:04–16:12">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أول خطبة خطبها النبي ﷺ جاء فيها ما…</h3>
+  <p>أول خطبة خطبها النبي ﷺ جاء فيها ما منكم من أحد إلا سيكلمه ربه فينظر عن يمينه فلا يرى إلا ما قدم وينظر عن شماله فلا يرى إلا ما قدم وينظر تلقاء وجهه فلا يرى إلا النار فاتقوا النار ولو بشق تمرة ثم وعظهم ﷺ وبدأت الآن أول قواعد الدولة الإسلامية أول ما بدأ النبي به أن يؤلف بين القلوب وأن يجمع بين المهاجرين والأنصار هؤلاء فقراء جاءوا من بلادهم لا يملكون شيئا نساؤهم رجالهم أطفالهم صبيانهم حتى من كان يملك فإن قريشا لم تدعه يأخذ ماله سلبتهم أموالهم فخرجوا فقراء مساكين لجأوا إلى إخوانهم في المدينة لما وصل الناس إلى المدينة النبي الآن يريد أن يؤسس دولة إسلامية متماسكة مترابطة فهؤلاء يختلفون عن هؤلاء فبدأ النبي بقضية المؤاخاة فآخى بين المهاجرين والأنصار والأمر كان صعبا فالأنصار بينهم قتال وبينهم حروب لسنوات طويلة الآن يريد النبي أن يؤلف بين الأنصار بعضهم بعضا وكذلك بين الأنصار والغرباء المهاجرين الذين ألفوا عليهم</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:12 – 19:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s06.mp3" data-label="٦" data-range="16:12–19:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فبدأ النبي يؤلف بين قلبين قلبين. فلان مع…</h3>
+  <p>فبدأ النبي يؤلف بين قلبين قلبين. فلان مع فلان، حمزة مع زيد، وجعل علي بن أبي طالب معه، وهكذا يؤلف الله قلوبهم. القضية ربانية، الرب عز وجل هو الذي يؤلف بين القلوب. وكان ممن ألف بينهم رجل اسمه سعد بن الربيع الأنصاري. فآخى بينه ﷺ وبين عبد الرحمن بن عوف المهاجري. وكان عبد الرحمن تاجراً في مكة لكن أهل مكة سلبوه كل ماله. فلما نزل على سعد بن الربيع، شوفوا الآن التضحية وانظروا إلى الإيثار قسم نصف ماله لعبد الرحمن بن عوف ونصف بيته لعبد الرحمن بن عوف.</p><p>وكان عبد الرحمن وحيداً قال عندي زوجتان، سعد يقول له، قال اختر أيهما تشاء أطلقها فتتزوجها. فابتسم عبد الرحمن بن عوف قال أمسك عليك مالك وأمسك عليك زوجك بارك الله لك فيهما لكن دلني على السوق. عبد الرحمن بن عوف رجل تاجر يعرف كيف يكسب تجارته. فخرج عبد الرحمن بن عوف ثم رجع آخر النهار بيده بضع دريهمات، ثم اليوم الثاني، ثم اليوم الثالث حتى بدأ يكسب أكثر وأكثر حتى رآه النبي يوماً من الأيام تغير وجهه، قال ما بالك يا عبد الرحمن؟ قال تزوجت يا رسول الله.</p><p>قال وما أمهرتها؟ ما أصدقتها؟ ما أعطيت من مهر وصداق؟ قال قدر نواة ذهباً وهكذا. أغناه الله بكسب يده. أما الأنصار فقد ضربوا أروع الأمثلة. الكل منهم يتبرع بأمواله، يتبرع ببيته، يؤوي فقراء المهاجرين مع أنهم لا تربطهم قرابة بين هؤلاء وهؤلاء. الأنصار يحبون من هاجر إليهم</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:06 – 22:49</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s07.mp3" data-label="٧" data-range="19:06–22:49">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">حبا القضية حب. قلب تألف ولا يجدون في…</h3>
+  <p>حبا القضية حب. قلب تألف ولا يجدون في صدورهم حاجة مما أوتوا بل أكثر ويؤثرون على أنفسهم ولو كان بهم خصاصة لو كان الواحد منهم محتاجا للمال يتبرع به. محتاجا للبيت يؤثره لأجل من؟ أخيه المهاجرين. فتأسست دولة من من أعظم الدول ألفة كيف كانوا متفرقين؟ وكيف كانوا متعادين؟ وكيف كان يحارب بعضهم بعضا؟ ومع هذا الف الله بين قلوبهم فتأسست دولة إسلامية عظيمة قلوب بعضها متآلفة مع بعض هذه أول قواعد هذه الدولة المباركة.</p><p>كان الناس في المدينة إذا حل وقت الصلاة جاءوا للمسجد يصلون ولم يكن هناك شيء ينبههم أن الصلاة قد حان وقتها. اتخذ الناس وفكروا أن يتخذوا بوقا كاليهود لكن الأمر لم يقبل به النبي ﷺ. ثم فكر بعضهم أن يتخذوا ناقوسا كالنصارى لكنه لا يقبل. حتى جاءه رجل أنصاري اسمه عبد الله بن زيد رأى في المنام رؤيا. رأى أن رجلا عليه ثوبين أو ثوبان أخضران وبيده ناقوس. فإذا به يقول هل تبيعني هذا الناقوس؟ قال ما تصنع به؟ قال انبه الناس على الصلاة.</p><p>قال أفلا ادلك على خير منه؟ قال بلى. قال قل الله أكبر. الله أكبر. الله أكبر. الله أكبر. أشهد أن لا إله إلا الله. أشهد أن لا إله إلا الله. أشهد أن محمدا رسول الله وعلّمه الأذان. فألقاه على النبي ﷺ وأخبره به فعلم النبي إنها إشارة على تنبيه الصلاة فقال النبي له أخبر بها بلالا على بلال قال ولما يا رسول الله؟ قال فأنه اندى صوت منك فإذا ببلال كلما حان وقت الصلاة قام على بيت امرأة من بني النجار أطول الناس بيوتا عند المسجد فيرقى بلال ويكبر مناديا بالصلاة ويكبر الناس بتكبيره كلما حل وقت الصلاة قام بلال يؤذن بها وهكذا شرع الأذان لكل صلاة.</p><p>اليهود يعيشون في المدينة ومن بداية وصول النبي إلى المدينة بدأوا بالعداوة له يهود طبيعتهم مع كل الأنبياء مع أنهم كانوا ينتظرون النبي وكانوا يتوعدون الناس به ومع هذا أول ما وصلت</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">22:49 – 25:51</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s08.mp3" data-label="٨" data-range="22:49–25:51">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">تقول صفية بنت حيي بن أخطب وكانت يهودية…</h3>
+  <p>تقول صفية بنت حيي بن أخطب وكانت يهودية قبل أن تدخل بالإسلام وتكون أما للمؤمنين رضي الله عنها تقول كنت أحب أبنائي أبي لي أبوها سيد قومه حيي بن أخطب تقول وكنت جالسة فدخل علي في اليوم الذي وصل فيه الرسول إلى قباء تقول وكنت جالسة في البيت إذ دخل علي أبي وعمي ياسر بن أخطب حيي وياسر يقول فعرفت في وجهيهما أن شيئا قد حصل تقول فكنت أحاول أن ألعب مع أبي لكنه لم يلتفت إلي ما الذي حدث؟ ماذا جرى؟ تقول فسأل عمي ياسر سأل أبي أهو هو؟ يعني هو الرسول الذي نجده عندنا في الكتاب؟ فقال لحيي بن أخطب نعم هو أي هو الذي وجدناه عندنا في الكتاب والذي بشرنا به الناس فقال ياسر لحيي أثبت منه؟ تأكدت أنه هو النبي الموعود؟ قال نعم تثبّتت إنه هو فقال ياسر لحيي بن أخطب وماذا سوف تصنع؟ قال والله عداوته ما بقيت الله أكبر يعرف أن نبي ومتأكد أنه نبي فينتظره ويبشر الناس به ثم لما تثبت قال عداوته ما بقيت الذين آتيناهم الكتاب يعرفونه يعرفونه كما يعرفون أبناءهم متأكدين من أنه هو رسول الله كما يتأكد الواحد من أبنائه يعرفونه كما يعرفون أبناءهم وإن فريقا منهم ليكتمون الحق وهم يعلمون الله أكبر يوم يعرف اليهود أن الله يبعث إليهم نبيا فيصرون على عداوته أفكلما جاءكم رسول بما لا تهوى أنفسكم استكبرتم ففريقا كذبتم وفريقا تقتلون رجل من أحبار اليهود من علماء اليهود اسمه عبد الله بن سلام يقول لما سمعت بمقدم النبي كنت على نخلة</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">25:51 – 28:57</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s09.mp3" data-label="٩" data-range="25:51–28:57">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">تقول يقول فكانت عمتي عندي يقول فلما سمعت…</h3>
+  <p>تقول يقول فكانت عمتي عندي يقول فلما سمعت بأن الرسول أقبل في المدينة قلت الله أكبر قالت عمتي قبحك الله لو سمعت بموسى بن عمران ما زدت على هذا فقلت يا عمتي هو وموسى إخوان هذا نبي وهذا نبي فقالت لي عمتي أهو النبي الذي بشرنا به أنه يبعث في نسم الساعة قلت نعم يا عمتي نعم أنه هو يقول فذهبت إليه فنظرت إلى وجهه فعلمت أول ما رأيته أن هذا الوجه ليس بوجه كذاب هذا عالم من علماء اليهود يقول فجلست عند النبي واعلنت اسلامي ثم قلت يا رسول الله أن يهود قوم بهت فإذا جاؤوك فسلهم عني يعني اختبرهم فيني فأراد أحبار اليهود أن يأتوا إلى رسول الله يختبرون النبي ويسلون النبي ﷺ يقول فاختبأت عند الرسول في حائط اختبا وراء جدار فلما قدم أحبار اليهود يسألون النبي عن دينه وعن إسلامه قال النبي لهم ما تعدون عبد الله بن سلام فيكم؟ قالوا هو حبرنا وابن حبرنا هو سيدنا وابن سيدنا قال النبي لهم أرأيتم لو أسلم قالوا نعيذه بالله أن يسلم عبد الله بن سلام يسلم هذا حبر وعالم عندنا فخرج عبد الله بن سلام يقول أمامهم أشهد أن لا إله إلا الله وأن محمدا رسول الله فلما نظروا إليه تغيرت وجوههم وقالوا هو شرنا وابن شرنا الله أكبر قبل قليل سيدنا وابن سيدنا الآن شرنا وابن شرنا قال عبد الله يا رسول الله ارايت أنهم يهود قوم بهت بدأوا بالعداوة لرسول الله منذ أن قدم النبي المدينة مع أنهم يعرفون أنه رسول الله لما نظم النبي ﷺ العلاقة بين المسلمين في المدينة بقي من اليهود الذي الذي يجاورونهم بنو قينقاع بنو النضير بنو قريظة أقرب الكفار لهم</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">28:57 – 32:02</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s10.mp3" data-label="١٠" data-range="28:57–32:02">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فنظم النبي ﷺ العلاقة بينه وبينهم. لهم كل…</h3>
+  <p>فنظم النبي ﷺ العلاقة بينه وبينهم. لهم كل الحقوق. له ما لهم وعليه ما عليهم. كان من أساس هذا العقد الذي بينه وبينهم لا إكراه في الدين. فلم يلزمهم بدينه ولم يجبرهم على عقيدته بل تركهم على دينهم. لكن هذه أول علاقات دولية بين النبي وبين غيره من الكفار. وعاش اليهود بالقرب من النبي ﷺ يتمتعون بكامل حقوقهم. لكن المشركين في مكة لم يتركوا النبي وأصحابه على حالهم. فاتصلوا بمن؟ برأس النفاق عبد الله بن أبي بن سلول.</p><p>يحرضونه على مقاتلة محمد وأصحابه. فقالوا لعبد الله بعد أن اجتمعوا به قال كبير المشركين لعبد الله آويتم محمدا والصباة وهم قد خرجوا من عندنا فإما أن تقاتلوهم أو تخرجوهم أو والله لنقاتلنكم فنقتل مقاتلتكم ونستبيح نساءكم. فإذا بعبد الله بن أبي استغل الفرصة وحرض قومه على رسول الله. لكنهم لما سمعوا مقالة النبي ﷺ قال لهم تريدون أن تقتلوا إخوانكم وأبناءكم تراجع الجميع وانفضوا من حول عبد الله بن أبي بن سلول.</p><p>ظل الوضع صعبا في بداية استقرار النبي في المدينة. وكان الخطر يداهم الصحابة والمؤمنين. حتى تقول عائشة تقول في مرة من المرات كنت مع النبي في مكانه الذي جعل له تقول فسمعته يقول ليت رجلا صالحا يحرسنا الليلة. ليت رجلا صالحا من أصحابي يحرسني الليلة. تقول عائشة فسمعنا خشخشة سلاح عند باب البيت. فقال النبي من؟ فقال أنا سعد بن أبي وقاص يا رسول الله. قال النبي له ما الذي جاء بك؟ قال سعد خفت عليك يا رسول الله فجئت أحرسك.</p><p>الله عز وجل بعثه. فاطمأن النبي ﷺ. فنامت الليلة. ثم بعدها ظل الصحابة يتناوبون على حراسة رسول الله. هذه أول أيام الرسول في المدينة. حتى أنزل الرب عز وجل يطمئن النبي والله يعصمك</p>
+</section><section class="seg" id="s11">
+  <div class="seg-head">
+    <div class="seg-num">١١</div>
+    <div class="seg-time">32:02 – 35:19</div>
+    <button class="seg-play" type="button" data-src="audio/ep13/s11.mp3" data-label="١١" data-range="32:02–35:19">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">والله يعصمك من الناس، فقال النبي ﷺ لأصحابه…</h3>
+  <p>والله يعصمك من الناس، فقال النبي ﷺ لأصحابه اتركوني فأن الله عز وجل قد عصمني، أي الله عز وجل قد حفظني، الله يحفظ نبيه، الله يرعاه، الله عز وجل يكلاه. مرت الأيام والمشركون يحاولون أن يجدوا فرصة للانقضاض على رسول الله وعلى أصحابه، كيف افلتوا منا؟ خرج سعد بن معاذ من الأنصار يريد الحرم وزيارة الكعبة فنزل عند أمية بن خلف فقال سعد لأمية جد لي وقتا أطوف فيه بالبيت يكون خاليًا فوجد فرصة قال الآن طف وخرج معه أمية بن خلف، فرآه من أبو جهل قال من معك يا أمية؟ قال هذا سعد بن معاذ فقال أبو جهل آويتم الصباة وتطوفون بالامنين والله لا ندعكم يريدون أن يصدوا الناس عن البيت الحرام فقال سعد بن معاذ قال والله لئن منعتنا من أن نطوف بالبيت لنمنعنكم طريقكم إلى الشام فكان أبا جهل فزع من مقولته قال والله لو لم يكن معك أبو صفوان يعني أمية ما عدت لأهلك سالما فخرج سعد إلى رسول الله يخبره أن المشركين منعوه حتى الطواف بالبيت مرحلة الخطر اشتدت الآن اذى قريش زاد انتم لا تملكون هذا البيت هذا البيت بناه إبراهيم، هذا بيت الله جل وعلا، هذا جعل للزيارة والعبادة، هذا أول بيت وضع للناس ولكن خبث قريش ومكرهم جعلهم يصدون الناس حتى عن البيت مرت الأيام اشتد الخطر على النبي وأصحابه في المدينة صار كل واحد لا ينام إلا والسلاح معه في مثل هذه الأيام والفترة الأولى في المدينة أنزل الرب عز وجل الأذن بمرحلة جديدة وهو القتال في سبيل الله أذن للذين يقاتلون بأنهم ظلموا وإن الله على نصرهم لقدير فأخبر النبي أصحابه أن الله عز وجل أمرنا بالقتال في سبيله وحث الصحابة على التدرب للقتال والتجهز للجهاد في سبيل الله</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١١ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثالثة عشرة: بداية المرحلة المدنية»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch12.html"><div class="sira-num">١٢</div><div><b>الحلقة السابقة: الهجرة إلى المدينة المنورة</b><small>٣١:١٨ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

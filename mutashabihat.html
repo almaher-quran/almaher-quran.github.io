@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>المتشابهات — الماهر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/mutashabihat.css">
+</head>
+<body data-page="index">
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="container mts-wrap">
+  <section class="block" style="padding-top:8px">
+    <div class="mts-hero">
+      <span class="mts-kicker">موسوعة المتشابهات</span>
+      <h2 class="section-title">المتشابهات</h2>
+      <p class="mts-lead">آيات تتشابه ألفاظها في مواضع مختلفة، مع بيان الفرق بينها كلمةً كلمة. اختر سورة لتبدأ.</p>
+      <div class="mts-stats" id="stats"></div>
+    </div>
+
+    <div class="mts-tools">
+      <div class="mts-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+        <input id="q" type="search" placeholder="ابحث باسم سورة أو كلمة من آية…" aria-label="ابحث باسم سورة أو بكلمة من نص الآيات">
+      </div>
+      <div class="mts-seg" id="sort" role="group" aria-label="ترتيب السور">
+        <button type="button" data-sort="n" aria-pressed="true">الترتيب</button>
+        <button type="button" data-sort="count" aria-pressed="false">الأكثر متشابهات</button>
+      </div>
+    </div>
+
+    <div class="mts-grid" id="grid"></div>
+    <p class="mts-empty" id="noresult" style="display:none">مفيش سورة أو آية بالكلمة دي.</p>
+
+    <section class="mts-hits" id="hits" hidden aria-live="polite">
+      <p class="mts-hits-head" id="hitshead"></p>
+      <div class="mts-hits-list" id="hitslist"></div>
+      <button type="button" class="mts-more" id="hitsmore" hidden>عرض المزيد</button>
+    </section>
+    <p class="mts-note" id="missing" style="display:none"></p>
+
+    <div id="credit"></div>
+  </section>
+</div>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script src="/assets/mutashabihat.js"></script>
+</body>
+</html>

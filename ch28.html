@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثامنة والعشرون: حجة الوداع | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-6">السيرة النبوية</a><span>›</span><span>الحلقة الثامنة والعشرون</span></div>
+<h1 class="sira-h1">حجة الوداع</h1>
+<div class="sira-meta"><span>الحلقة الثامنة والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٢٨:٤٨ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب السادس: حنين وتبوك والوداع</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep28/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s01.mp3" data-label="١" data-range="0:00–2:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بعد أن عاد النبي ﷺ من تبوك منتصرا…</h3>
+  <p>بعد أن عاد النبي ﷺ من تبوك منتصرا هابته حتى الروم وكل القبائل هابوا رسول الله ﷺ. في المدينة قرر النبي ﷺ أن يحج بعد هذا العام وكانت السنة التاسعة للهجرة. فقرر أن يحج في السنة العاشرة لكن قبل أن يحج لابد أن يرسل هذه السنة أقواما إلى الناس في مكة يخبرونهم أن هذه السنة هي آخر سنة للمشركين. فأرسل ٣٠٠ إنسان للحج في تلك السنة. بعد أن انتهى رمضان في السنة التاسعة وانتهى شوال في تلك السنة ودخل ذو القعدة أرسل ٣٠٠ صحابي إلى مكة يؤدوا مناسك الحج على رأسهم أبو بكر الصديق.</p><p>وفي الطريق وأبو بكر معهم التحق بهم علي بن أبي طالب رضي الله عنه. فسأله أبو بكر أأمير أم مأمور؟ هل عينك النبي علي وعلى القافلة أميرا أم عينك مأمورا؟ قال بل مأمور أرسلني بسورة براءة. أنزلت على النبي سورة التوبة. فلما وصل أبو بكر في الحج وحج مع الناس وكان في الحج مشركون وبعضهم لم يتستر من عورته في يوم النحر يوم العيد أذن أبو بكر وأرسل مؤذنه ألا يدخل الجنة كافر ولا يحج بعد هذا العام مشرك ولا يطوفن بالبيت عريان ومن كان معه عهد مع رسول الله فعهده إلى مدته وإلا فعهده أربعة أشهر.</p><p>ثم قام علي يقرأ على الناس سورة براءة. براءة من الله ورسوله إلى الذين عاهدتم</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:59 – 6:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s02.mp3" data-label="٢" data-range="2:59–6:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">العام التاسع للهجرة يسمى عام الوفود الوفود تقبل…</h3>
+  <p>العام التاسع للهجرة يسمى عام الوفود الوفود تقبل على المدينة من كل اتجاه إلى رسول الله ﷺ تأتي إلى المدينة من شمالها وجنوبها وشرقها وغربها من كل حدب وصوب تتجه إلى مدينة رسول الله القلوب والأفئدة تعلقت بهذا المكان وبرسول الله تحديدا لأن الله عز وجل وعده وصدق الله وعده الناس يدخلون في دين الله أفواجا يأتون يسألونه عن الدين فلا يخرجون إلا مؤمنين موحدين الأفواج تقبل على مدينة رسول الله يقول عمرو بن سلمة كنا في مكان فيه ماء ممر الركبان وكثرت الركبان باتجاه المدينة فسألهم أبي أين تذهبون؟ فكان كل ركب يقول نحن نذهب إلى مدينة فيها رجل يقول إنه رسول الله نذهب إليه أما مسلمين أو يسألونه فلا يخرجون إلا مسلمين وعد الله لنبيه تحقق ما ترك الله بيت مدر ولا وبر إلا أدخله هذا الدين أشد الناس عداوة لرسول الله جاءوا إليه يبايعونه جاء وفد من عبد القيس عليهم رجل اسمه الأشج ابن عبد القيس هذا الرجل أعجب النبي به حتى قال إن فيك خصلتين يحبهما الله الحلم والأناة ففرح الرجل قال</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:23 – 9:01</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s03.mp3" data-label="٣" data-range="6:23–9:01">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أخصلتان جبلهما الله عليهما، أم تخلقت بهما؟ قال:…</h3>
+  <p>أخصلتان جبلهما الله عليهما، أم تخلقت بهما؟ قال: بل جبلك الله عليهما. جاء وفد دوس إلى رسول الله، أما وفد دوس كان إسلامهم بسبب الطفيل. ابن عمرو الدوسي أسلم قديما، ذهب وحاول في قومه فلم يسلموا، جاء إلى رسول الله مرات يشتكي من قومه حتى قال: يا رسول الله، ادع عليهم فقد آذوني، فرفع النبي يديه وقال: اللهم اهد دوسا، اللهم اهد دوسا، اللهم اهد دوسا وات بهم. وفعلا جاء الطفيل بهم ٨٠ بيت من قريته كلهم يدخلون في دين الله، ورأيت الناس يدخلون في دين الله أفواجا، إنه عام الوفود، عام الإسلام.</p><p>لنتخيل: في السنة الثامنة النبي يذهب إلى مكة بعشرة آلاف يفتحها، وبعدها بسنتين فقط في حجة الوداع أكثر من ١٢٤ ألفا هكذا تكاثر وتقاطر الإسلام في كل البيوت وفي كل الأماكن. جاء وفد إلى رسول الله يقبل على الدين ويدخلوا في الإسلام حتى أسلم فيهم رجل من بني زهير. أخوه كان شاعرا اسمه كعب بن زهير. والنبي أرسل لكل من كان يهجوه ويؤذيه أن يقتل من أكابر المجرمين إلا كعب بن زهير كان خائفا فأرسل إليه أخوه أن يقبر على رسول الله مسلما فإن النبي يقبل من جاءه مؤمنا مسلما.</p><p>فإذا بكعب بن زهير يريد الإسلام يدخل المدينة متسللا حتى جاء إلى رجل من بني جهينة وجلس عنده يريد الإسلام، دخل مؤمنا مسلما، فأشار إليه الأنصاري أن يصلي الفجر مع رسول الله ويقبل عليه لكنه تكلم بكلام والنبي كان يرسل ليقتل كل من هجاه وتكلم فيه. فجلس وصلى الصبح والنبي لم يره من قبل، وبعد أن صلى الصبح أشار إليه الأنصاري أن قم. فوضع يده في يد رسول الله والنبي لا يعرفه قال: يا رسول الله إن كعب بن زهير يريد أن يقبل إليك مسلما فهل تقبله؟ قال: نعم أقبله، وما أرسلناك إلا رحمة للعالمين.</p><p>قال: فأنا سعد بن زهير. فسمع الصحابة فقام رجل من الأنصار قال: أذن لي يا رسول الله أضرب عنقه. قال: لا</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:01 – 12:15</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s04.mp3" data-label="٤" data-range="9:01–12:15">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لا هذه رحمة، هذه رحمة رسول الله، قال…</h3>
+  <p>لا هذه رحمة، هذه رحمة رسول الله، قال قد جئت تائبا وقبلناه، قد جئت تائبا وقبلناه، خرج الشاعر كعب بن زهير فرحا مسرورا فأخذ يقول شعرا، بأنت سعاد فقلبي اليوم متبول، متيم أثرها لم يفد مكبول، انبئت أن رسول الله اوعدني والعفو عند رسول الله مأمول، مهلا هداك الذي أعطاك نافلة القرآن فيها مواعظ وتفصيل، لا تأخذن بأقوال الوشاة ولم أذنب ولو كثرت في الأقاويل، أن الرسول لنور يستضاء به مهند من سيوف الله مسلول، قال شعرا طويلا يمدح الرسول ﷺ من شدة فرحه، وهكذا ينتشر الإسلام كما وعد الله نبيه.</p><p>نبي رب العالمين، الصادق الهادي الامين، الطاهر الدمث الذي للحق صار معلما، للحق صار معلما. توالت الوفود على رسول الله ﷺ، منها وفد من نجران، كانوا من النصارى في الجنوب، قدموا إلى النبي ﷺ بعد أن سمعوا به، وسمعت العرب كلها به، قدموا إلى النبي وعلى رأسهم ثلاثة، العاقب والسيد والأسقف، فاجتمعوا بالنبي ﷺ يسألونه بعض الأسئلة، من اسئلتهم أنهم سألوه عن عيسى بن مريم عليه السلام، فأنزل الرب عز وجل آيات في عيسى، أن مثل عيسى عند الله كمثل آدم خلقه من تراب ثم قال له كن فيكون، الحق من ربك فلا تكونن من الممترين، فلما قرأها ﷺ عليهم لم يقبلوا بها، قالوا كيف يكون عيسى مثل آدم وهم كانوا يؤلهون عيسى عليه السلام، قال لهم هذا هو الحق،</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:15 – 15:30</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s05.mp3" data-label="٥" data-range="12:15–15:30">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلا تشكوا فيه. قالوا إذا أن لم يكن…</h3>
+  <p>فلا تشكوا فيه. قالوا إذا أن لم يكن إلا هذا ما تقوله في عيسى فإننا نتحداك، فدعاهم النبي ﷺ للمباهله. قالوا كيف؟ قال نخرج جميعا ونخرج أطفالنا وأبناءنا ونسائنا ونجتمع أنا وانتم ومن كان كاذبا ندعو الله أن تنزل عليه اللعنة. قالوا إذا نفعل. فلما أصبح الصباح نادى النبي الحسن والحسين وفاطمة فرضي الله عنهم اجمعين. وجاء بالثلاثه يطبق الآية التي انزلها الرب عز وجل، فلما راوه خافوا، فقل تعالوا ندعو ابناءنا وأبناءكم ونسائنا ونسائكم ثم نبتهل فنجعل فنجعل لعنة الله على الكاذبين.</p><p>فلما راوا رسول الله اخرج ابناءه ونسائه خافوا ولم يخرجوا إليه ورجعوا إلى قومهم، وفرض النبي عليهم الجزية وقيل أن اكثرهم دخل في الإسلام. جاء وفد اسمه وفد تجيب وكذلك دخلوا في دين الله جل وعلا، وفد اسمه وفد طيء جاءوا للرسول وفيهم رجل اسمه زيد الخيل. يقول النبي ﷺ يقول كل العرب لما ذكروا بفضل رأيتهم وجدتهم أقل مما ذكروا إلا زيد فإنه أكثر مما ذكر فيه. فلما رآه النبي قال أنت زيد الخير. قال النبي ﷺ أنت زيد الخير، سماه زيد الخير لما راى فيه من خير ومن فضل.</p><p>وفود تلو وفود حتى جاء وفد اسمه وفد بني حنيفة، فدخلوا في دين الله جل وعلا وكان فيهم رجل اسمه مسيلمة. هذا الرجل كان في قلبه مرض أراد أن يشرك النبي ﷺ بحكمه، ومن أنت حتى يشركك النبي؟ فأخبره النبي أن الأرض لله يورثها من يشاء من عباده، فأظهر في قلبه الحقد على رسول الله، فلما رجع إلى قومه تظاهر بأنه نبي بعد رسول الله واظهر النبوة. توالت الوفود تلو الوفود تأتي إلى المدينة تسأل النبي عن هذا الدين واكثرهم دخل في دين الله ورأيت الناس يدخلون في دين الله أفواجا.</p><p>في محمد خلق عظيم وبحبه من لا يهيم والله جل جلاله صلى عليه وسلما. في العام العاشر للهجرة أرسل النبي ﷺ معاذا إلى اليمن.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:30 – 18:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s06.mp3" data-label="٦" data-range="15:30–18:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ونبهه إلى أمر قال يا معاذ لعلك لا…</h3>
+  <p>ونبهه إلى أمر قال يا معاذ لعلك لا تلقاني بعد عامي هذا، فحزن رضي الله عنه حزنا أليما شديدا كيف لا يلقى حبيبه ﷺ، ثم قال له لعلك تمر على مسجدي وعلى قبري في العام العاشر قرر النبي ﷺ أن يخرج إلى الحج فأعلم القبائل حوله والعرب كلهم سمعوا أن رسول الله سيحج إلى البيت الحرام فجاءت القبائل والوفود تلو الوفود إلى المدينة كلها تريد الحج مع رسول الله. فلما اقترب ذو القعدة من تلك السنة خرج النبي من المدينة وخرج معه الوف مؤلفة من الناس من المؤمنين الموحدين كلهم يريد الحج مع رسول الله يقتدي بالنبي حذو القذة بالقذة، فلما وصل إلى ذي الحليفة قال: أمرت أن أصلي في هذا الوادي المبارك فصلى فيه ﷺ صلاة الظهر والعصر ثم طيبته عائشة رضي الله عنها طيبته بأطيب الطيب ثم أحرم وأهل بعمرة في حجة وساق معه الهدي إبلا كثيرة تقدر بالمئة ساقها النبي ﷺ متوجها إلى بيت الله الحرام معه جمع كبير من المؤمنين لا يحصيهم إلا الله جل وعلا عدد كبير كلهم جاءوا ملبين يقولون لبيك اللهم لبيك لبيك لا شريك لك لبيك أن الحمد والنعمة لك والملك لا شريك لك الأرض كلها تسمع تلبية المؤمنين الموحدين في العام العاشر من الهجرة يسير النبي من المدينة إلى مكة المكرمة ليتم حجه لأول مرة يحج النبي ﷺ ولعله آخر الحج إلى هذه السنة ليجتمع من المؤمنين عدد أكبر يتعلم هديه في الحج، فلما دخل البيت الحرام ذهب إلى الركن فاستلمه والناس وراءه فطاف بالبيت سبعا يدعو الله جل وعلا ويثني عليه ويحمده ثم توجه إلى الصفا ودعا ربه جل وعلا معتمرا في بداية الأمر ودعا الله وكبره</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">18:06 – 21:05</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s07.mp3" data-label="٧" data-range="18:06–21:05">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في يوم الثامن من ذي الحجة، يوم التروية،…</h3>
+  <p>في يوم الثامن من ذي الحجة، يوم التروية، ذهب النبي ﷺ إلى منى. ومن لم يكن محرما أحرم بالحج. صلى في منى صلاة الظهر ثم العصر والمغرب والعشاء والفجر قصرا بغير جمع. ثم بعد أن طلعت الشمس في اليوم التاسع توجه النبي إلى عرفة في خير يوم طلعت فيه الشمس. نزل في نمرة تحت قبة له وجلس فيها إلى أن زالت الشمس، دخل وقت الظهر. ثم دفع إلى الوادي. معه من الناس ما يزيد على ١٢٤ ألفا من المؤمنين الموحدين.</p><p>لأول مرة منذ قرون يجتمع أولئك الموحدون المؤمنون في هذه البقعة الطاهرة في خير يوم طلعت فيه الشمس. قام النبي ﷺ خطيبا في الناس في ذلك الوادي. وكان فيما قال، أيها الناس إن الزمان قد استدار كهيئته يوم خلق الله السماوات والأرض.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:05 – 24:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s08.mp3" data-label="٨" data-range="21:05–24:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">السنة اثنا عشر شهرا منها أربعة حرم، ثم…</h3>
+  <p>السنة اثنا عشر شهرا منها أربعة حرم، ثم قال ﷺ، اعاد بعض الكلام في اليوم الذي بعده، قال ﷺ، أن كل شيء في الجاهلية تحت قدمي موضوع، وأن دماء الجاهلية موضوعة، وأول دمائنا أضع دم ابن ربيعة بن الحارث، وأن ربا الجاهلية موضوع، وأول ربا أضعه ربا العباس بن عبد المطلب، ثم خطب الناس والصحابة ينقلون صوته، وكان فيما قال، استوصوا بالنساء خيرا، استوصوا بالنساء خيرا، استوصوا بالنساء خيرا، اتقوا الله في النساء، وكان فيما قال، تركت فيكم ما أن تمسكتم به لن تضلوا بعدي كتاب الله وسنتي، وكان فيما قال، أن سأل الناس: إنكم ستسألون عني غدا، فماذا انتم قائلون؟ قالوا كل الناس يتكلمون ١٢٤ ألف حاج وحاجة، يقولون قد أديت ونصحت وبلغت، فأشار إلى السماء بأصبعه، ثم إلى الناس قال اللهم فاشهد، اللهم فاشهد، اللهم فاشهد، إذا الناس كلهم يقولون قد اديت وبلغت، ثم بعد أن خطب الخطبة أمر بلالا فأذن، ثم اقام، ثم صلى الظهر والعصر جمعا وقصرا في هذا اليوم، خير ايام العام أنزل الله عز وجل في السنة العاشرة في اليوم التاسع في يوم عرفة أنزل الرب اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام دينا، عمر لما سمعها من الرسول بكى، قال ما يبكيك يا عمر؟ قال يا رسول الله كل شيء قد اكتمل فأنه لابد أن ينقص، قال صدقت يا عمر، صدقت يا عمر، اليوم تم الله عز وجل دينه، ثم دفع النبي ﷺ ركب ناقته، ثم ذهب إلى الموقف في عرفة، وظل يدعو الله حتى غربت الشمس، بعد أن غربت الشمس دفع إلى مزدلفة، فصلى فيها المغرب والعشاء جمعا وقصرا، ثم نام إلى الفجر، وبعد أن أذن الفجر صلى، ثم ذهب إلى المشعر الحرام، ووقف يدعو الله جل وعلا، فاذكروا الله عند المشعر الحرام واذكروه كما هداكم، لكن قبل أن تطلع الشمس وأسفرت السماء ذهب إلى منى، ركب ناقته وتوجه إلى منى إلى جمرة العقبة الكبرى</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">24:04 – 27:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s09.mp3" data-label="٩" data-range="24:04–27:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم أخذ سبع حصيات وقال للناس على مثل…</h3>
+  <p>ثم أخذ سبع حصيات وقال للناس على مثل هذا فارموا، خذوا عني مناسككم، فلعلي لا ألقاكم بعد عامي هذا. كبر الله مع كل حصاة، الله أكبر، الله أكبر، الله أكبر. ثم بعد أن رمى سبع حصيات نادى بالإبل مئة بدنة، جيء بها فنحر ثلاثا وستين بيده، ثم ترك سبعا وثلاثين لعلي بن أبي طالب ينحرها، تم المئة. ونحر من الإبل عدد سنوات عمره، ثم أكل منها وأطعم البائس والفقير، ثم حلق ﷺ وتحلل هذا التحلل الذي لم يكن تحلل قبله ﷺ، وهو التحلل الأصغر.</p><p>ثم توجه إلى البيت الحرام. بعد أن تحلل النبي ﷺ من إحرامه، ركب ناقته وتوجه إلى البيت الحرام ليتم حجه. أفاض مع الناس كما أمره الرب عز وجل، ثم أفيضوا من حيث أفاض الناس. أي أنتم كالناس، الناس تفيض إلى البيت الحرام كالأمواج، خرجوا إلى البيت الحرام ليؤدوا طواف الإفاضة وهو ركن من أركان الحج. طاف النبي ﷺ في اليوم العاشر من ذي الحجة وخطب الناس أيضا خطبة أعاد جزءا مما خطب بالأمس في اليوم التاسع.</p><p>وكان مما قال أن سأل الناس، أيها الناس أي شهر هذا؟ فقال الناس الله ورسوله أعلم. فسكت حتى ظن الصحابة أنه سيسميه بغير اسمه، قال أليس ذا الحجة؟ قالوا بلى يا رسول الله. ثم سألهم أي بلد هذا؟ قالوا الله ورسوله أعلم. فسكت حتى ظن الناس سيسميه بغير اسمه، قال أليست البلدة يعني مكة؟ قال الناس بلى. قال أي يوم هذا؟ قالوا الله ورسوله أعلم. فسكت حتى ظن الناس أنه سيسميه بغير اسمه، قال أليس يوم النحر؟ قال الناس بلى يا رسول الله.</p><p>ثم قال ﷺ، فإن دماءكم وأموالكم وأعراضكم عليكم حرام كحرمة يومكم هذا في شهركم هذا في بلدكم هذا، ألا هل بلغت؟</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">27:00 – 28:48</div>
+    <button class="seg-play" type="button" data-src="audio/ep28/s10.mp3" data-label="١٠" data-range="27:00–28:48">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">اللهم فاشهد، ألا هل بلغت؟ اللهم فاشهد، ثم…</h3>
+  <p>اللهم فاشهد، ألا هل بلغت؟ اللهم فاشهد، ثم قال لهم: لا ترجعوا بعدي ضلالا يضرب بعضكم رقاب بعض. وأطال في الخطبة يوصي الناس ويذكرهم، ثم قال لهم: ليبلغ الشاهد منكم الغائب، فرب مبلغ أوعى من سامع. أقام النبي يوم العاشر والحادي عشر والثاني عشر والثالث عشر كلها في منى يذكر الله جل وعلا. [إنشاد] بات فيها ليلة ثم توجه إلى البيت الحرام فطاف الوداع، وداع هذا البيت، وربما لا يراه النبي مرة أخرى، ودع البيت ثم قفل راجعا إلى مدينته.</p><p>[إنشاد]</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثامنة والعشرون: حجة الوداع»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch27.html"><div class="sira-num">٢٧</div><div><b>الحلقة السابقة: معركة تبوك</b><small>٣٠:٥٦ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

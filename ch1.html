@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الأولى: حال العرب في الجاهلية | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-1">السيرة النبوية</a><span>›</span><span>الحلقة الأولى</span></div>
+<h1 class="sira-h1">حال العرب في الجاهلية</h1>
+<div class="sira-meta"><span>الحلقة الأولى من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>28:53 دقيقة</span><span>·</span><span>١٠ مقاطع</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep1/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:36</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s01.mp3" data-label="١" data-range="0:00–2:36">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بسم الله الرحمن الرحيم. الحمد لله والصلاة والسلام على…</h3>
+  <p>بسم الله الرحمن الرحيم. الحمد لله والصلاة والسلام على رسوله وعلى اله وصحبه اما بعد. ايها الاخوه والاخوات السلام عليكم ورحمه الله وبركاته. اهلا وسهلا بكم في حلقات مع الحبيب ﷺ. نتحدث عن خير البشر. عن سيد ولد ادم يوم القيامة ولا فخر. نتكلم عن الشفيع صاحب الشفاعة الكبرى يوم القيامة. نتحدث عن محمد ﷺ وكفى بهذا الحديث عنه شرفا. خير ما يقضي الانسان وقته وهو يتحدث عن حبيبه الذي هو خير واحب الينا من آبائنا وامهاتنا بل ومن أولادنا وبناتنا بل حتى من أنفسنا ومن الناس جميعا.</p><p>نتحدث عن الحبيب من ولادته إلى وفاته ﷺ. إلى وفاته اعظم مصيبه مرت على هذه الامه. نتحدث عنه قبل البعثه وبعد البعثه. نتجول في حياته قبل الهجره واثناء الهجره وبعد الهجره. نتحدث عن النبي محمد ﷺ في جهاده للاعداء. كيف كان اشجع الناس وكان يتقدم الناس في المعارك وكيف كان حليما مع من خالفه ومن عاداه. نتحدث عنه في السراء وفي الضراء. نتكلم عنه ﷺ فهو الحبيب الذي لولاه لكانت البشريه اليوم تعيش في ظلام دامس.</p><p>هو النور الذي ارسله الله للبشريه. هي الرحمه التي اهداها الله عز وجل للبشر فغير حالها وغير مجرى التاريخ. لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم حريص عليكم بالمؤمنين رؤوف رحيم. ان الحديث عنه ليس فقط لاجل الحديث بل لاجل الاقتداء به ﷺ. نقتدي به لما</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:36 – 6:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s02.mp3" data-label="٢" data-range="2:36–6:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لان طاعته سبب لدخول الجنة ومعصيته سبب لدخول النار…</h3>
+  <p>لان طاعته سبب لدخول الجنة ومعصيته سبب لدخول النار بل من اطاع محمدا فكانما اطاع الرب عز وجل ومن يطع الرسول فقد أطاع الله نتحدث عنه لانه كان يحبنا كيف لا نحبه أحد الصحابة بكى قال ما الذي يبكيك قال تذكرت الموت قال وما شان الموت قال إذا مت لن اراك ولن اجلس معك ولن اتحدث معك قال المرء مع من احب إذا احببتني سيجمعك الله بي يوم القيامة وفي الجنة نتحدث عن الحبيب لنتأسى به خطوة خطوة قال عن نفسه تركتكم على المحجة البيضاء ليلها كنهارها لا يزيغ عنها الا هالك لقد كان لكم في رسول الله أسوة حسنة لمن كان يرجو الله واليوم الاخر كونوا معنا خطوة خطوة نتعلم كيف عاش الحبيب ﷺ قبل ان نبدا مع الحبيب ﷺ لابد ان ناخذ لمحة عن الحياة في الجزيرة العربية وعن حال العرب فيها دينهم حياتهم الاجتماعية وضعهم السياسي كيف كانوا يعيشون في تلك الجزيرة اصل العرب كما قيل من قحطان وكلنا يذكر في قصص الأنبياء لما عاش اسماعيل عليه السلام ابن الخليل ابراهيم عليه السلام في مكة تزوج امرأة جرهمية من جرهم وجرهم ابن قحطان فاصل العرب يرجع إلى قحطان واسماعيل عليه السلام عاش العرب في الجزيرة العربية زمنا طويلا على التوحيد على توحيد الله جل وعلا يعبدون الله يطوفون بالبيت يحجون لله جل وعلا دينهم التوحيد عرب ويدينون بدين الله جل وعلا حتى حصل أمر تسبب به رجل واحد من انه عمرو بن لحي خرج من مكة كانت مكة على التوحيد قاصدا الشام وبالتحديد البلقاء فوجد فيها قوما يسمون العماليق فوجدهم يعبدون اصناما فاستغرب</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:00 – 9:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s03.mp3" data-label="٣" data-range="6:00–9:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ما هذا الذي تفعلون؟ قالوا هذه اصنام.</h3>
+  <p>ما هذا الذي تفعلون؟ قالوا هذه أصنام. قال ما تصنعون لها؟ قالوا نعبدها. قال ولما؟ قالوا له نستنصرها فتنصرنا ونستمطرها فتمطرنا. قال هذه تمطركم؟ هذه تنصركم؟ قالوا نعم جربناها سنين طويله. قال هل تعطوني منها؟ فاعطوه صنما. فاخذ صنما معه عمرو بن لحي. اخذ صنما من الشام وذهب به إلى مكه. استغرب أهل مكه ما هذا الذي تفعل يا عمرو؟ قال هذا صنم جئت به من الشام نعبده، نستمطره فيمطرنا ونستنصره فينصرنا.</p><p>ماذا؟ صنم يمطركم وينصركم؟ قال نعم. فاذا به يقنع أهل قريش وكانوا على التوحيد. واقتنعت القبائل حوله فصنعت اصناما وكل منها عبد من دون الله جل وعلا. حتى التلبيه التلبيه التي كانت لبيك اللهم لبيك، لبيك لا شريك لك لبيك كانت العرب تحج إلى البيت وتلبي غيروا حتى التلبيه. شيطان ادخل عليهم عباده الأصنام بسبب عمرو وغير حتى التلبيه. فكانوا يقولون لبيك اللهم لبيك لبيك لا شريك لك لبيك الا شريكا هو لك تملكه وما ملك.</p><p>بداوا بالتوحيد وختموا بالشرك. فقال الله عز وجل فيهم قال الله جل وعلا فيهم وما يؤمن اكثرهم بالله الا وهم مشركون. نعم دب الشرك بينهم انتشر الشرك بين العرب. كانوا على التوحيد لكن بدات الأصنام تنتشر بسبب من؟ بسبب رجل واحد اسمه عمرو بن لحي ادخل الشرك في جزيره العرب وراه نبينا ﷺ يجر في النار بسبب ادخاله الشرك للعرب والى جزيره العرب. انتشرت الأصنام في مكه وفي العرب واحياها. كان هناك رجل اسمه اساف وامراه اسمها نائله من قبيله جرهم فعل الفاحشه في جوف الكعبه فمسخهما الرب عز وجل حجرين فجعلت قريش لها صنمين يعبدانهما من</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:00 – 12:20</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s04.mp3" data-label="٤" data-range="9:00–12:20">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">من دون الله عز وجل. عبد مع ان الله…</h3>
+  <p>من دون الله عز وجل. عبد مع ان الله عز وجل عذبهما. انتشرت الأصنام في كل دار من دور العرب حتى ان الواحد منهم كان يتمسح بالأصنام قبل ان يسافر أي سفر، واذا عاد من سفره بدا بالأصنام يتمسح بها، يطوفون حولها، يستغيثون بها، وكانوا يقولون هؤلاء شفعاؤنا عند الله. تعبد من دون الله عز وجل، وكان أحدهم ربما صنع الصنم من تمر فيأخذه معه في السفر، فإذا جاع أكله. يأكل إلهه الذي يعبده. أصنام لا تنفع ولا تضر، لا تسمع ولا تبصر، تعبد من دون الله جل وعلا.</p><p>وكان أهل قريش يأتون بالذبائح والقرابين يذبحونها عند هذه الأصنام. يذبحونها يتقربون بها إلى هذه الأصنام، ذبائح تذبح لغير الله عز وجل. وكانوا لجهلهم يذبحون الذبائح، يقولون هذه لله كما يزعمون، وهذه لأصنامنا وآلهتنا. فما كان لله فهو يصل إلى شركائهم. وقالوا هذه لله بزعمهم وهذه لشركائنا، فما كان لشركائهم فلا يصل إلى الله، وما كان لله فهو يصل إلى شركائهم. هكذا كانوا يصنعون. كفار قريش بل العرب بدأت تكثر من صناعة وعبادة الأصنام، بل وجعلوا لهم بيوتا طواغيت يطاف حولها غير الكعبة.</p><p>فهذه اللات عبدتها ثقيف وجعلتها وجعلت عليها السدنة والحجاب، تقرب إليها القرابين وتزار وتشد إليها الرحال. اللات في ثقيف ومناة عند الأوس والخزرج في يثرب، وكذلك العزى في منطقة تسمى نخلة. هذه التي حكى الله عنها، افرايتم اللات والعزى ومناة الثالثة الاخرى الكم الذكر وله الانثى تلك إذا قسمة ضيزى ان هي الا اسماء سميتموها سموها باسماء وعبدوها من دون الله جل وعلا. هكذا انتشر الشرك والشيطان يؤزهم أزا، فالشيطان أغلى غاية عنده أن ينشر الشرك في الأرض.</p><p>الذبح لغير الله، دعاء غير الله، الطواف بغير الكعبة، العبادة لغير الله، السجود لغير الله، والركوع لغير الله جل وعلا. هذه انتشرت في مكة وما حولها من البلاد. وإذا بالشيطان يعشعش في بيوتهم وفي أسواقهم وفي نواديهم. بل كان كفار قريش يتشاءمون، فإذا أرادوا أن يسافروا سفرا</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:20 – 15:10</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s05.mp3" data-label="٥" data-range="12:20–15:10">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يطيرون اين يطير الى اليمين ام الى الشمال فاذا…</h3>
+  <p>يطيرون اين يطير إلى اليمين ام إلى الشمال فاذا كان إلى اليمين سلكوا هذا الطريق واذا كان إلى الشمال لم يسلكوا هذا الطريق يتشاءمون حتى من الاسماء حتى من الاصوات حتى من الايام حتى من كل شيء انتشر بينهم التشاؤم كثر العرافون كثر السحره والكهنه والمنجمون بينهم لانهم على غير هدي وعلى غير صراط بل وصل الامر في كفار قريش انهم إذا نزلوا بواد من الوديان كانوا يستعيذون بالجن والشياطين بسيد هذا الوادي من الجن من الشياطين فاذا نزلوا في واد يقولون نعوذ بسيد هذا الوادي من شر هذا الوادي ومن شر الشياطين وانه كان رجال من الانس يعوذون يعوذون برجال من الجن فزادوهم فزادوهم رهقا عبدوا الأصنام عبدوا الطواغيت عبدوا الشياطين ذبحوا لغير الله استعاذوا بغير الله استعانوا بغير الله دعوا غير الله عز وجل كل مظهر من مظاهر الشرك كان منتشرا في مكه وما حولها هذه بعض احوالهم كانت العرب تعيش حياه جاهليه حياه تعيسه على كل المستويات اما الحياة الدينيه كما ذكرنا فكانت تعبد الأصنام بل كانوا ينسبون الشرك وعباده الأصنام والاستقسام بالازلام إلى ابراهيم الخليل عليه السلام والى ابنه اسماعيل عليه السلام وكانوا يعلقون صورتيهما داخل الكعبه يستقسمان بالازلام بل كانت قريش وسائر العرب تعيش حياه تحرم الحلال وتحلل الحرام اتباعا للشياطين حتى الناقه الناقه التي تلد عشره من البنات سيبوها وحرموها حتى انزل الرب عز وجل ما جعل الله من بحيره ولا سائبة ولا وصيلة ولا حام</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:10 – 17:44</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s06.mp3" data-label="٦" data-range="15:10–17:44">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">هذه انواع من الابل كانوا يقطعون اذانها وكانوا يسيبونها…</h3>
+  <p>هذه انواع من الابل كانوا يقطعون اذانها وكانوا يسيبونها ويقلدونها ويضعون عليها علامات فلا تؤكل ولا تمس ولا تقرب، من الذي حرمها عليهم؟ الشياطين وهكذا حرمت عليهم الشياطين اشياء ما حرمها الرب عليهم، واحلت لهم الشياطين اشياء حرمها الرب عز وجل عليهم اما اليهود والنصارى فلم يكونوا احسن حالا اليهود لم يكن همهم الا جمع الاموال والسلاح واثارة الحروب بين الناس والترؤس عليهم وهكذا حال النصارى لهم رهبان يحلون لهم الحرام فيحلونه ويحرمون عليهم الحلال فيحرمونه، تلك عبادتهم هكذا كانت الحياة بل ان القبائل بينها وبين بعض كانت تتقاتل على اتفه الاسباب ربما ناقة رعت في أرض ليست لها قامت بينهم حروب لسنوات طوال وربما لسبب اتفه من هذا قامت بين القبائل حروب ومعارك طاحنة راحت من اجلها نفوس وازهقت ارواح هكذا كانت تعيش العرب اما الزنا اما العفة فقد كانت في طبقة الاشراف فقط اما اوساط الناس فالزنا عندهم مباح وكان عندهم النكاح اربعة انواع النوع الاول كنكاح الناس اليوم المرأة تنكح بوليها باذن وليها اما النكاح الثاني فان الزوج كان يقول لزوجته إذا طهرت اذهبي إلى فلان فاستبضعي منه أي احملي منه فتنام معه اياما حتى تحمل ثم ياتيها زوجها باذن وامر زوجها اما الثالث فكانت المرأة تختار عشرة من الرجال ياتونها فاذا حملت اختارت ما شاءت منهم ويجبر ان يكون ابا له اما النكاح الرابع نكاح البغايا المنتشر ان تضع المرأة العاهرة تضع راية عند باب بيتها فياتي ما شاء من الرجال فرجال فاذا ولدت جاء أهل القافة فيلحقون الولد بابيه حتى انزل القران ولا تقربوا الزنا إنه كان فاحشة أي الزنا</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:44 – 21:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s07.mp3" data-label="٧" data-range="17:44–21:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بل كان الرجل يتزوج المرأة وأختها بل كان يتزوج…</h3>
+  <p>بل كان الرجل يتزوج المرأة وأختها بل كان يتزوج زوجة أبيه حتى حرمه القرآن وأن تجمعوا بين الأختين ولا تنكحوا ما نكح آباؤكم من النساء إلا ما قد سلف هكذا كانت العرب تعيش حياة بهيمية بل كان الرجل ينصر أخاه وابن عمه نصرة جاهلية ظالما أو مظلوما وكان شعارهم انصر أخاك ظالما أو مظلوما حتى جاء الإسلام وعدل الظالم أن تأخذ على يديه أما في الجاهلية ظالم أو مظلوم ما يهمني أهم شيء أن يكون من قبيلتي فأقاتل الناس دونه أما المرأة فكانت مهانة كانت ذليلة حصل أن في قوم ربيعة قاتلوا قرية وقوما آخرين قبيلة ربيعة قاتلت قبيلة أخرى وكانت العرب إذا حصل قتال وأخذوا السبايا فإنهم يخيرونهن بين الرجوع إلى أزواجهن أو البقاء مع من سباهن في قوم ربيعة ابنة الحاكم ابنة أمير القبيلة لما خيرت اختارت من سباها فألحقت العار بأبيها وقومها فأقسم أبوها أمير القبيلة أنه إذا جاءته بنت أن يقتلها فجاءه أكثر من عشرة بنات فوأدهن جميعهن فصارت عادة في القبيلة ثم صارت عادة بين القبائل انتشرت هذه العادة القبيحة وأد البنات وإذا الموءودة سئلت بأي ذنب قتلت حتى أن رجلا من الصحابة يقص قصته قبل الإسلام في الجاهلية يقول ولدت زوجتي أنثى فأمسكتها على هون حتى إذا كبرت وصارت جارية تلعب وبدأ الخطاب يخطبونها أتتني الحمية والغيرة فقلت لزوجتي زينيها وألبسيها وجهزيها قالت لم؟ قال أريد أن أزور بها أقربائي تزور أقرباءها ففرحت زوجته وألبستها وزينت البنت الصغيرة يقول وأخذت زوجتي علي العهود والمواثيق ألا أمسها بسوء فأعطيتها يقول فأخذت بنتي الجارية وفي الطريق رأيت بئرا يقول فنظرت في البئر السحيق ونظرت ابنتي معي يقول فأحست ابنتي بأمر السوء يقول فقالت لي ابنتي قالت لي أسألك بالله يا أبي ألا تخون عهد أمي ألا تخون أمانة أمي يقول فلما نظرت إلى وجهها وإلى بكائها رحمتها يقول لكنني لم</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:00 – 23:56</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s08.mp3" data-label="٨" data-range="21:00–23:56">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما نظرت الى البئر اخذتني الحميه والغيره مره اخرى…</h3>
+  <p>فلما نظرت إلى البئر اخذتني الحميه والغيره مره اخرى يقول فاذا نظرت إلى وجه ابنتي تبكي رحمتها فاذا نظرت إلى البئر تذكرت الغيره والحميه يقول فاخذتني الغيره والحميه فحملت ابنتي ورميتها على راسها في البئر يقول فسمعتها تستغيث حتى ماتت وخرجت روحها وإذا الموءودة سئلت بأي ذنب قتلت بل كانت العرب إذا اراد الواحد منهم ان يبقي على ابنته حيه يتوارى من القوم يخبي نفسه من الذل والهوان وإذا بشر أحدهم بالأنثى ظل وجهه مسودا وهو كظيم يتوارى من القوم من سوء ما بشر به ايمسكه على هون ام يدسه في التراب الا ساء ما يحكمون هكذا كانت تعيش العرب وهذه لمحه صغيره يسيره حياتهم هكذا كانت المرأة مهانه في مكه وما حولها ليس فقط في الجزيرة العربيه بل حتى في الحضارات الاخرى فلم تكن الروم ولا فارس ولا غيرها من الحضارات تكرم المرأة وليست باحسن حالا من جزيره العرب كانت المرأة احيانا إذا توفي زوجها فان اولاده يرثونها حالها حال الميراث وكانت تباع وتشترى في الاسواق جواري يباعن ويشترين هكذا كان حال المرأة ذل وهوان حتى جاء الإسلام وكرمها كانت تذل ان كانت حره وتذل ان كانت امه في كل احوالها ذليله كانت الخمره تشتهر في قريش بل كانوا يشربونها أكثر من شربهم للماء وهكذا كانوا يسكرون وبعد السكر يفعلون ما يشاؤون هذه حياتهم وهذه احوالهم حتى جاء الإسلام وحرم الخمر كانت قريش والعرب والقبائل تعيش حاله من الفو</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:56 – 26:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s09.mp3" data-label="٩" data-range="23:56–26:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ظلم، فالحروب الدائمة وسفك الدماء والغصب والاغتصاب والقتل ونهب…</h3>
+  <p>ظلم، فالحروب الدائمة وسفك الدماء والغصب والاغتصاب والقتل ونهب الأموال هذه أحوالهم وهذه حياتهم. نظر الله عز وجل إلى أهل الأرض فمقتهم عربهم وعجمهم إلا بقايا من أهل الكتاب، إلا بقايا بقوا على التوحيد، نظر الله إليهم نظر الرحمة. هل كانت قريش وما حولها من الأعراب والقبائل لا يمتلكون أخلاقًا حميدة؟ بلى. كانوا يتصفون ببعض الأخلاق التي تميزوا بها وكانوا يعيشون عليها بل يموتون عليها ولهذا قال نبينا جئت لأتمم مكارم الأخلاق، فكانت هناك بعض الأخلاق من المكارم مثلها كانوا يتصفون بالكرم بل كانت العرب تشتهر بالكرم وكان الرجل ربما لا يملك في بيته إلا ناقة، ناقة يعيش عليها وعلى لبنها هو وزوجته وأطفاله ومع هذا كان ربما أتاه الضيف من بعيد لا يعرفه غريبًا عنه ينزل عنده في بيته فيذبح ناقته التي عليها اعتماده وحياته، يذبح ناقته إكرامًا لضيفه.</p><p>تميز العرب بالكرم وقالوا في ذلك الأشعار تلو الأشعار واشتهر الكرماء من العرب كحاتم الطائي وعبد الله بن جدعان، أما عبد الله بن جدعان فكان يذبح الذبائح الكثيرة إذا جاء الناس للحج فيطعمهم ويسقيهم ولا يبالي ينفق من حر ماله فقط لأنه يتصف بصفة الكرم وكانت قريش تمتاز بعادة اسمها الرفادة والرفادة أن تذبح الذبائح وكان يتكفل بهذا الأمر قصي بن كلاب كان يجمع خرجًا أموالًا مثل الضريبة من أهل قريش وأهل مكة يجمعون له الأموال فإذا جاء الناس في الحج من شتى القبائل والبلاد ذبح لهم الذبائح وصنع لهم الطعام فيأكل الناس بالمجان وهذه الرفادة والسقاية والإطعام الذي ذكره الله في القرآن كان يفتخرون فيه أهل قريش فقال الله لهم أجعلتم سقاية الحاج وعمارة المسجد الحرام كمن آمن بالله أي لا تجعلوا أعمالكم هذه الطيبة كمن آمن بالله عز وجل واليوم الآخر.</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">26:41 – 28:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep1/s10.mp3" data-label="١٠" data-range="26:41–28:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">اتصف العرب في ذلك الزمان مع كفرهم وشركهم واخلاقهم…</h3>
+  <p>اتصف العرب في ذلك الزمان مع كفرهم وشركهم واخلاقهم الذميمة اتصفوا ببعض الاخلاق منها مثلا الالتزام بالعهد والمواثيق فكان الواحد منهم إذا عاهد غيره أو قبيلة عاهدت اخرى أو قوم عاهدوا اخرين أو اجار رجل رجلا آخر كانوا يلتزمون بالعهد ولو على حساب اولادهم ولو على حساب ذرياتهم ولو على حساب اموالهم وارواحهم العهد عندهم والكلمة عندهم يلتزمون بها هذه من الاخلاق الفاضلة التي تميز بها العرب في ذلك Zaman كذلك كان عندهم شيء اسمه عزة نفس فالواحد منهم ما كان يرضى بالذل ولا بالهوان وربما قالوا في هذا شعرا وذبح من هذه الامور ونحروا من اجلها وربما سفكت من اجلها دماء كثيرة لاجل عزة النفس فالعربي لم يكن يرضى ابدا ان يذل ولو على حساب نفسه واهل بيته واولاده وامواله هذه بعض صفاتهم وكانت في مكة كما كان سابقا من أيام نبينا اسماعيل عليه السلام كانت جرهم تحكم هذه البلاد تحكم مكة واستمر الحال على هذا زمنا طويلا الا ان جرهم تخلت عن الحفاظ على الحرم وهيبة الحرم فاذا بها تنتهك الحرمات وتفعل المحرمات وتعتدي على المظلوم فجاءت كنانة وخزاعة وحصل بينها وبين جرهم مقتلة عظيمة وحرب طاحنة طردوا على اثرها جرهم من حكم بيت الله الحرام وحكمت كنانة وخزاعة بلد الله مكة بلد الله الحرام</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الأولى: حال العرب في الجاهلية»، الشيخ نبيل العوضي.</p>
+
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

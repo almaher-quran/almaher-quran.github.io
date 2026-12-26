@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الحادية والعشرون: غزوة بني المصطلق | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-4">السيرة النبوية</a><span>›</span><span>الحلقة الحادية والعشرون</span></div>
+<h1 class="sira-h1">غزوة بني المصطلق</h1>
+<div class="sira-meta"><span>الحلقة الحادية والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٨:٥١ دقيقة</span><span>·</span><span>١٢ مقاطع</span><span>·</span><span>الباب الرابع: بدر وأحد والأحزاب</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep21/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s01.mp3" data-label="١" data-range="0:00–3:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">[إنشاد] يسعد فؤادي كلما ذكر الحبيب ترنما ذاك…</h3>
+  <p>[إنشاد] يسعد فؤادي كلما ذكر الحبيب ترنما ذاك الذي رب العلى صلى عليه وسلما نبي رب العالمين الصادق الهادي الأمين الطاهر الدمث الذي للحق صار معلما [إنشاد] قوم اسمهم بنو المصطلق ورئيسهم الحارث ابن أبي ضرار تجمعوا لحرب رسول الله ﷺ وتجمعت قبائل حولهم كلهم يريدون قتال الرسول.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:07 – 6:37</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s02.mp3" data-label="٢" data-range="3:07–6:37">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بلغ النبي هذا الأمر وعرف الخبر وجاءه من…</h3>
+  <p>بلغ النبي هذا الأمر وعرف الخبر وجاءه من يخبره بتجمع بني المصطلق وبعض القبائل لقتاله فأرسل بريدة الأسلمي يتأكد من الخبر فجاءه وأخبر النبي بأن الأمر صحيح والجيش قد استعد لقتال الرسول وأصحابه فتعبأ النبي ﷺ جيشه واستعد لمواجهتهم والخروج إليهم خرج في هذه المعركة رأس النفاق عبد الله بن أبي بن سلول ومعه رفاقه من المنافقين قد اندسوا بين الصفوف فتوجه النبي لبني المصطلق يواجههم كما يريدون لما سمع بعض الأوباش هربوا وتركوا بني المصطلق يواجهون رسول الله وصل النبي بجيشه إلى ماء اسمه المريسيع فعسكر هناك ينتظر هذا الجيش الذي يريد قتاله فما إن وصل الجيش إلى تلك المنطقة التي تسمى المريسيع إلا وتناوش الطرفان وتراموا بالنبال أما المسلمون فلم يقتل منهم أحد إلا رجل من الأنصار قتل خطأ قتله مسلم خطأ أما بنو المصطلق فقد فروا يهربون من جيش رسول الله ﷺ قتل منهم من قتل أسر منهم من أسر فر منهم من فر وغنموا المسلمون غنموا مغانم كثيرة منهم السبي بنت رئيس بني المصطلق بنت الحارث اسمها جويرية بنت الحارث من بني المصطلق أسرت فصارت لثابت بن قيس من نصيبه فكاتبها أراد أن يعتقها فأدى رسول الله ﷺ عنها وأعتقها فلما أعتقها رسول الله تزوجها تزوج النبي جويرية بنت الحارث فصارت أما للمؤمنين بعد أن تزوجها رسول الله ﷺ أعتق كل المسلمين من كان عنده امرأة من السبي من بني المصطلق وقال المسلمون أصهار رسول الله كيف نبقيهم عندنا فأعتق المسلمون فصارت زواج النبي لجوييرية خيرا وبركة على من أسر من السبايا من بني المصطلق المنافقون في هذه الغزوة كان لهم دور خطير لكن قبل أن نعرف دورهم في هذه الغزوة</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:37 – 10:09</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s03.mp3" data-label="٣" data-range="6:37–10:09">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لنعرف من هو عبد الله بن أبي بن…</h3>
+  <p>لنعرف من هو عبد الله بن أبي بن سلول. هذا الرجل كان يتجهز ليجعل منه رئيسا لقومه في المدينة وذلك قبل أن يأتي النبي ﷺ حتى أن الخرز الذي كان سيوضع عليه قد جهز. ولكن فجأة يأتي النبي ﷺ فيقود الناس في تلك المدينة فأضمر الشر والحقد والكره لرسول الله وأصحابه ومع هذا كان يتظاهر بالإسلام ويبطن الكفر إلى درجة أنه كان يأتي في صلاة الجمعة أحيانا فيتكلم قبل أن يأتي النبي ويقول للناس وهم مجتمعون يقول لهم أيها الناس هذا رسول الله بينكم أعزكم الله به فانصروه وعزروه ووقروه كل جمعة يتكلم بهذا الكلام أما في قلبه فهو الحقد والكره لرسول الله ﷺ وأظهر هذا الكره في بدايات الدعوة في المدينة فكان يأتي للنبي إذا جلس بين الناس يعلمهم دين الله جل وعلا كان يقول لا تؤذنا يا محمد بغبار حمارك وإذا أردت أن تتكلم مع أحد فأجلس في بيتك من أحب يأتيك أما أن تغشانا في مجالسنا وتؤذينا فكان ينهى النبي ﷺ حتى عن الدعوة إلى الله بالحسنى بل كان يؤلب اليهود على رسول الله ونذكر ماذا فعل في أحد وماذا صنع هو وأصحابه في الخندق وهكذا كان هذا المنافق ورأس النفاق عبد الله بن أبي يثير الفتن والشكوك على رسول الله ماذا صنع في هذه الغزوة؟ خرج مع النبي ﷺ وفي المريسيع اختلف مهاجري وأنصاري فقال الأنصاري يا للأنصار وقال المهاجري يا للمهاجرين وكادت أن تحصل بين الفريقين مقتلة فإذا بعبد الله بن أبي رأس النفاق يستغل الفرصة قال انظروا ماذا صنعوا نافارون في بلادنا وكاثرون حتى غلبونا في بلادنا والله ما مثلهم إلا كما قال أحدهم سمن كلبك يأكلك يصف من؟ يصف المهاجرين أصحاب النبي ﷺ ورسول الله ثم أقسم قال والله لئن رجعنا إلى المدينة ليخرجن الأعز يقصد من؟ نفسه منها الأذل يقصد من؟ رسول الله ﷺ ثم قال لأصحابه من حوله قال أعطيتموهم أموالكم ولو حبستم أموالكم عنهم لخرجوا من دياركم يعني احبسوا الأموال ولا تنفقوا عليهم يرجعون إلى بلادهم من سمع هذا الكلام القبيح</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">10:09 – 13:39</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s04.mp3" data-label="٤" data-range="10:09–13:39">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">غلام صغير اسمه زيد بن ارقم فتضايق من…</h3>
+  <p>غلام صغير اسمه زيد بن ارقم فتضايق من كلام عبد الله بن أبي فأسرع إلى عمه وأخبره بالذي سمع تماما فذهب عمه إلى رسول الله وعند رسول الله عمر بن الخطاب فأخبر عم زيد الرسول بهذا الكلام فقال عمر يا رسول الله دعني اضرب عنقه قال لا لا يتحدث الناس أن محمدا يقتل أصحابه اتركوه فجاءوا زيد بن حضير يسال الرسول عن سبب انصرافه من المريسيع في ساعه غير معتاده فقال رسول الله اسمعت ما قال صاحبكم؟ قال وما قال يا رسول الله؟ قال يقول كذا وكذا ليخرجن الاعز منها الاذل قال بل أنت العزيز يا رسول الله وهو الذليل وأن شئت اخرجته من بلده فتركه النبي ثم ارتحل أما عبد الله بن أبي لما سمع أن النبي علم ب إلى رسول الله خبث مكر حقد وصل إلى النبي قال بلغني انك قيل عني كذا وكذا قال نعم قال والله ما قلتها أنا اقول هذا؟ والله لا اقولها أبدا فجاء زيد يقول لعمه والله قالها أما عبد الله بن أبي فانكر مقولته كلها فإذا بالنبي ﷺ ينزل الرب عز وجل عليه سوره المنافقون إذا جاءك المنافقون وفيها قول الله عز وجل هم الذين يقولون لا تنفقوا لا تنفقوا على من عند رسول الله حتى ينفضوا ولله خزائن السماوات والأرض ولكن المنافقين لا يفقهون يقولون لئن رجعنا إلى المدينة ليخرجن الاعز منها الاذل ولله العزه ولرسوله وللمؤمنين ولكن المنافقين لا يعلمون فنادى النبي ﷺ زيد بن ارقم وقال أن الله صدقك يا زيد أن الله صدقك ففرح الغلام فرحا شديدا أما ابن عبد الله بن أبي فكان رجلا صالحا واسمه أيضا عبد الله وقف عند باب المدينة قال والله لا تدخل يقول لابيه حتى ياذن لك رسول الله هو احب إلى منك فأذن النبي أن يرجع عبد الله بن أبي وأصحابه مرة أخرى</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">13:39 – 16:38</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s05.mp3" data-label="٥" data-range="13:39–16:38">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في هذه الغزوة حصل أمر خطير. وكان النبي…</h3>
+  <p>في هذه الغزوة حصل أمر خطير. وكان النبي ﷺ إذا أراد سفرا كان يقرع بين زوجاته أمهات المؤمنين. أيتها وقعت عليها القرعة خرج معها. في تلك الغزوة كان نصيب عائشة رضي الله عنها أم المؤمنين الصديقة بنت الصديق، ركبت الهودج وخرجت على البعير في القافلة تسير وفي عودتهم من تلك الغزوة نزلت القافلة منزلا للاستراحة وكان الناس متعبون مجهدون. نزلت عائشة رضي الله عنها من الهودج من هودجها وذهبت وكانت صغيرة في السن ضعيفة في الجسم خرجت لتقضي حاجة لها.</p><p>وكانت عائشة رضي الله عنها إذا أرادت أن تقضي حاجتها أبعدت حتى لا يراها أحد. فلما ذهبت لتقضي حاجتها كانت تلبس عقدا أعارتها أختها عقد تلبسه. وفي قضاء حاجتها أثناء قضاء حاجتها أضاعت العقد. فلما أضاعت العقد رجعت مرة أخرى بعيدا عن القافلة تبحث عن هذا العقد. تبحث عنه والناس لا يدرون أن عائشة قد خرجت وأبعدت الطريق. فحملوا الهودج ولم يدروا أن عائشة ليست فيه، فوضعوا الهودج على البعير وسارت القافلة ولم يدري أحد أن عائشة ليست في القافلة.</p><p>لأن عائشة كانت ضعيفة خفيفة الجسم لا يحس أحد إذا حمل الهودج أنها فيه أو ليست فيه. سارت القافلة وأبعدت ووجدت عائشة العقد فرجعت إلى مكان القافلة يا الله لم تجد أحدا من الناس. أين القافلة؟ أين زوجها رسول الله ﷺ؟ أين الناس؟ أين المجاهدون؟ أين الصحابة كلهم قد ذهبوا لم يبق منهم أحد. سارت القافلة أبعدت الطريق عائشة خافت أن تتحرك من مكانها ولذكائها وفطنتها جلست في نفس المكان وكانت صغيرة في السن.</p><p>فنامت رضي الله عنها من شدة التعب. بعد قليل</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:38 – 19:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s06.mp3" data-label="٦" data-range="16:38–19:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">مر صفوان بن المعطل رضي الله عنه وكان…</h3>
+  <p>مر صفوان بن المعطل رضي الله عنه وكان يتاخر عن القافلة تاخر لعذر ما فابعدت القافلة عنه فإذا به يمشي في طريق القافلة فيجد أم المؤمنين نائمة في الطريق لا إله إلا الله أول ما راها علم إنها زوجة نبيه عرض نبيه ﷺ كيف نسيتها القافلة كيف تركتها القافلة لأمر اراده الرب عز وجل ما ناداها ما كلمها بل فقط استرجع قال أنا لله وأنا إليه راجعون أنا لله وأنا إليه راجعون فلما سمعت عائشة الصوت فزعت وقامت من نومها ولم يكلمها كلمة واحدة فقط اناخ البعير وركبت عائشة رضي الله عنها على البعير وإذا به يقود البعير ويسير في حفظ الله وكلا الله عز وجل والله عز وجل يرعاهما يمشي صفوان بن المعطل ذلك الرجل الامين الصحابي الجليل وعلى الناقة عائشة أم المؤمنين الطاهرة الصديقة زوج النبي الذي التي احبها حبا جما سارت الناقة بقيادة صفوان وأسرع في المشي حتى وصل إلى القافلة حتى وصل إلى جيش المسلمين ولم يكونوا قد افتقدوا عائشة رضي الله عنها فلما راها الناس من بعيد لا إله إلا الله من هذه عائشة كيف تخلفت لا أحد يدري ذهبوا إلى الهودج أي والله ليست بالهودج راها النبي ﷺ وقلبه يتفطر على زوجته استغل الفرصة هنا من استغل الفرصة عبد الله بن أبي بن سلول راس النفاق وحربة النفاق استغل هذه الفرصة أراد أن يطعن بالنبي وبعرضه فقال كلمته الخبيثة والله ما سلم منها ولا سلمت منه فسمع هذه الكلمة من الخبثاء من المنافقين المندسين استغلوا الفرصة أن يطعنوا برسول الله وبعرضه فنشروا بين الناس والله ما سلم منه ولا سلم منها اتهموا عائشة وذلك الصحابي بكبيرة هي من أعظم الكبائر اذ تلقونه بالسنتكم وتقولون بافواهكم ما ليس لكم به علم وتحسبونه هينا وهو عند الله عظيم عائشة ما تدري ما الخبر</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:55 – 22:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s07.mp3" data-label="٧" data-range="19:55–22:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وذهبت إلى هودجها، ركبت وعادت القافلة راجعة إلى…</h3>
+  <p>وذهبت إلى هودجها، ركبت وعادت القافلة راجعة إلى المدينة. رجع المسلمون إلى المدينة والمنافقون لا زالوا يتكلمون في عرض رسول الله ﷺ. فهذه فرصة يكذبون وينشرون الإشاعة بين صفوف المسلمين، والرب عز وجل يقول فيهم وفي أمثالهم إن الذين يحبون أن تشيع الفاحشة أن تنتشر أي إشاعة ولو كانت فاحشة إن الذين يحبون أن تشيع الفاحشة في الذين آمنوا لهم عذاب أليم في الدنيا والآخرة. النبي ﷺ جاءه الخبر لكن الوحي لم ينزل عليه.</p><p>الوحي لم يبرئ عائشة رضي الله عنها أياما وأياما والكلام يزداد شيئا فشيئا. إن أصعب ما على المرء أن يتكلم الناس في عرضه وهو مظلوم. أما عائشة فإنها لم تعلم بالخبر. لما رجعت من تلك الغزوة جلست في بيتها فأصابها المرض فلم تستطع حتى الخروج والاختلاط بالناس لحكمة أرادها الرب عز وجل. أن يسقط من يسقط وأن ينجح من ينجح. حتى بعض الصحابة ممن أغراه الكلام أخذ يتناقله كمصطح بن أثاثة وكحسان بن ثابت وحمنة بنت جحش، هؤلاء الناس تكلموا كما تكلم المنافقون.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">22:55 – 26:21</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s08.mp3" data-label="٨" data-range="22:55–26:21">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">عائشة لا تدري ما الذي حدث، ما الذي…</h3>
+  <p>عائشة لا تدري ما الذي حدث، ما الذي جرى. النبي ﷺ يسأل أصحابه، أقرباءه، أقرب الناس إليه. ماذا أفعل؟ ماذا أصنع؟ أي هم نزل برسول الله؟ أي مصيبة حلت به؟ والوحي تأخر لحكمة أرادها الرب عز وجل. سأل عليا ماذا أصنع؟ قال يا رسول الله النساء غيرها كثير. أي لا تجعل لنفسك ضيقا وحرجا إن أردت أن تتزوج. ثم قال علي يشير على رسول الله قال اسأل جاريتها بريرة فإنها تصدقك. فنادى بريرة فسألها هل تعلم من عائشة من أمرها شيئا؟ قالت والله يا رسول الله لا أعلم منها إلا خيرا.</p><p>إلا أنها كانت تعجن العجين فتغلبها عيناها قمة البراءة والطهارة. يعني هذا النقص الوحيد في عائشة أنها أحيانا وهي تعجن يصيبها النعاس فتنام ويأتي الدجاج فيأكل الطعام. هذا هذه هي قمة براءة من؟ عائشة الصديقة رضي الله عنها. سأل أسامة قال أمسكها يا رسول الله فوالله ما علمنا عليها إلا خيرا ولا عليك من فلان وفلان. قام النبي في المسجد وجمع الناس قال أيها الناس من يعذرني في رجل عبد الله بن أبي تكلم بكل وقاحة وبكل جرأة.</p><p>الرسول يقول من يعذرني في رجل والله ما علمت منه إلا خيرا. يعني ما عملته إلا بالخير والآن يتكلم في أهلي. قام أسيد بن حضير قال يا رسول الله إن كان منا فمرنا نصنع ما شئت وإن كان من غيرنا نضرب عنقه. لأنه ليس من قوم أسيد بن حضير. فقام سعد بن عبادة أخذته الحمية فقال يا أسيد كذبت والله لا تضرب عنقه. لأن عبد الله بن أبي من قبيلة سعد بن عبادة. فقام أسيد بن حضير قال يا سعد لقد نافقت أنت منافق تجادل عن المنافقين.</p><p>قال سعد بل أنت المنافق وثارت مقتلة كادت أن تثور مقتلة في المسجد والنبي ﷺ بينهم حتى هدأهم وأسكتهم. الأمر خطير إنها زوجة رسول الله إنها أم المؤمنين. اغتم الناس جميعا والوحي تأخر. حتى نقحت عائشة من المرض فخرجت من بيتها مع أم مسطح بن أثاثة فهي قريبة لها. خرجت معها إلى البراز إلى مكان بعيد لقضاء حاجة. فتعثرت من؟ أم مسطح سقطت. فقالت لما سقطت قالت تعس مسطح.</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">26:21 – 29:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s09.mp3" data-label="٩" data-range="26:21–29:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فسمعتها عائشة قالت لا تدعي عليه يا أم…</h3>
+  <p>فسمعتها عائشة قالت لا تدعي عليه يا أم مسطح فقد شهد كذا وكذا أي من الغزوات فقالت أم مسطح إنك لا تدرين ما يقول مسطح قالت وما يقول عائشة ما تدري الآن شهر كامل كل المدينة يتكلمون عنها أما عائشة فهي لا تدري فقالت عائشة لأم مسطح قالت وما يقول الناس قالت يقول مسطح كذا وكذا ذهلت عائشة ماذا والرسول ﷺ لا يقول لي كل الناس يتكلمون فيه وأنا آخر من أعلم فرجعت وهي باكية إلى بيتها فلما دخل النبي عائشة تقول لم أكن أرى اللطف في رسول الله الذي كنت أراه قديما كأنها كانت شاكة رضي الله عنها تقول فلما جاءني رسول الله استأذنته أن أذهب إلى بيت أبي فأذن لي فذهبت عائشة رضي الله عنها وجلست في بيت أبيها وظلت ليلتين لا يرقى لها دمع تبكي ليلتين عما سمعته من كلام الناس الطاهرة الصديقة العفيفة يتكلم عنها الناس ولا أحد يستطيع أن يدفع عنها بعد يومين بعد ليلتين أتاها رسول الله في بيت أبيها وجلس عندها يكلمها ﷺ في هذا الأمر ولأول مرة الرسول يصارع عائشة بما انتشر من إشاعة في المدينة كلها عائشة جالسة تبكي رضي الله عنها عندها أبوها أبو بكر الصديق وأمها لا يعرفان ماذا يقولان تكلم النبي ﷺ</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">29:17 – 32:20</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s10.mp3" data-label="١٠" data-range="29:17–32:20">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال لها عائشة بعد أن حمد الله واثنى…</h3>
+  <p>قال لها عائشة بعد أن حمد الله واثنى عليه أن كنت الممت بذنب فاستغفر الله فأن الله يغفر الذنب وأن لم تكوني الممت بذنب فأن الله سيبرئك أي أن النبي اعطاها الاحتمالين هذا وهذا فإذا بعائشة من صدمتها بهذا الكلام قالوا سدمعها توقف ثم نظرت إلى ابيها فقالت يا أبي اجب رسول الله فقالت بما اجيبه يا بنية ماذا اقول يا بنية ثم نظرت إلى امها فقالت يا أم اجيبي رسول الله فقالت وبما اجيبه يا بنيتي ماذا اقول ثم نظرت إليهم وقالت عائشة والله لا اقول إلا كما قال أبو يوسف فصبر جميل والله المستعان على ما تصفون فصبر جميل والله المستعان على ما تصفون ثم اضطجعت عائشة رضي الله عنها من شدة همها وغمها وحزنها الحزن خيم على البيت كله بل على المدينة كلها فجأة أخذ النبي ﷺ كما ياخذه عند نزول الوحي أبو بكر ينتظر أم عائشة تنتظر عائشة خائفة الكل خائف الآن لكن عائشة واثقة من نفسها فجأة سري عن النبي فإذا به يبتسم ويقول ابشري يا عائشة ابشري فأن الله قد برأك من فوق سبع سماوات فإذا بالايات تنزل أن الذين جاءوا منكم لا تحسبوه شرا لكم بل هو خير لكم لكل امرئ منهم ما اكتسب من الاثم والذي تولى كبره منهم له عذاب عظيم والايات تنزل والنبي يتلوها على الناس بعد شهر كامل من فتنة الناس واختبارهم بدأت الفرحة الآن تعم المدينة كلها ظهر المنافق من المؤمن تبين الصادق من الكاذب تبين أهل الإيمان من أهل النفاق والذي تولى كبره أي عبد الله بن أبي بن سلول الذي تزعم هذه المؤامرة وهذا الافك له عذاب اليم يقول الرب للمؤمنين لولا اذ سمعتموه ظن المؤمنون</p>
+</section><section class="seg" id="s11">
+  <div class="seg-head">
+    <div class="seg-num">١١</div>
+    <div class="seg-time">32:20 – 35:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s11.mp3" data-label="١١" data-range="32:20–35:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">[إنشاد] عز وجل فيها قرآنا وقد قال المنافقون…</h3>
+  <p>[إنشاد] عز وجل فيها قرآنا وقد قال المنافقون ما قالوا أبو أيوب الأنصاري كان من الناس الذين نجحوا في هذه الفتنة زوجته كانت تقول له أثناء الفتنة يا أبا أيوب ألا ترى ما يقوله الناس في عائشة فقال لها أكنت تتوقعين هذا الأمر فيك أنت في نفسك قالت لا والله قال فعائشة خير منك لولا [إنشاد] محصنات. ثم لم يأتوا بأربعة شهداء فاجلدوهم ثمانين جلدة ولا تقبلوا لهم شهادة أبدا وأولئك هم الفاسقون. أي الرب عز وجل يقول كل من تكلم بعائشة وبأي فإن له وعليه ثمانين جلدة، وفعلا جلد حسان ومسطح وحمنة، أما المنافقون فلأن الحدود تطهر الناس لم يقم عليهم أي حد فهم لن يتطهروا أبدا، هكذا عمت الفرحة بالمدينة بعد أن عاشت شهرا كاملا أزمة وأي أزمة، يطعن برسول الله فالطعن في إحدى زوجاته طعن فيه ﷺ حتى قال الله أبو بكر الصديق كان ينفق على مسطح وبعد أن قال في ابنته ما قال قطع النفقة عنه، فأنزل الرب عز وجل</p>
+</section><section class="seg" id="s12">
+  <div class="seg-head">
+    <div class="seg-num">١٢</div>
+    <div class="seg-time">35:41 – 38:51</div>
+    <button class="seg-play" type="button" data-src="audio/ep21/s12.mp3" data-label="١٢" data-range="35:41–38:51">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ابنته، تكلم في عرضها بغير ذنب، ثم يبرئها…</h3>
+  <p>ابنته، تكلم في عرضها بغير ذنب، ثم يبرئها الرب، وكان أبو بكر ينفق صدقة عليه، ألا يحق لأبي بكر أن يقطع النفقة؟ نعم، لكن العفو مرتبة عالية، وليعفوا وليصفحوا، ألا تحبون أن يغفر الله لكم؟ قال أبو بكر بلى، والله أحب أن يغفر الله لي، وأعاد النفقة. [إنشاد]</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٢ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الحادية والعشرون: غزوة بني المصطلق»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch20.html"><div class="sira-num">٢٠</div><div><b>الحلقة السابقة: غزوة بني قريظة</b><small>٣٧:١٥ · ١١ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

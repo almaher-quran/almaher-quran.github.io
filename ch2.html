@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثانية: عام الفيل | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-1">السيرة النبوية</a><span>›</span><span>الحلقة الثانية</span></div>
+<h1 class="sira-h1">عام الفيل</h1>
+<div class="sira-meta"><span>الحلقة الثانية من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣١:١٠ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الأول: جزيرة العرب قبل النبوة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep2/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s01.mp3" data-label="١" data-range="0:00–3:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أبرهة الحبشي رجل له قصة. لما رأى هذا…</h3>
+  <p>أبرهة الحبشي رجل له قصة. لما رأى هذا الرجل أن الناس كلهم يحجون إلى الكعبة إلى بيت الله الحرام لم يقبل بهذا الأمر ولم يرض به. حاول أن يصرف الناس عن الكعبة لكنه ما استطاع فقرر أن يبني كنيسة عظيمة كبيرة ليحج الناس إليها وما درى ذلك المسكين أن هذه الكعبة ليست أي بناء. هذه الكعبة بنيت بأمر الله جل وعلا بناها إبراهيم الخليل ليكون أول بيت لعبادة الله. إن أول بيت وضع للناس للذي ببكة مباركا وهدى للعالمين.</p><p>ولما بنى إبراهيم البيت أذن وأذن في الناس بالحج يأتوك رجالا وعلى كل ضامر يأتين من كل فج عميق. غاظ أبرهة ما رأى من حج الناس من كل الدنيا إلى هذه الكعبة فبنى كنيسة كبيرة عظيمة سميت القليس وهذه الكنيسة لما بناها هذا البناء الذي ما بني قبله مثله أرسل إلى النجاشي الذي يحكم ذلك المكان قال أيها الملك إني قد بنيت لك كنيسة لم يبن قبلها لملك قط مثلها وإن هذه الكنيسة سوف أدعو الناس لحجها وفعلا أرسل في الأمصار أن الناس يحجوا إلى هذه الكنيسة في كل واد في كل قرية في كل مدينة أرسل رسولا يدعو الناس للحج ولزيارة هذه الكنيسة وإبراهيم الخليل لم يكن معه أحد قام في مكة لوحده يؤذن لكن أسمع الله عز وجل الناس والنطف في الأرحام لآلاف السنين إلى اليوم والناس تحج إلى الكعبة.</p><p>أما ذلك الرجل الملقب بأبرهة لما بنى الكنيسة وأرسل الناس ينادون بالحج إليها وصرفهم عن الكعبة غضب العرب من هذا فأرسل أحدهم ذهب أحدهم إلى تلك الكنيسة ودخلها ليلا إذ لم يكن أحد يحرسها تسلل إليها فلما دخل إلى هذه الكنيسة لوثها أي فعل فيها النجاسات قضى حاجته داخل هذه الكنيسة فقط من باب الحقد على هذا الرجل وما يفعله في العرب ودين العرب.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:07 – 6:00</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s02.mp3" data-label="٢" data-range="3:07–6:00">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما وصل الأمر إلى أبرهة غضب. كيف يجرؤ…</h3>
+  <p>فلما وصل الأمر إلى أبرهة غضب. كيف يجرؤ واحد من الرعية، أحد العرب أن يلوث هذه الكنيسة التي بنيتها؟ غضب غضبا شديدا فأرسل في جيشه أنه عازم على هدم الكعبة. كيف يتجرؤون؟ أولا لا يزورونها ويزورون الكعبة. ثانيًا يجرؤ واحد من العرب أن يأتي ويلوثها؟ فأرسل في الناس أن أبرهة عازم على هدم الكعبة. وجيش الجيوش وعباها واستعد أبرهة لذلك الفعل العظيم الذي ما كان يدري ما عاقبته. خرج أبرهة بجيش عظيم عرمرم قاصدا مكة لهدم بيت الله عز وجل الكعبة.</p><p>سمعت القبائل والعرب بهذا. قام في وجهه رجل من ملوك اليمن اسمه ذو نفر واجتمعت معه بعض القبائل ليقاوموا أبرهة وجيشه. لكن أبرهة هزمه وانتصر عليه وأسره فقال له ذو نفر يا أبرهة لا تقتلني. فلعله يكون لك خير مني. أبقني عندك. فاحكم وثاقه وأسره وانطلق أبرهة يسير في الجزيرة إلى الشمال قاصدا مكة المكرمة. فنزل في مكان يسمى خثعم. فقام إليه نفيل الخثعمي وجمع بعض القبائل يقاومونه فالعرب لم تكن ترضى أحد يقترب من مكة أو يعترض من الكعبة.</p><p>فقام إليه نفيل الخثعمي في بعض القبائل فهزم وانكسر. فمسكه أبرهة يريد قتله. قال لا تقتلني. فلعلي أكون دليلك إلى مكة وهذه القبائل ستسمع لك وتطيع. فأسره أيضًا أبرهة وانطلق بالجيش حتى وصل إلى ثقيف. فلما وصل ثقيف خرجت له ثقيف تبايعه. قالوا له نحن عبيدك ولك علينا السمع والطاعة. نسمع لك ونطيع. وهذا البيت الذي</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:00 – 8:45</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s03.mp3" data-label="٣" data-range="6:00–8:45">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ليس هو الكعبة، إنما هو بيت اللات، وكان…</h3>
+  <p>ليس هو الكعبة، إنما هو بيت اللات، وكان صنما يعبد. فإن أردت كنا لك طائعين، ونرسل لك ومعك من يدلك إلى الكعبة وإلى مكة. فتجاوز عنهم أبرهة، وأرسل معه رجلا يسمى أبو رغال. فوصل إلى مكة وفي الطريق نزلوا في منطقة تسمى المغمس قبل مكة. فلما نزلوا فيها أنزل الله عذابه على أبي رغال وهلك، وكانت العرب ترجم قبره الدليل إلى مكة. ثم بعدها أرسل أبرهة رجلا يسمى الأسود بن مقصود، أرسله إلى مكة يستطلع الأخبار.</p><p>فخرج ببعض الخيل. فلما وصل مكة سلبهم بعض أموالهم. وأخذ ٢٠٠ بعير كان يملكها سيد قريش وكبير قريش هو عبد المطلب بن هاشم. وجاء بالإبل إلى أبرهة، فاجتمعت هذيل وكنانة وقريش يريدون قتال أبرهة، فلما عرفوا قدر قوته وقدر جيشه تراجعوا ولم يطق أحد بقتال أبرهة. أما أبرهة فقد أرسل رجلا اسمه حناط الحميري. أرسله إلى قريش فيسألهم إني لا أريد بكم حربا ولا حاجة لي بدمائكم. إنما أردت هدم الكعبة. فخلوا بيني وبينها.</p><p>فجاء حناط الحميري إلى قريش وسأل عن سيدها عبد المطلب. فجلس عنده وأخبره بالخبر، فقال له عبد المطلب ونحن لا حاجة لنا بحرب أبرهة. أما هذا البيت سنخلي بينه وبينه. قال فإنه يريد أن يكلمك. فخرج عبد المطلب وتوجه إلى معسكر أبرهة. سأل أول ما دخل عن رجل اسمه ذو نفر الذي اعتقل الذي أسر، وكان صديقا لعب عبد المطلب. فجلس معه فقال يا ذو نفر هل لك أن تشفع لنا عند أبرهة؟ قال وما يغني رجل أسير مثلي؟ ماذا أصنع؟ أنا رجل أسير قد يقتلني اليوم أو يقتلني غدا.</p><p>لكن عندي صديق هو سائس الفيل، وكان أبرهة قد أخرج فيلا ومعه سائس. وهذا السائس اسمه أنيس. قال سوف أكلمه ليشفع لك عند أبرهة. فذهب ذو نفر إلى سائس الفيل وأخبره أن عبد المطلب رجل شريف في قومه يطعم الناس والمساكين في السهل والجبال، فاشفع له عند أبرهة.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">8:45 – 11:49</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s04.mp3" data-label="٤" data-range="8:45–11:49">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فذهب أنيس إلى أبرهة. وأخبره بالخبر وشفع له…</h3>
+  <p>فذهب أنيس إلى أبرهة. وأخبره بالخبر وشفع له أن سيد قريش يريد أن يكلمك وهو يطعم الناس في السهل والوحش والجبال وهو يريد أن يدخل عليك، فأذن أبرهة أن يدخل عليه عبد المطلب. دخل عبد المطلب على جيش وعلى خيمة أبرهة، وكان أبرهة جالسا على كرسيه وحوله الحاشية. فلما رآه أبرهة استعظمه وأعطاه هيبته ووقاره، فكره أبرهة أن يكون جالسا على الكرسي وعبد المطلب يجلس على الأرض على البساط تحته، فقام أبرهة من كرسيه وجلس على البساط مع عبد المطلب والهيبة تعلوه فهو سيد قريش وهو كبيرهم وكان بين أبرهة وعبد المطلب ترجمان، فلا أحد يعرف لغة الآخر.</p><p>قال أبرهة للترجمان، سله ما حاجته؟ قال أن أبرهة يسألك، ما حاجتك؟ قال أن لي مئتين من الإبل أصابها صاحبك فسل الملك يرجعها إلى. فقال الترجمان لأبرهة، طلب عبد المطلب. فقال أبرهة للترجمان، قل له إنني عندما رأيته أعجبت به وأعطيته قدره وهيبته ولكنه لما طلب مني طلبه زهدت فيه. قال عبد المطلب، ولما؟ لما زهدت بي؟ قال جئت تسألني وتطلبني مئتين من الإبل وتترك بيتا هو دينك ودين آبائك وأجدادك لا تكلمني فيه؟ تسألني مئتين من الإبل وتترك بيتا أريد هدمه؟ قال عبد المطلب أنا رب الإبل وللبيت رب يحميه ويمنعه، فقال أبرهة ومن يمنعني من البيت؟ قال عبد المطلب أنت وذاك، إن منعك شأنك وربنا جل وعلا.</p><p>فإذا بعبد المطلب يأخذ الإبل ويرجع وأسرع إلى قريش يقول لهم اخرجوا، فإن الرجل عازم على هدم الكعبة واستباحة الحرم، فخرج الناس يهربون إلى شعف الجبال وإلى الشعاب يهربون بنسائهم وأطفالهم، وجلس عبد المطلب ماسكا حلقة الكعبة</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:49 – 15:12</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s05.mp3" data-label="٥" data-range="11:49–15:12">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وانطلق أهل مكة إلى الجبال. انطلقت قريش كل…</h3>
+  <p>وانطلق أهل مكة إلى الجبال. انطلقت قريش كل منها ذهب بأهله وصبيانه إلى الشعاب والجبال يستغيثون الله عز وجل أن يحمي بيته وحرمه وخلي الحرم ولم يبق أحد يحمي بيت الله جل وعلا. في صبيحة ذلك اليوم انطلق أبرهة بعد أن عبأ جيشه وأعده لهدم بيت الله الحرام معهم الفيل الذي أتوا به ليهدم البيت واسم هذا الفيل محمود. وانطلق الجيش جيش أبرهة باتجاه الحرم وفيهم نفيل الخثعمي الذي كان قد أسر وهو يعرف حق الحرم وعظم الحرم فجاء إلى الفيل وتكلم في أذنه وقال يا محمود أبرك أبرك أو أرجع من حيث جئت راشدا فإن هذا حرم الله فإن هذا حرم الله ثم فر نفيل إلى الجبال مع أهل قريش وهم ينظرون ما الذي سيحل بأبرهة وبجيشه إنهم ينطلقون لهدم بيت الله الحرام أو لبيت وضع للناس أعظم بقعة في الأرض هذه البقعة التي حرمها الرب عز وجل.</p><p>انطلق أبرهة بغروره وكبريائه معه الجيش ومعه الفيل لكن الفيل برك في مكانه. حاولوا أن يقيموه فلم يستطيعوا ضربوه صاحوا عليه لكنه لم يقم وجهوه باتجاه اليمن فتحرك باتجاه الشام فانطلق باتجاه المشرق فتوجه وكلما وجهوه إلى الحرم إلى الكعبة إذا به يبرك ولا يتحرك من مكانه. بدأ الرعب يدب في الجيش ما بال هذا الفيل يتوجه إلى أي مكان إلا إلى بيت الله الحرام. ما الذي حدث ما الذي جرى فجأة</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:12 – 17:55</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s06.mp3" data-label="٦" data-range="15:12–17:55">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أظلمت السماء، نظر الناس والجيش حتى الذين في…</h3>
+  <p>أظلمت السماء، نظر الناس والجيش حتى الذين في الجبال إلى السماء فرأوا مجموعات عظيمة كبيرة تغطي السماء، مجموعات من الطيور، طيراً أبابيل غطت السماء كلها، ففزع أبرهة وفزع جيشه، ما الذي جاء بهذه الطيور؟ وبهذه الكميات الكبيرة؟ وبهذا القدر العظيم الهائل، من الذي أرسلها؟ كل طير بمنقاره حجر من سجيل، حجر صلب جاهز لأن يطبخ الرؤوس، وبرجليه حجرين، فإذا بالسماء فجأة تمطر، لكن أي مطر؟ إنها أمطار من حجارة تتساقط من السماء.</p><p>قد سار الأشرم للكعبة وتاب الفيل ليهدمها، لم يدرك حجم جريمته، لم يعلم سوء مغبتها، لم يعلم سوء مغبتها، لم يعلم سوء مغبتها، فالله لطير قد أرسل كي ترميهم بحجارتها، فالله لطير قد أرسل كي ترميهم بحجارتها، حتى صاروا مثل العصف المأكول بفعل إصابتها، حتى صاروا مثل العصف المأكول بفعل إصابتها، لم يعلم سوء مغبتها، لم يعلم سوء مغبتها، لم يعلم سوء مغبتها، لم يعلم سوء مغبتها، بدأ الجيش يتساقط والحجارة تتنزل من السماء، كل من أراد الهروب تبعته الطيور ففضخته بالحجارة.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:55 – 20:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s07.mp3" data-label="٧" data-range="17:55–20:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وثغرت رأسه والناس يهربون ويتصايحون، الآن بدأ أبرهة…</h3>
+  <p>وثغرت رأسه والناس يهربون ويتصايحون، الآن بدأ أبرهة يتساقط، بدأ جيشه يهرب يمنة ويسرى، وأهل مكة ينظرون ويدعون الله أن ينجيهم وأن ينجي بيته، وأبرهة يهرب من تلك الساحة لا يعرف أين الخلاص، هرب أبرهة، هرب بعض الناس ومن مات مات ومن قتل قتل ومن هرب هرب، حتى أن أبرهة في الطريق وهو في طريقه هاربا راجعا إلى بلده بدأ جسمه يتساقط شيئا فشيئا، أصابعه تتساقط من على يديه، جسمه يتقطع وما أن وصل إلى بلده حتى هلك صريعا، أهلك الله عز وجل أبرهة وجيشه ومن بقي كان عبرة لمن مات ومن بقي، وهكذا دمر الله عز وجل أبرهة وجيشه كما قال الله عز وجل، ألم تر كيف فعل ربك، ألم تر كيف فعل ربك بأصحاب الفيل، ألم يجعل كيدهم في تضليل، وأرسل عليهم طيرًا أبابيل، ترميهم بحجارة من سجيل، فجعلهم كعصف ماكول، فدخت رؤوسهم وتقطعت أجسادهم وفر منهم من فر هاربا، هكذا يحمي الله عز وجل بيته وحرمه، نعم للبيت رب يحميه ومن يرد فيه بإلحاد بظلم نذقه من عذاب أليم، هكذا كان الأمر عبرة لأهل مكة ومن حولهم ليعرفوا قدر حرمة هذا البيت الذي شرفه الله عز وجل.</p><p>حفظ الله عز وجل الحرم وأهل الحرم مع أن الأمم حولهم والقرى حولها كان يصيبها ما يصيبها من الهلاك والدمار إلا مكة إلا الحرم فإن الرب عز وجل يحفظه، أولم يروا أنا جعلنا حرما آمنا ويتخطف الناس من حولهم، أفبالباطل يؤمنون وبنعمة الله هم يكفرون، سيد مكة عبد المطلب بن هاشم كان عنده عشرة من الأولاد وستة من البنات، نذر نذرا أنه إذا</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:53 – 23:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s08.mp3" data-label="٨" data-range="20:53–23:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أعطاه الله عز وجل عشرة من الذكور يمنعونه…</h3>
+  <p>أعطاه الله عز وجل عشرة من الذكور يمنعونه أي يبلغون قوة ومنعة يمنعونه ويعينونه فقد نذر لله أن يذبح واحدا للآلهة. انظروا للنذر كيف أوصلتهم الشياطين إلى هذا أن ينذر للآلهة أن يذبح واحدا من أولاده وهذه مصيبة وهذه كارثة أن يذبح الانسان ولده للآلهة وفعلا أعطاه الله عشرة من الأولاد منهم حمزة والعباس منهم أبو لهب منهم أبو طالب منهم ضرار منهم الحارث منهم الزبير وأصغرهم اسمه عبد الله وعنده ستة من البنات منهم صفية وعاتكة واروى واميمة وغيرها.</p><p>فلما بلغ العشرة مبلغهم جمع أبو أو عبد المطلب أولاده فقال عبد المطلب لأولاده قال يا بني إني قد نذرت نذرا أن اذبح واحدا منكم للآلهة تخيلوا أن يقول الأب لأبنائه سأذبح واحدا منكم من وقعت عليه القرعة سوف يقرب للآلهة أما الأبناء فقد وافقوا جميعا على طلب أبيهم افعل ما تؤمر افعل نذرك افعل ما تريد فإننا لك يا أبانا هذا الأمر حصل مع من؟ مع إبراهيم الخليل إبراهيم الخليل الرب عز وجل أمره أما عبد المطلب فإنه نذر نذرا للآلهة الشيطان هو الذي أوحى إليه فإذا بالعشرة يجتمعون فطلب منهم عبد المطلب أن يكتب كل واحد منهم اسمه في قدح ويدخل به إلى الكعبة وكان داخل الكعبة صنم يقال له هبل وعند هذا الصنم قداح وكان هناك رجل يسمى صاحب القداح دخل إليه عبد المطلب وأخبره بنذره بأنه سيذبح أحد أولاده وكل منهم قرب قدحه لهبل ولصاحب القداح ليضرب القدح بالقدح فخرج القدح على من؟ على أصغر أبناء عبد المطلب وأحبهم إليه وهو عبد الله بن عبد المطلب لقد حزن عبد المطلب أن خرج القدح على هذا الابن فإنه أكثر ابن كان يحبه وهو أصغرهم سنا وكان عبد المطلب عند ضرب القداح يدعو هبل داخل الكعبة</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:42 – 27:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s09.mp3" data-label="٩" data-range="23:42–27:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما استقر الأمر على ابنه عبد الله لم…</h3>
+  <p>فلما استقر الأمر على ابنه عبد الله لم يكن هناك بد إلا أن ينفذ نذره أخذ السكين وجر ابنه عبد الله ليذبحه فإذا بأهل قريش ينظرون وقاموا من نواديهم وفزعوا ونظروا إلى عبد المطلب قالوا ماذا تصنع؟ قال أوفي بنذري قالوا وأي نذر هذا؟ قال اذبح عبد الله فإن القدح وقعت عليه وهذا نذري قالوا إن فعلت هذا لا يزال الناس تفعل مثل ما تفعل فالحوا عليه إلا يفعل قال سأفعل ومشى لينحر ابنه فقام إليه الأشراف وقام إليه سادة قريش بل حتى بنوه قاموا إليه يمنعونه قالوا لا تفعل حتى تعذر فيه قال وكيف أعذر فيه؟ قالوا هناك عرافة في الحجاز عندها تابع يعني شيطان من الجن اذهب إليها واسألها فإن أمرتك أن تذبح هذا الابن فافعل وإلا فافعل ما تأمرك به فإن فعلت هذا أعذرت وإلا فديناه بجميع أموالنا فإذا بعبد المطلب يقتنع بأمرهم ورأيهم ويسير بابنه عبد الله وبعض أهل قريش إلى الحجاز إلى عرافة الحجاز انطلق عبد المطلب مع ابنه عبد الله ومجموعة من النفر إلى تلك العرافة التي اشتهر صيتها فالكل يعرفها تتعامل مع شياطين الجن انها عرافة معروفة في الحجاز وكان طوال الطريق عبد المطلب يدعو ربه أن ينجي ابنه عبد الله فقد كان يحبه فلما وصل عبد المطلب إلى تلك العرافة ودخل عندها وجلس أخبرها الخبر وذكر لها القصة وما قصة النذر الذي نذره ثم كيف وقعت القداح على ابنه عبد الله قال ماذا أصنع وماذا افعل؟ فإذا بالعرافة تقول لعبد المطلب اخرجوا من عندي الآن وأتوني غدا لما؟ قالت حتى يأتيني تابعي شيطانها من الجن ولا يعلم الغيب إلا الله عز وجل فظل عبد المطلب الليلة كله يدعو الله أن ينجي ابنه وفي الصباح غدا على العرافة فدخل عليها يرجو نجاة ابنه قال ماذا تقولين؟ قالت كم دية القتيل عندكم؟ قال لها عشرة من الإبل قالت أتوا بعشرة من الإبل وأتوا بعبد الله ابنك واضربوا القداح عليهما فإن وقعت وخرجت القداح على عبد الله فزيدوها عشرا بعد العشرة أضيف عليها عشرة ثم اضربوا القداح مرة أخرى حتى تقع القداح على الإبل فإن وقعت القداح على الإبل فانحروها اذبحوها مهما بلغت فإن الرب قد رضيها أي إذا وقعت القداح على الإبل فإن الرب قد قبل منكم هذه الإبل</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">27:23 – 31:10</div>
+    <button class="seg-play" type="button" data-src="audio/ep2/s10.mp3" data-label="١٠" data-range="27:23–31:10">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وعفا عن صاحبكم، فخرج عبد المطلب فرحا منطلقا…</h3>
+  <p>وعفا عن صاحبكم، فخرج عبد المطلب فرحا منطلقا إلى قومه، فقد وجد فرصة لنجاة ابنه. رجع عبد المطلب من الحجاز معه ابنه عبد الله لينفذ وصية العرافة. واخبر قريش بما أخبرته به العرافة. فجاء بعشرة من الإبل وابنه عبد الله عندهم. فجاء بالقداح وضرب القدح فإذا بالقدح يخرج على ابنه عبد الله. أي مرة أخرى لابد من ذبحه. فجاء بعشرة من الإبل أخرى صارت ٢٠ فضرب بالقدح فخرجت على عبد الله. فجاء بـ٣٠ وبـ٤٠ حتى أوصلها للمئة.</p><p>فضرب بالقدح فإذا بالقداح تخرج على الإبل. هنا فرح الناس وفرح بنوه وفرح أهل قريش أن الآلهة بزعمهم رضيت بـ١٠٠ من الإبل. أما عبد المطلب فإنه لم يرض. قالوا ولما؟ قال حتى اضرب بالقدح مرة أخرى. لا تأكد وليتثبت أن الآلهة رضيت بهذا. فضرب بالقدح مرة أخرى. فخرجت القدح على الإبل، فرح الناس. قال لن أرضى بهذا حتى اضرب بالقدح مرة ثالثة. فضرب بالقدح مرة ثالثة فخرجت على الإبل ونجى الله عز وجل عبد الله بن عبد المطلب.</p><p>ومن شدة الفرح عبد المطلب بابنه عبد الله ذهب إلى سيد بني زهرة وهو رجل اسمه وهب بن عبد مناف بن زهرة وهو سيدها. جاء إليه فقال أريد أن أخطب ابنتك آمنة وكانت أشرف امرأة في مكة وسيدة نساء مكة. بنت وهب. قال أريد أن أخطبها. قال لمن؟ قال لابني عبد الله. فكان الفرح فرحين. نجى الله عز وجل عبد الله بن عبد المطلب ثم زوجه بسيدة نساء مكة آمنة بنت وهب وأبوها سيد بني زهرة. لكن الزواج لم يدم كثيرا.</p><p>ما أن حملت آمنة بنت وهب من زوجها عبد الله بن عبد المطلب إلا قدر الله عز وجل أن يتوفى عبد الله. مات عبد الله ولم يرى ابنه من آمنة. هكذا هو قدر الله عز وجل أن ينجي هذا الرجل حتى يتزوج هذه المرأة. فلما حملت أدى مهمته هنا توفاه الرب عز وجل. كالنور في جنح الظلام جاء الحبيب إلى الأنام.</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثانية: عام الفيل»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch1.html"><div class="sira-num">١</div><div><b>الحلقة السابقة: حال العرب في الجاهلية</b><small>٢٨:٥٣ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

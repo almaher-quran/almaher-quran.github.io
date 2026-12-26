@@ -1,0 +1,46 @@
+/* اختبار الإتمام — تنسيق مستقل. يتشال مع check.js وسطر التحميل من goal.html. */
+.mck{position:fixed;inset:0;z-index:9999;background:rgba(8,31,26,.6);display:none;align-items:flex-end;justify-content:center}
+.mck.open{display:flex}
+.mck-sheet{width:100%;max-width:560px;max-height:94vh;overflow:auto;background:#FFFAF0;border-radius:22px 22px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:11px}
+.mck-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mck-head h3{font-family:'Amiri',serif;font-size:1.22rem;color:#0F3A2F;font-weight:700;flex:1}
+.mck-step{font-size:.76rem;color:#6a604f;font-weight:800}
+.mck-timer{min-width:52px;text-align:center;font-weight:800;font-size:.8rem;color:#8a6414;background:#F8ECC8;border:1px solid #E9D49B;border-radius:999px;padding:3px 9px}
+.mck-timer.hide{visibility:hidden}
+.mck-timer.hot{background:#F7D9C9;border-color:#E0A98D;color:#8f3f22}
+.mck-bar{height:6px;border-radius:6px;background:#EADCC0;overflow:hidden}
+.mck-bar i{display:block;height:100%;background:linear-gradient(90deg,#D4A73A,#E8C568);transition:width .25s}
+.mck-q{font-size:.92rem;color:#41554b;font-weight:700;margin-top:2px}
+.mck-ayah{font-family:'Amiri Quran',serif;font-size:1.1rem;line-height:2.1;color:#A4663F;text-align:center;background:#FFFDF7;border:1px solid #E9D49B;border-radius:14px;padding:12px;max-height:28vh;overflow:auto}
+.mck-opts{display:flex;flex-direction:column;gap:8px}
+.mck-opt{text-align:right;font-family:'Amiri Quran',serif;font-size:1rem;line-height:1.95;color:#1b3a30;background:#FFFDF7;border:1.5px solid #E3CFAB;border-radius:14px;padding:10px 12px;cursor:pointer;font-weight:400}
+.mck-opt:active{transform:scale(.995)}
+.mck-opt.ok{border-color:#2f8a5f;background:#E9F5EC;box-shadow:inset 0 0 0 1px #2f8a5f}
+.mck-opt.bad{border-color:#c1553b;background:#FBEDE7;box-shadow:inset 0 0 0 1px #c1553b}
+.mck-opt.dim{opacity:.5}
+.mck-chips{display:flex;flex-direction:column;gap:8px}
+.mck-chip{display:flex;align-items:flex-start;gap:9px;text-align:right;font-family:'Amiri Quran',serif;font-size:1rem;line-height:1.9;color:#1b3a30;background:#FFFDF7;border:1.5px solid #E3CFAB;border-radius:14px;padding:10px 12px;cursor:pointer}
+.mck-chip.picked{border-color:#D4A73A;background:#FBF1DC}
+.mck-chip.ok{border-color:#2f8a5f;background:#E9F5EC}
+.mck-chip.bad{border-color:#c1553b;background:#FBEDE7}
+.mck-chip.dim{opacity:.5}
+.mck-rank{flex:none;width:24px;height:24px;border-radius:50%;background:#F8ECC8;color:#8a6414;border:1px solid #E9D49B;font-family:Tajawal,system-ui,sans-serif;font-size:.78rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.mck-txt{flex:1}
+.mck-foot{display:flex;align-items:center;gap:8px;margin-top:2px;flex-wrap:wrap;position:sticky;bottom:-2px;background:#FFFAF0;padding:8px 0 2px}
+.mck-btn{border:0;cursor:pointer;font-family:inherit;font-weight:800;border-radius:13px;padding:12px 18px;font-size:.92rem;flex:1;min-width:120px}
+.mck-btn.gold{background:#D4A73A;color:#152a21;box-shadow:0 8px 16px rgba(212,167,58,.28)}
+.mck-btn.ghost{background:transparent;border:1.5px solid #cdb88f;color:#41554b;flex:0 0 auto}
+.mck-btn[disabled]{opacity:.45;cursor:default;box-shadow:none}
+.mck-why{font-size:.78rem;color:#8f3f22;font-weight:700}
+.mck-note{font-size:.84rem;color:#6a604f;line-height:1.85;background:#FBF1DC;border:1px solid #E9D49B;border-radius:12px;padding:9px 11px}
+.mck-list{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:.88rem;color:#41554b}
+.mck-list li{position:relative;padding-inline-start:16px;line-height:1.8}
+.mck-list li::before{content:'';position:absolute;inset-inline-start:0;top:11px;width:6px;height:6px;background:#D4A73A;transform:rotate(45deg)}
+.mck-score{display:flex;align-items:baseline;gap:10px;justify-content:center;padding:14px;border-radius:16px;background:#FFFDF7;border:1px solid #E9D49B}
+.mck-score b{font-size:1.6rem;color:#0F3A2F}
+.mck-score span{font-size:1rem;font-weight:800;color:#8a6414}
+.mck-score.ok{border-color:#2f8a5f;background:#E9F5EC}
+.mck-score.bad{border-color:#c1553b;background:#FBEDE7}
+.mck-load{display:flex;align-items:center;gap:10px;justify-content:center;padding:26px 0;color:#6a604f;font-weight:700;font-size:.9rem}
+.mck-spin{width:18px;height:18px;border-radius:50%;border:2px solid #E3CFAB;border-top-color:#D4A73A;animation:mckspin .8s linear infinite;display:inline-block}
+@keyframes mckspin{to{transform:rotate(360deg)}}

@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>الألواح — الماهر</title>
+<meta name="description" content="لوح النهاردة ومراجعته في شاشة واحدة: حدد السورة والآيات بأزرار بسيطة، والموقع يقودك خطوة بخطوة حتى الإتقان.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+/* ===== لوحة الألواح — تنسيق الصفحة فقط (منفصل عن app.css) ===== */
+.lh{max-width:600px;margin:0 auto;padding:20px 16px 130px;display:flex;flex-direction:column;gap:14px}
+.lh-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.lh-title{font-family:'Amiri',serif;font-size:2rem;line-height:1.15;color:#0F3A2F;font-weight:700}
+.lh-sub{color:#6a604f;font-size:.9rem;margin-top:4px;line-height:1.7}
+.lh-streak{background:#F8ECC8;color:#8a6414;border:1px solid #E9D49B;border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:800;white-space:nowrap;margin-top:6px}
+.lh-streak[hidden]{display:none}
+
+/* hero */
+.lh-hero{position:relative;overflow:hidden;background:radial-gradient(130% 110% at 100% 0,#17594a 0,#0F3A2F 52%,#081F1A 100%);border-radius:22px;padding:18px 18px 16px;color:#F3EDDA;box-shadow:0 16px 32px rgba(8,31,26,.26)}
+.lh-hero::after{content:'';position:absolute;inset-inline-start:-40px;bottom:-70px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(212,167,58,.18),transparent 68%);pointer-events:none}
+.lh-hero-tag{font-size:.78rem;font-weight:800;color:#D4A73A;letter-spacing:.2px}
+.lh-hero-surah{font-family:'Amiri',serif;font-size:1.8rem;line-height:1.75;color:#F8F3E2;margin:8px 0 0;font-weight:700}
+.lh-hero-range{color:#c9dccd;font-size:.92rem}
+.lh-range-inline{display:inline-flex;direction:rtl;align-items:baseline;gap:5px}
+.lh-range-inline .dash{opacity:.65}
+.lh-hero .lh-range-inline .dash{color:inherit}
+.lh-segs{display:flex;gap:6px;margin:16px 0 10px}
+.lh-segs i{flex:1;height:7px;border-radius:99px;background:rgba(255,255,255,.15)}
+.lh-segs i.on{background:#D4A73A}
+.lh-steps{display:flex;justify-content:space-between;gap:6px;font-size:.8rem;color:#93b1a3;margin-bottom:14px}
+.lh-steps span{display:inline-flex;align-items:center;gap:5px}
+.lh-steps b{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1px solid currentColor;font-size:.66rem;font-weight:700}
+.lh-steps .cur{color:#F8F3E2;font-weight:800}
+.lh-steps .done{color:#D4A73A}
+.lh-cta{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:8px;background:#D4A73A;color:#152a21;font-weight:800;border-radius:14px;padding:14px;font-size:1.02rem;box-shadow:0 8px 18px rgba(212,167,58,.28);border:0;cursor:pointer;width:100%;font-family:inherit}
+.lh-cta:active{transform:scale(.99)}
+
+/* مراجعة النهاردة */
+.lh-rev{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#FFFAF0;border:1px solid #E3CFAB;border-radius:18px;padding:13px 16px;box-shadow:0 2px 10px rgba(90,60,20,.07)}
+.lh-rev-title{color:#0F3A2F;font-weight:800;font-size:1rem}
+.lh-rev-sub{color:#6a604f;font-size:.84rem;margin-top:2px}
+.lh-rev-btn{background:#0F3A2F;color:#fff;border-radius:12px;padding:10px 22px;font-weight:700;font-size:.95rem;white-space:nowrap}
+.lh-rev-ok{color:#1c6a4f;font-size:1.3rem;font-weight:800}
+
+/* هذا الأسبوع */
+.lh-week{background:#FFFAF0;border:1px solid #E3CFAB;border-radius:18px;padding:13px 12px 10px;box-shadow:0 2px 10px rgba(90,60,20,.07)}
+.lh-week h3{font-size:.92rem;color:#0F3A2F;font-weight:800;margin-bottom:8px}
+.lh-days{display:flex;justify-content:space-between;gap:4px}
+.lh-day{display:flex;flex-direction:column;align-items:center;gap:3px;flex:1;font-size:.72rem;color:#a3937a}
+.lh-day .st{font-size:1.15rem;line-height:1;color:#e2d5b8}
+.lh-day.on .st{color:#D4A73A}
+.lh-day.today{color:#0F3A2F;font-weight:800}
+.lh-day.today .st{transform:scale(1.08)}
+
+/* تبويبات */
+.lh-tabs{display:flex;gap:4px;background:#EFE0C8;border-radius:14px;padding:4px;margin-top:4px}
+.lh-tab{flex:1;border:0;background:transparent;color:#6a604f;font-family:inherit;font-weight:700;font-size:.92rem;padding:9px 4px;border-radius:11px;cursor:pointer}
+.lh-tab.active{background:#FFFAF0;color:#0F3A2F;box-shadow:0 2px 6px rgba(90,60,20,.12)}
+
+/* عناصر القوائم */
+.lh-item{background:#FFFAF0;border:1px solid #E3CFAB;border-radius:18px;padding:13px 14px;margin-top:10px;box-shadow:0 2px 10px rgba(90,60,20,.06)}
+.lh-item-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.lh-item-top strong{color:#0F3A2F;font-size:1.02rem}
+.lh-item-range{color:#8a6414;font-size:.86rem;font-weight:700}
+.lh-bar{height:6px;border-radius:99px;background:#EADCC0;overflow:hidden;margin:9px 0 6px}
+.lh-bar i{display:block;height:100%;background:linear-gradient(90deg,#D4A73A,#b8892a);border-radius:99px}
+.lh-item-meta{color:#6a604f;font-size:.82rem}
+.lh-item-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.lh-btn{border:0;cursor:pointer;font-family:inherit;font-weight:700;border-radius:11px;padding:9px 16px;font-size:.88rem;display:inline-block}
+.lh-btn.gold{background:#D4A73A;color:#152a21}
+.lh-btn.ghost{background:transparent;border:1.5px solid #cdb88f;color:#41554b}
+.lh-icon{border:0;background:transparent;color:#a08a6a;font-size:1rem;cursor:pointer;padding:6px;margin-inline-start:auto}
+/* زر «سرد بالصوت» اللي بيضيفه sard-links.js ياخد نفس شكل أزرار الكارت */
+.lh-item-actions .btn.btn-small{border-radius:11px;padding:9px 14px;font-size:.85rem}
+.lh-rem{margin-top:8px;border-top:1px dashed #E3CFAB;padding-top:8px}
+.lh-rem summary{cursor:pointer;color:#8a6414;font-size:.82rem;font-weight:700;list-style:none}
+.lh-rem summary::-webkit-details-marker{display:none}
+.lh-rem input[type=datetime-local],.lh-rem input[type=date]{margin-top:8px;font-family:inherit;font-size:.88rem;padding:8px 10px;border:1px solid #d8c39c;border-radius:10px;background:#FFFDF7;color:#1b3a30;max-width:100%}
+.lh-done-item{display:flex;align-items:center;gap:8px;background:#FFFAF0;border:1px solid #E3CFAB;border-radius:14px;padding:10px 12px;margin-top:8px;font-size:.9rem}
+.lh-done-item .tick{color:#1c6a4f;font-weight:800}
+.lh-done-item a{margin-inline-start:auto;font-size:.82rem;font-weight:700}
+.lh-empty{text-align:center;color:#6a604f;padding:22px 12px;background:#FFFAF0;border:1px dashed #E3CFAB;border-radius:18px;margin-top:10px}
+.lh-empty p{margin-bottom:12px}
+
+/* التنبيهات */
+.lh-more{margin-top:6px;background:#FFFAF0;border:1px solid #E3CFAB;border-radius:18px;padding:12px 14px}
+.lh-more summary{cursor:pointer;color:#0F3A2F;font-weight:800;font-size:.92rem;list-style:none}
+.lh-more summary::-webkit-details-marker{display:none}
+.lh-more summary::before{content:'▾ ';color:#8a6414}
+.lh-more[open] summary::before{content:'▴ '}
+.lh-more .card{box-shadow:none;border:0;background:transparent;padding:10px 0 0}
+.lh-more h3{font-size:.95rem;color:#a4663f;margin-bottom:4px}
+.lh-more p{font-size:.85rem;color:#6a604f}
+.lh-more .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+/* زر + */
+.lh-fab{position:fixed;bottom:22px;inset-inline-end:18px;width:58px;height:58px;border-radius:50%;border:0;background:#0F3A2F;color:#D4A73A;font-size:2rem;line-height:1;font-family:inherit;box-shadow:0 12px 26px rgba(8,31,26,.35);cursor:pointer;z-index:60}
+.lh-fab:active{transform:scale(.95)}
+
+/* شيت الإضافة */
+.lh-back{position:fixed;inset:0;z-index:100;background:rgba(8,31,26,.52);display:flex;align-items:flex-end;justify-content:center}
+.lh-back[hidden]{display:none}
+.lh-sheet{width:100%;max-width:600px;background:#FFFAF0;border-radius:24px 24px 0 0;padding:8px 18px calc(20px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;animation:lhup .22s ease-out;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+@keyframes lhup{from{transform:translateY(46px);opacity:.5}to{transform:none;opacity:1}}
+.lh-grab{width:44px;height:4px;border-radius:99px;background:#dcc9a6;margin:2px auto 10px}
+.lh-sheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.lh-sheet-head h2{font-family:'Amiri',serif;font-size:1.4rem;color:#0F3A2F;font-weight:700}
+.lh-x{border:0;background:#F1E4CC;color:#5b4d3a;width:32px;height:32px;border-radius:50%;font-size:1.15rem;line-height:1;cursor:pointer}
+.lh-lbl{display:block;font-size:.78rem;color:#8a7a5f;font-weight:700;margin-bottom:6px}
+.lh-selectwrap select{width:100%;font-family:inherit;font-size:1rem;font-weight:700;color:#0F3A2F;padding:12px 12px;border:1px solid #E3CFAB;border-radius:14px;background:#FFFDF7;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8a6414 50%),linear-gradient(135deg,#8a6414 50%,transparent 50%);background-position:calc(0% + 18px) 50%,calc(0% + 23px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.lh-range{display:flex;gap:10px;margin-top:14px}
+.lh-step{flex:1;border:1px solid #E3CFAB;background:#FFFDF7;border-radius:14px;padding:8px 10px}
+.lh-num{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.lh-num button{width:36px;height:36px;border-radius:10px;border:1px solid #E3CFAB;background:#F6EADE;color:#0F3A2F;font-size:1.25rem;line-height:1;cursor:pointer;font-family:inherit}
+.lh-num button:active{background:#EADCC0}
+.lh-num select{width:68px;height:38px;border-radius:10px;border:1px solid #E3CFAB;background:#FFFDF7;color:#0F3A2F;font-family:inherit;font-size:1rem;font-weight:800;text-align:center;padding:0 4px}
+.lh-fullrow{display:flex;justify-content:center;margin-top:10px}
+.lh-fullbtn{border:1.5px dashed #cdb88f;background:#FFFDF7;color:#41554b;border-radius:999px;padding:8px 16px;font-family:inherit;font-size:.85rem;font-weight:800;cursor:pointer}
+.lh-fullbtn.on{border-style:solid;border-color:#D4A73A;background:#F8ECC8;color:#8a6414}
+.lh-num b{font-size:1.15rem;color:#0F3A2F;min-width:2.2ch;text-align:center;font-weight:800}
+.lh-hint{font-size:.8rem;color:#8a7a5f;margin:8px 2px 0}
+.lh-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lh-chip{border:1px solid #E3CFAB;background:#FFFDF7;color:#41554b;border-radius:999px;padding:9px 15px;font-family:inherit;font-weight:700;font-size:.88rem;cursor:pointer}
+.lh-chip.active{background:#0F3A2F;border-color:#0F3A2F;color:#F8F3E2}
+.lh-remline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;font-size:.82rem;color:#6a604f}
+.lh-link{border:0;background:transparent;color:#8a6414;font-family:inherit;font-weight:700;font-size:.82rem;cursor:pointer;text-decoration:underline;padding:4px}
+.lh-dt{width:100%;margin-top:8px;font-family:inherit;font-size:.9rem;padding:10px;border:1px solid #d8c39c;border-radius:12px;background:#FFFDF7;color:#1b3a30}
+.lh-add{width:100%;border:0;border-radius:14px;background:#D4A73A;color:#152a21;font-family:inherit;font-weight:800;font-size:1.05rem;padding:15px;margin-top:16px;cursor:pointer;box-shadow:0 8px 18px rgba(212,167,58,.3)}
+.lh-msg{text-align:center;font-size:.85rem;min-height:1.2em;margin-top:8px;color:#1c6a4f}
+.lh-msg.err{color:#a33a3a}
+
+/* توست */
+.lh-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(12px);background:#0F3A2F;color:#F8F3E2;border-radius:999px;padding:10px 20px;font-size:.88rem;font-weight:700;z-index:120;opacity:0;pointer-events:none;transition:.22s;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.lh-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* بانر الديمو */
+.lh-demo{background:#F8ECC8;border:1px solid #E9D49B;color:#6b4e10;border-radius:14px;padding:10px 12px;font-size:.8rem;line-height:1.7;display:flex;gap:10px;align-items:center}
+.lh-demo[hidden]{display:none}
+.lh-demo button{margin-inline-start:auto;border:0;background:#8a6414;color:#fff;border-radius:999px;padding:6px 12px;font-family:inherit;font-size:.76rem;font-weight:700;cursor:pointer;white-space:nowrap}
+
+@media (min-width:700px){.lh{padding-bottom:110px}.lh-fab{bottom:28px}}
+.lh-bgpill{align-self:flex-start;border:1px solid #E9D49B;background:#F8ECC8;color:#6b4e10;border-radius:999px;padding:6px 12px;font-family:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.lh-bgpill.ok{background:#E7EFE3;border-color:#b8d3bf;color:#1c6a4f}
+.lh-fresh #goalband,.lh-fresh #revtoday,.lh-fresh #weekcard,.lh-fresh .lh-tabs,.lh-fresh #tabbody,.lh-fresh .lh-bgpill{display:none}
+</style>
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="lh">
+  <div class="lh-demo" id="demobar" hidden>
+    <span>دي بيانات تجريبية للعرض بس — مش بياناتك.</span>
+    <button type="button" id="democlear">امسحها</button>
+  </div>
+
+  <div class="lh-head">
+    <div>
+      <h1 class="lh-title">الألواح</h1>
+      <p class="lh-sub">لوحك ومراجعتك النهاردة في شاشة واحدة.</p>
+    </div>
+    <div class="lh-streak" id="streak" hidden></div>
+  </div>
+
+  <button type="button" class="lh-bgpill" id="bgpill"></button>
+  <section id="hero"></section>
+  <section id="goalband"></section>
+  <section id="revtoday"></section>
+  <section id="weekcard"></section>
+
+  <div class="lh-tabs" role="tablist" aria-label="ألواحي">
+    <button type="button" class="lh-tab active" data-tab="new" role="tab" aria-selected="true">حفظ جديد</button>
+    <button type="button" class="lh-tab" data-tab="review" role="tab" aria-selected="false">مراجعة</button>
+    <button type="button" class="lh-tab" data-tab="done" role="tab" aria-selected="false">أتممتها</button>
+  </div>
+  <div id="tabbody"></div>
+
+  <details class="lh-more">
+    <summary>التنبيهات والتذكير في الخلفية</summary>
+    <div class="card" style="border:0;background:transparent">
+      <h3>التنبيهات</h3>
+      <p class="muted">فعّل التنبيه ليذكّرك الموقع عندما يحين موعد اللوح الجديد أو المراجعة وأنت فاتح الموقع على هذا الجهاز.</p>
+      <div class="row">
+        <button class="btn btn-green btn-small" id="notifbtn">فعّل التنبيه على هذا الجهاز</button>
+        <span class="muted" id="notifstat" style="font-size:.85rem"></span>
+      </div>
+    </div>
+    <div class="card" id="pushcard" style="border:0;background:transparent">
+      <h3>🔔 تذكير في الخلفية (حتى لو الموقع مقفول)</h3>
+      <p class="muted">يصلك إشعار على جهازك في ميعاد اللوح حتى لو الموقع مقفول (ممكن يتأخر لحد ١٥ دقيقة). محتاج <strong>حسابًا</strong> مسجّلًا. على الآيفون: ثبّت الموقع الأول (Safari ← مشاركة ← إضافة إلى الشاشة الرئيسية) وافتحه من الأيقونة.</p>
+      <div class="row">
+        <button class="btn btn-gold btn-small" id="pushon">فعّل التذكير في الخلفية</button>
+        <button class="btn btn-ghost btn-small" id="pushtest" style="display:none">جرّب الإشعار</button>
+        <button class="btn btn-ghost btn-small" id="pushoff" style="display:none">إيقاف</button>
+      </div>
+      <p class="muted" id="pushstat" style="font-size:.9rem"></p>
+    </div>
+  </details>
+</main>
+
+<button type="button" class="lh-fab" id="fab" aria-label="إضافة لوح جديد">+</button>
+
+<div class="lh-back" id="sheetback" hidden>
+  <div class="lh-sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheettitle">
+    <div class="lh-grab"></div>
+    <div class="lh-sheet-head">
+      <h2 id="sheettitle">لوح جديد</h2>
+      <button type="button" class="lh-x" id="sheetclose" aria-label="إغلاق">×</button>
+    </div>
+
+    <label class="lh-lbl" for="f-surah">السورة</label>
+    <div class="lh-selectwrap"><select id="f-surah"></select></div>
+
+    <div class="lh-range">
+      <div class="lh-step">
+        <span class="lh-lbl">من آية</span>
+        <div class="lh-num">
+          <button type="button" data-step="from:-1" aria-label="ناقص">−</button>
+          <select id="f-from" aria-label="من آية"></select>
+          <button type="button" data-step="from:1" aria-label="زائد">+</button>
+        </div>
+      </div>
+      <div class="lh-step">
+        <span class="lh-lbl">إلى آية</span>
+        <div class="lh-num">
+          <button type="button" data-step="to:-1" aria-label="ناقص">−</button>
+          <select id="f-to" aria-label="إلى آية"></select>
+          <button type="button" data-step="to:1" aria-label="زائد">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="lh-fullrow"><button type="button" class="lh-fullbtn" id="f-full">السورة كاملة</button></div>
+    <p class="lh-hint" id="f-hint"></p>
+
+    <span class="lh-lbl" style="margin-top:14px">التذكير</span>
+    <div class="lh-chips" id="chips">
+      <button type="button" class="lh-chip" data-min="360">بعد الفجر</button>
+      <button type="button" class="lh-chip active" data-min="960">بعد العصر</button>
+      <button type="button" class="lh-chip" data-min="1170">بعد المغرب</button>
+      <button type="button" class="lh-chip" data-min="custom">وقت تاني</button>
+    </div>
+    <div class="lh-remline">
+      <span id="remtext"></span>
+      <button type="button" class="lh-link" id="remclear">بدون تذكير</button>
+    </div>
+    <input type="datetime-local" id="f-remind" class="lh-dt" hidden>
+    <p class="lh-hint" id="remwarn" hidden style="color:#8a6414"></p>
+
+    <button type="button" class="lh-add" id="f-add">أضف اللوح</button>
+    <p class="lh-msg" id="f-msg"></p>
+  </div>
+</div>
+
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+document.getElementById('hdr').innerHTML = AL.renderHeader('/lawh.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+
+(async () => {
+  const $ = s => document.querySelector(s);
+  const idx = await AL.loadIndex();
+  const nameOf = n => (idx.surahs.find(s => s.n === n) || {}).name || ('سورة ' + n);
+  const metaOf = n => idx.surahs.find(s => s.n === n);
+  const today = AL.todayStr();
+
+  /* ---- نسخة تجريبية: بيانات عرض على دومينات المعاينة بس، مش على الموقع الحقيقي ---- */
+  const host = location.hostname;
+  const isPreviewHost = /\.pages\.dev$/.test(host) && host !== 'almaher-quran.pages.dev';
+  if (new URLSearchParams(location.search).get('demo') === '1' && isPreviewHost) {
+    const s = AL.state;
+    if (!s.lawhs.length) {
+      s.lawhs.push({ id: Date.now() - 3000, surah: 67, from: 10, to: 15, type: 'new', done: false, stage: 0, nextDue: null, createdAt: today, remindAt: null });
+      s.lawhs.push({ id: Date.now() - 2000, surah: 2, from: 1, to: 5, type: 'review', done: false, stage: 1, nextDue: today, createdAt: AL.addDays(today, -6), remindAt: null });
+      s.lawhs.push({ id: Date.now() - 1000, surah: 112, from: 1, to: 4, type: 'new', done: true, stage: 0, nextDue: null, createdAt: AL.addDays(today, -4), remindAt: null });
+      (s.memorized[67] ||= []).push(10, 11, 12, 13, 14);
+      s.tests.push({ surah: 112, kind: 'lawh', score: 4, total: 4, ts: AL.addDays(today, -4) + 'T17:00:00.000Z' });
+      s.tests.push({ surah: 67, kind: 'lawh', score: 3, total: 4, ts: AL.addDays(today, -1) + 'T17:00:00.000Z' });
+      AL.save();
+    }
+    $('#demobar').hidden = false;
+  }
+  $('#democlear').onclick = () => { try { localStorage.removeItem('allamni_state_v1'); } catch (e) {} location.href = location.pathname; };
+
+  /* ---- تنسيقات ---- */
+  const rangeHtml = (from, to) => `<span class="lh-range-inline"><span>${AL.toAr(from)}</span><span class="dash">–</span><span>${AL.toAr(to)}</span></span>`;
+  const fmtRemind = iso => iso ? new Date(iso).toLocaleString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }) : '';
+  const fmtDate = dstr => dstr ? new Date(dstr + 'T12:00:00').toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' }) : '';
+  const plural = (n, one, two, many) => n === 1 ? one : n === 2 ? two : (n >= 3 && n <= 10 ? many : one);
+  let toastT;
+  function toast(t) {
+    let el = document.getElementById('lh-toast');
+    if (!el) { el = document.createElement('div'); el.id = 'lh-toast'; el.className = 'lh-toast'; document.body.appendChild(el); }
+    el.textContent = t; el.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('show'), 1900);
+  }
+
+  /* ---- شيت الإضافة ---- */
+  const sel = $('#f-surah');
+  sel.innerHTML = idx.surahs.map(s => `<option value="${s.n}">${AL.toAr(s.n)}. ${s.name}</option>`).join('');
+  let fromV = 1, toV = 5, remIso = null, activeChip = 960, sheetType = 'new';
+
+  function fillNums() {
+    const meta = metaOf(+sel.value);
+    const opts = v => Array.from({ length: meta.ayahs }, (_, i) => `<option value="${i + 1}" ${i + 1 === v ? 'selected' : ''}>${AL.toAr(i + 1)}</option>`).join('');
+    const a = $('#f-from'), b = $('#f-to');
+    if (a.options.length !== meta.ayahs) a.innerHTML = opts(fromV);
+    if (b.options.length !== meta.ayahs) b.innerHTML = opts(toV);
+    a.value = fromV; b.value = toV;
+  }
+  function paintRange() {
+    fillNums();
+    const meta = metaOf(+sel.value), fb = $('#f-full');
+    if (!fb) return;
+    const full = fromV === 1 && toV === meta.ayahs;
+    fb.classList.toggle('on', full);
+    fb.textContent = full ? 'السورة كاملة ✓' : 'السورة كاملة';
+  }
+  $('#f-from').onchange = () => { fromV = +$('#f-from').value; if (toV < fromV) toV = fromV; paintRange(); $('#f-msg').textContent = ''; };
+  $('#f-to').onchange = () => { toV = +$('#f-to').value; if (fromV > toV) fromV = toV; paintRange(); $('#f-msg').textContent = ''; };
+  $('#f-full').onclick = () => { const meta = metaOf(+sel.value); fromV = 1; toV = meta.ayahs; paintRange(); $('#f-msg').textContent = ''; };
+  function suggest() {
+    const n = +sel.value, meta = metaOf(n);
+    const news = AL.state.lawhs.filter(l => l.surah === n && l.type === 'new');
+    const last = news.slice().sort((a, b) => b.to - a.to)[0];
+    let hint = `${meta.name} — ${AL.toAr(meta.ayahs)} آية`;
+    if (sheetType === 'review') {
+      const src = news.slice().sort((a, b) => b.id - a.id)[0];
+      if (src) { fromV = src.from; toV = src.to; hint += ` — آخر لوح حفظ: ${AL.toAr(src.from)} إلى ${AL.toAr(src.to)}`; }
+      else { fromV = 1; toV = Math.min(5, meta.ayahs); }
+    } else {
+      fromV = last ? Math.min(last.to + 1, meta.ayahs) : 1;
+      toV = Math.min(fromV + 4, meta.ayahs);
+      if (last) hint += ` — آخر لوح وقف عند ${AL.toAr(last.to)}`;
+    }
+    paintRange();
+    $('#f-hint').textContent = hint;
+  }
+  sel.onchange = suggest;
+
+  function remDate() {
+    const d = new Date();
+    d.setHours(Math.floor(activeChip / 60), activeChip % 60, 0, 0);
+    if (d <= new Date()) d.setDate(d.getDate() + 1);
+    return d;
+  }
+  function paintRem() {
+    $('#remtext').textContent = remIso ? 'التذكير: ' + fmtRemind(remIso) : 'بدون تذكير';
+    document.querySelectorAll('.lh-chip').forEach(c => c.classList.toggle('active', !!remIso && c.dataset.min === String(activeChip)));
+    $('#f-remind').hidden = !(remIso && activeChip === 'custom');
+  }
+  document.querySelectorAll('.lh-chip').forEach(chip => chip.onclick = () => {
+    const v = chip.dataset.min;
+    if (v === 'custom') {
+      activeChip = 'custom';
+      const d = new Date(); d.setMinutes(0, 0, 0); d.setHours(d.getHours() + 1);
+      $('#f-remind').value = AL.localInputValue(d.toISOString());
+      remIso = d.toISOString();
+    } else {
+      activeChip = +v;
+      remIso = remDate().toISOString();
+    }
+    paintRem();
+  });
+  $('#f-remind').onchange = () => { remIso = AL.inputToIso($('#f-remind').value); paintRem(); };
+  $('#remclear').onclick = () => { remIso = null; paintRem(); };
+
+  document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => {
+    const parts = b.dataset.step.split(':'), k = parts[0], d = +parts[1];
+    const meta = metaOf(+sel.value);
+    if (k === 'from') { fromV = Math.max(1, Math.min(meta.ayahs, fromV + d)); if (fromV > toV) toV = fromV; }
+    else { toV = Math.max(1, Math.min(meta.ayahs, toV + d)); if (toV < fromV) fromV = toV; }
+    paintRange();
+    $('#f-msg').textContent = '';
+  });
+
+  function openSheet(kind) {
+    sheetType = kind === 'review' ? 'review' : 'new';
+    $('#sheettitle').textContent = sheetType === 'review' ? 'لوح مراجعة' : 'لوح جديد';
+    $('#f-msg').textContent = '';
+    $('#sheetback').hidden = false;
+    document.body.style.overflow = 'hidden';
+    suggest();
+    if (!remIso) { activeChip = 960; remIso = remDate().toISOString(); paintRem(); }
+  }
+  function closeSheet() {
+    $('#sheetback').hidden = true;
+    document.body.style.overflow = '';
+  }
+  $('#fab').onclick = () => openSheet(tab);
+  $('#sheetclose').onclick = closeSheet;
+  $('#sheetback').onclick = e => { if (e.target === $('#sheetback')) closeSheet(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#sheetback').hidden) closeSheet(); });
+
+  $('#f-add').onclick = () => {
+    const n = +sel.value, meta = metaOf(n), msg = $('#f-msg');
+    if (fromV < 1 || toV > meta.ayahs || fromV > toV) {
+      msg.className = 'lh-msg err';
+      msg.textContent = `تأكد من أرقام الآيات (من ١ إلى ${AL.toAr(meta.ayahs)}).`;
+      return;
+    }
+    AL.addLawh(n, fromV, toV, sheetType, remIso);
+    closeSheet();
+    tab = sheetType;
+    renderAll();
+    toast(sheetType === 'review' ? 'أُضيف لوح المراجعة ✓' : 'أُضيف اللوح ✓');
+  };
+
+  /* ---- العرض ---- */
+  let tab = ['new','review','done'].includes(new URLSearchParams(location.search).get('tab')) ? new URLSearchParams(location.search).get('tab') : 'new';
+  const lawhs = () => AL.state.lawhs || [];
+
+  function renderHero() {
+    const news = lawhs().filter(l => l.type === 'new' && !l.done);
+    const hero = $('#hero');
+    if (!news.length) {
+      hero.innerHTML = `<div class="lh-hero">
+        <div class="lh-hero-tag">لوح النهاردة</div>
+        <h2 class="lh-hero-surah">لسه مفيش لوح</h2>
+        <p class="lh-hero-range">حدد أول لوح، والموقع هيقودك خطوة بخطوة: استمع، سمّع، اختبر.</p>
+        <div style="height:14px"></div>
+        <button type="button" class="lh-cta" data-open="new">+ حدد لوحك الأول</button>
+      </div>`;
+    } else {
+      const l = news[news.length - 1];
+      const pct = AL.lawhProgress(l);
+      const step = pct >= 100 ? 3 : (pct > 0 ? 2 : 1);
+      const href = step === 3
+        ? `/test.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}`
+        : `/surah.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}`;
+      const label = step === 1 ? 'ابدأ — استمع للآيات' : step === 2 ? '▶ كمّل الخطوة ٢ — سمّع' : 'اختبر لوحك دلوقتي';
+      hero.innerHTML = `<div class="lh-hero">
+        <div class="lh-hero-tag">لوح النهاردة</div>
+        <h2 class="lh-hero-surah">${nameOf(l.surah)}</h2>
+        <div class="lh-hero-range">الآيات ${rangeHtml(l.from, l.to)}</div>
+        <div class="lh-segs">${[1, 2, 3].map(i => `<i class="${i <= step ? 'on' : ''}"></i>`).join('')}</div>
+        <div class="lh-steps">
+          <span class="${step > 1 ? 'done' : 'cur'}"><b>${step > 1 ? '✓' : '١'}</b>استمع</span>
+          <span class="${step === 2 ? 'cur' : step > 2 ? 'done' : ''}"><b>${step > 2 ? '✓' : '٢'}</b>سمّع</span>
+          <span class="${step === 3 ? 'cur' : ''}"><b>٣</b>اختبر</span>
+        </div>
+        <a class="lh-cta" data-sd="1" href="${href}">${label}</a>
+      </div>`;
+    }
+    hero.querySelectorAll('[data-open]').forEach(b => b.onclick = () => openSheet(b.dataset.open));
+  }
+
+  function renderReviewToday() {
+    const revs = lawhs().filter(l => l.type === 'review' && !l.done);
+    const due = revs.filter(l => l.nextDue && l.nextDue <= today);
+    const box = $('#revtoday');
+    if (due.length) {
+      const ayahs = due.reduce((a, l) => a + (l.to - l.from + 1), 0);
+      const first = due[0];
+      box.innerHTML = `<div class="lh-rev">
+        <div><div class="lh-rev-title">مراجعة النهاردة</div>
+        <div class="lh-rev-sub">${AL.toAr(due.length)} ${plural(due.length, 'لوح', 'لوحين', 'ألواح')} · ${AL.toAr(ayahs)} آية</div></div>
+        <a class="lh-rev-btn" data-sd="1" href="/test.html?n=${first.surah}&from=${first.from}&to=${first.to}&lawh=${first.id}&review=1">ابدأ</a></div>`;
+    } else if (revs.length) {
+      const next = revs.filter(l => l.nextDue).sort((a, b) => a.nextDue < b.nextDue ? -1 : 1)[0];
+      box.innerHTML = `<div class="lh-rev">
+        <div><div class="lh-rev-title">مراجعة النهاردة</div>
+        <div class="lh-rev-sub">مفيش مستحق النهاردة${next ? ' · الجاية ' + fmtDate(next.nextDue) : ''}</div></div>
+        <span class="lh-rev-ok">✓</span></div>`;
+    } else {
+      box.innerHTML = `<div class="lh-rev">
+        <div><div class="lh-rev-title">مراجعة النهاردة</div>
+        <div class="lh-rev-sub">أضف لوح مراجعة وهنفكّرك بيه في وقته</div></div>
+        <button type="button" class="lh-rev-btn" data-open="review" style="border:0;cursor:pointer;font-family:inherit">أضف</button></div>`;
+      box.querySelectorAll('[data-open]').forEach(b => b.onclick = () => openSheet('review'));
+    }
+  }
+
+  function renderWeek() {
+    const acts = new Set();
+    (AL.state.tests || []).forEach(t => acts.add(String(t.ts).slice(0, 10)));
+    lawhs().forEach(l => { if (l.createdAt) acts.add(l.createdAt); });
+    Object.values(AL.state.surahs || {}).forEach(s => { if (s.updatedAt) acts.add(String(s.updatedAt).slice(0, 10)); });
+    const L = ['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'];
+    const days = [];
+    for (let i = 6; i >= 0; i--) { const d = AL.addDays(today, -i); days.push({ d, on: acts.has(d), today: d === today }); }
+    $('#weekcard').innerHTML = `<div class="lh-week"><h3>هذا الأسبوع</h3><div class="lh-days">${days.map(x => {
+      const dt = new Date(x.d + 'T12:00:00');
+      return `<div class="lh-day ${x.on ? 'on' : ''} ${x.today ? 'today' : ''}"><span class="st">${x.on ? '★' : '☆'}</span><span>${L[dt.getDay()]}</span></div>`;
+    }).join('')}</div></div>`;
+    let streak = 0;
+    for (let i = 0; i < 400; i++) { if (acts.has(AL.addDays(today, -i))) streak++; else break; }
+    const st = $('#streak');
+    if (streak >= 2) { st.hidden = false; st.textContent = streak === 2 ? '🔥 يومين' : `🔥 ${AL.toAr(streak)} ${plural(streak, 'يوم', 'يومين', 'أيام')}`; }
+    else st.hidden = true;
+  }
+
+  function itemNew(l) {
+    const pct = AL.lawhProgress(l);
+    return `<article class="lh-item">
+      <div class="lh-item-top"><strong>${nameOf(l.surah)}</strong><span class="lh-item-range">${rangeHtml(l.from, l.to)}</span></div>
+      <div class="lh-bar"><i style="width:${pct}%"></i></div>
+      <div class="lh-item-meta">${AL.toAr(pct)}٪ محفوظ${l.remindAt ? ' · ⏰ ' + fmtRemind(l.remindAt) : ''}</div>
+      <div class="lh-item-actions">
+        <a class="lh-btn gold" href="/surah.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}">متابعة الحفظ</a>
+        <a class="lh-btn ghost" href="/test.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}">اختبر</a>
+        <button type="button" class="lh-icon" data-del="${l.id}" aria-label="حذف">🗑</button>
+      </div>
+      <details class="lh-rem"><summary>⏰ ${l.remindAt ? 'تغيير موعد التذكير' : 'إضافة موعد تذكير'}</summary>
+        <input type="datetime-local" data-rem="${l.id}" value="${AL.localInputValue(l.remindAt)}"></details>
+    </article>`;
+  }
+  function itemReview(l) {
+    const dueNow = l.nextDue && l.nextDue <= today;
+    return `<article class="lh-item">
+      <div class="lh-item-top"><strong>${nameOf(l.surah)}</strong><span class="lh-item-range">${rangeHtml(l.from, l.to)}</span></div>
+      <div class="lh-item-meta" style="margin-top:6px">${dueNow ? '<span style="color:#8a6414;font-weight:700">مستحق للمراجعة الآن</span>' : 'المراجعة الجاية: ' + fmtDate(l.nextDue)}${l.remindAt ? ' · ⏰ ' + fmtRemind(l.remindAt) : ''}</div>
+      <div class="lh-item-actions">
+        <a class="lh-btn gold" href="/test.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}&review=1">اختبار المراجعة</a>
+        <a class="lh-btn ghost" href="/surah.html?n=${l.surah}&from=${l.from}&to=${l.to}&hide=1">تسميع ذاتي</a>
+        <button type="button" class="lh-icon" data-del="${l.id}" aria-label="حذف">🗑</button>
+      </div>
+      <details class="lh-rem"><summary>⏰ تأجيل أو تذكير</summary>
+        <label style="display:block;font-size:.8rem;color:#8a7a5f;margin-top:8px">تأجيل إلى
+          <input type="date" data-adj="${l.id}" value="${l.nextDue || ''}"></label>
+        <label style="display:block;font-size:.8rem;color:#8a7a5f;margin-top:6px">موعد التذكير
+          <input type="datetime-local" data-rem="${l.id}" value="${AL.localInputValue(l.remindAt)}"></label>
+      </details>
+    </article>`;
+  }
+  function itemDone(l) {
+    return `<div class="lh-done-item"><span class="tick">✓</span>
+      <span>${nameOf(l.surah)} <span class="muted" style="font-size:.82rem">${rangeHtml(l.from, l.to)}</span></span>
+      <a data-sd="1" href="/test.html?n=${l.surah}&from=${l.from}&to=${l.to}">أعد الاختبار</a></div>`;
+  }
+
+  function renderTab() {
+    const body = $('#tabbody');
+    if (tab === 'new') {
+      const list = lawhs().filter(l => l.type === 'new' && !l.done);
+      body.innerHTML = list.length ? list.slice().reverse().map(itemNew).join('')
+        : `<div class="lh-empty"><p>مفيش لوح حفظ حالي.</p><button type="button" class="lh-btn gold" data-open="new">+ أضف لوح</button></div>`;
+    } else if (tab === 'review') {
+      const list = lawhs().filter(l => l.type === 'review' && !l.done);
+      body.innerHTML = list.length ? list.slice().reverse().map(itemReview).join('')
+        : `<div class="lh-empty"><p>مفيش ألواح مراجعة.</p><button type="button" class="lh-btn gold" data-open="review">+ أضف مراجعة</button></div>`;
+    } else {
+      const list = lawhs().filter(l => l.done);
+      body.innerHTML = list.length ? list.slice().reverse().map(itemDone).join('')
+        : `<div class="lh-empty"><p>لسه متممش لوح. أول ما تخلص لوح وتنجح في اختباره هيظهر هنا.</p></div>`;
+    }
+    body.querySelectorAll('[data-open]').forEach(b => b.onclick = () => openSheet(b.dataset.open));
+    bindItems();
+  }
+
+  function bindItems() {
+    document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
+      AL.deleteLawh(+b.dataset.del); renderAll(); toast('اتحذف');
+    });
+    document.querySelectorAll('[data-rem]').forEach(inp => inp.onchange = () => {
+      const iso = AL.inputToIso(inp.value);
+      const l0 = AL.lawhById(+inp.dataset.rem);
+      const patch = { remindAt: iso };
+      if (l0 && l0.type === 'review' && inp.value) patch.nextDue = inp.value.slice(0, 10);
+      AL.updateLawh(+inp.dataset.rem, patch);
+      toast('اتحفظ الموعد ✓');
+      setTimeout(renderAll, 600);
+    });
+    document.querySelectorAll('[data-adj]').forEach(inp => inp.onchange = () => {
+      const l0 = AL.lawhById(+inp.dataset.adj);
+      AL.updateLawh(+inp.dataset.adj, { nextDue: inp.value, remindAt: l0 && l0.remindAt && inp.value ? AL.remindOnDate(l0.remindAt, inp.value) : (l0 && l0.remindAt) });
+      toast('اتأجل ✓');
+      setTimeout(renderAll, 600);
+    });
+  }
+
+  function renderAll() {
+    renderHero(); renderReviewToday(); renderWeek(); renderTab();
+    /* زائر جديد من غير أي لوح: الهيرو (سطر + زرار) بس، والبلوكات الفاضية تتخبى */
+    document.querySelector('main.lh').classList.toggle('lh-fresh', !lawhs().length);
+    document.querySelectorAll('.lh-tab').forEach(t => {
+      const on = t.dataset.tab === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.lh-tab').forEach(t => t.onclick = () => { tab = t.dataset.tab; renderAll(); });
+
+  /* ---- التشغيل ---- */
+  paintRange();
+  suggest();
+  activeChip = 960;
+  remIso = remDate().toISOString();
+  paintRem();
+  renderAll();
+
+  /* ----- notifications (while site is open) ----- */
+  const nbtn = document.getElementById('notifbtn'), nstat = document.getElementById('notifstat');
+  function notifState() {
+    if (!('Notification' in window)) { nbtn.style.display = 'none'; nstat.textContent = ' هذا المتصفح لا يدعم التنبيهات.'; return; }
+    if (Notification.permission === 'granted' && localStorage.getItem('almaher_notif') === '1') {
+      nbtn.style.display = 'none'; nstat.textContent = ' التنبيه مفعّل على هذا الجهاز.';
+    }
+  }
+  nbtn.onclick = async () => {
+    if (!('Notification' in window)) return;
+    const p = await Notification.requestPermission();
+    if (p === 'granted') {
+      localStorage.setItem('almaher_notif', '1');
+      notifState();
+    } else nstat.textContent = ' لم يتم السماح بالتنبيهات من إعدادات المتصفح.';
+  };
+  function checkNotify() {
+    if (!('Notification' in window) || Notification.permission !== 'granted' || localStorage.getItem('almaher_notif') !== '1') return;
+    const due = AL.dueLawhs();
+    if (!due.length) return;
+    const l = due[0];
+    new Notification('الماهر', {
+      body: l.type === 'new' ? `حان موعد لوحك الجديد: ${nameOf(l.surah)} من الآية ${AL.toAr(l.from)} إلى ${AL.toAr(l.to)}` : `حان موعد مراجعة: ${nameOf(l.surah)} من الآية ${AL.toAr(l.from)} إلى ${AL.toAr(l.to)}`,
+      icon: '/favicon.png', tag: 'almaher-due',
+    });
+  }
+  notifState();
+  checkNotify();
+  setInterval(checkNotify, 30 * 60 * 1000);
+
+  /* ----- background push (يحتاج حساب: السيرفر هو اللي بيبعت الإشعار في الميعاد) ----- */
+  const pOn = document.getElementById('pushon'), pTest = document.getElementById('pushtest'), pOff = document.getElementById('pushoff'), pStat = document.getElementById('pushstat');
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  let relinked = false;
+  async function pushUi() {
+    const warn = document.getElementById('remwarn'), pill = document.getElementById('bgpill');
+    const setWarn = (t, ok) => { warn.hidden = !t; warn.textContent = t || ''; pill.textContent = ok ? '🔔 التذكير في الخلفية شغال' : '🔕 التذكير يوصل وإنت فاتح الموقع بس'; pill.className = 'lh-bgpill' + (ok ? ' ok' : ''); };
+    pOn.style.display = 'none'; pTest.style.display = 'none'; pOff.style.display = 'none';
+    if (!AL.pushSupported()) {
+      const t = isIOS && !standalone ? 'على الآيفون لازم تثبّت الموقع: من Safari اضغط زر المشاركة ← «إضافة إلى الشاشة الرئيسية»، وافتحه من الأيقونة، وبعدين فعّل التذكير.' : 'المتصفح ده مش بيدعم التذكير في الخلفية.';
+      pStat.textContent = t; setWarn('عشان التذكير يوصل وإنت قافل الموقع: ' + t, false); return;
+    }
+    const user = await AL.loadMe();
+    if (!user) {
+      pStat.innerHTML = 'التذكير في الخلفية بيشتغل بحساب بس (عشان نربط جهازك بألواحك). <a href="https://almaher-quran.pages.dev/account.html">سجّل دخولك من «حسابي»</a> وارجع هنا.';
+      setWarn('عشان التذكير يوصلك وإنت قافل الموقع، سجّل دخولك من «حسابي» وفعّل التذكير في الخلفية.', false); return;
+    }
+    const sub = await AL.pushCurrent();
+    if (!sub) {
+      pOn.style.display = '';
+      pStat.textContent = 'اضغط «فعّل» ووافق على الإشعارات.';
+      setWarn('فعّل التذكير في الخلفية (من قسم التنبيهات تحت) عشان يوصلك وإنت قافل الموقع.', false); return;
+    }
+    pTest.style.display = ''; pOff.style.display = '';
+    if (!relinked) {
+      relinked = true;
+      try {
+        await fetch('/api/push-sub', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify({ subscription: sub.toJSON() }) });
+        AL.state.pending.push({ op: 'lawh' }); AL.save();
+      } catch (e) {}
+    }
+    pStat.textContent = 'شغال: جهازك مربوط بحسابك، والإشعار هيوصل في ميعاد اللوح (بتأخير لحد ١٥ دقيقة).';
+    setWarn('', true);
+  }
+  pOn.onclick = async () => {
+    try { await AL.pushSubscribe(); relinked = false; pStat.textContent = 'تم التفعيل ✔'; }
+    catch (e) { pStat.textContent = e.message === 'denied' ? 'لم يتم السماح بالتنبيهات من إعدادات المتصفح.' : 'تعذّر التفعيل، حاول مرة أخرى.'; }
+    pushUi();
+  };
+  pTest.onclick = async () => {
+    pStat.textContent = 'جارٍ الإرسال…';
+    const r = await AL.pushTest();
+    pStat.textContent = r.error ? 'سجّل الدخول أولًا من «حسابي».' : (r.sent ? 'اتبعت إشعار تجريبي، لازم يوصلك خلال ثوانٍ.' : 'مفيش جهاز مربوط بحسابك. دوس «إيقاف» وبعدين فعّل التذكير تاني.');
+  };
+  pOff.onclick = async () => { await AL.pushUnsubscribe(); relinked = false; pStat.textContent = 'تم الإيقاف.'; pushUi(); };
+  document.getElementById('bgpill').onclick = () => { const d = document.querySelector('.lh-more'); d.open = true; d.scrollIntoView({ behavior: 'smooth' }); };
+  pushUi();
+})();
+</script>
+<script src="/assets/sard-links.js"></script> <!-- remove with assets/sard-links.js + sard.html -->
+<script>
+/* هدفي band: reads the goal from the same local state; remove this block + #goalband to delete */
+(async () => {
+  const el = document.getElementById('goalband'); if (!el) return;
+  const goals = (AL.state.goals || []).filter(g => !g.doneAt).sort((a, b) => b.id - a.id);
+  const g = goals[0];
+  const fresh = document.querySelector('main.lh') && document.querySelector('main.lh').classList.contains('lh-fresh');
+  if (!g) { if (!fresh) el.innerHTML = `<div class="lh-item"><div class="lh-item-top"><strong>هدفي</strong></div><div class="lh-item-meta">مافيش هدف نشِط — ابدأ هدف جديد في دقيقتين</div><div class="lh-item-actions"><a class="lh-btn ghost" href="/goal.html">اختار هدفك›</a></div></div>`; return; }
+  if (fresh) el.style.display = 'block'; // هدف نشِط يظهر حتى في وضع الزائر الجديد
+  const idx = await AL.loadIndex(), S = idx.surahs;
+  let got = 0;
+  for (const s of S) { if (s.start > g.g1) break; if (s.start + s.ayahs - 1 < g.g0) continue; for (const a of (AL.state.memorized[s.n] || [])) { const ga = s.start + a - 1; if (a >= 1 && a <= s.ayahs && ga >= g.g0 && ga <= g.g1) got++; } }
+  const total = g.g1 - g.g0 + 1, pct = Math.round(got * 100 / total);
+  const done = g.sessions.filter(s => { let c = 0; for (const x of S) { if (x.start > s.ge) break; if (x.start + x.ayahs - 1 < s.gs) continue; for (const a of (AL.state.memorized[x.n] || [])) { const ga = x.start + a - 1; if (a >= 1 && a <= x.ayahs && ga >= s.gs && ga <= s.ge) c++; } } return c >= s.ge - s.gs + 1; }).length;
+  const end = AL.addDays(g.startDate, (g.period === 'week' ? 7 : 30) - 1), d = new Date(end + 'T00:00:00');
+  const MO = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  el.innerHTML = `<div class="lh-item"><div class="lh-item-top"><strong>هدفي</strong><span class="lh-item-range">${AL.toAr(pct)}٪</span></div><div class="lh-item-meta">${g.title.replace(/</g, '&lt;')} — الحصة ${AL.toAr(Math.min(done + 1, g.sessions.length))} من ${AL.toAr(g.sessions.length)} · ينتهي ${AL.toAr(d.getDate())} ${MO[d.getMonth()]}</div><div class="lh-item-actions"><a class="lh-btn ghost" href="/goal.html">افتح لوحة الهدف›</a></div></div>`;
+})();
+</script>
+</body>
+</html>

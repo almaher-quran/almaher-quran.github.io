@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الخامسة والعشرون: فتح مكة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-5">السيرة النبوية</a><span>›</span><span>الحلقة الخامسة والعشرون</span></div>
+<h1 class="sira-h1">فتح مكة</h1>
+<div class="sira-meta"><span>الحلقة الخامسة والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣١:١١ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الخامس: من الحديبية إلى فتح مكة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep25/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:12</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s01.mp3" data-label="١" data-range="0:00–3:12">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كان من بنود صلح الحديبية أنه من شاء…</h3>
+  <p>كان من بنود صلح الحديبية أنه من شاء أن يدخل في حلف محمد دخل ومن شاء أن يدخل في حلف قريش دخل. دخلت خزاعة في حلف محمد ﷺ. أما بنو بكر فدخلوا في حلف قريش. ومرت الشهور والسنون حتى اعتدت بنو بكر على خزاعة. وقامت قريش وساعدت بني بكر بالمال والسلاح والرجال. ظنوا أنه لا أحد سيوصل الأمر لمحمد ﷺ. فكانوا يخرجون بالليل يقاتلون معهم. حتى احتمت خزاعة بالحرم ومع هذا ما كفت بنو بكر عنها. فأسرع عمرو بن سالم الخزاعي إلى المدينة والرسول جالس في المسجد.</p><p>فدخل عليه يقول له شعرا ينشده الله أن ينصره. وهذا حلف بين خزاعة والرسول ﷺ. فقال رسول الله أمام الناس نصرت يا عمرو بن سالم والرجل خزاعي. نصرت والله يا عمرو بن سالم. ثم رأى سحابة قال هذه السحابة تستهل بالنصر يا عمرو. أي سيأتيكم النصر وقدم إليكم النصر. فأخبر النبي ﷺ أصحابه بأن قريشا نقضت العهد بينها وبينه. ثم قال كأنكم بأبي سفيان يقدم عليكم كأني أراه. يقدم عليكم يطلب أن يشد في العقد ويزيد في المدح.</p><p>وصدق النبي. في هذه الأثناء اجتمع كفار قريش وخافوا أن يصل الأمر إلى رسول الله وأن ينقض العهد بينه وبينهم. قالوا ماذا نصنع؟ قالوا نرسل أحدنا يطمئن النبي يطمئن محمدا بالعهد الذي بيننا وبينه. قالوا من نرسل؟ فقال أبو سفيان أنا أذهب إليه. وصدق النبي. أسرع أبو سفيان إلى رسول الله في المدينة. أول ما دخل في المدينة ذهب إلى بيت ابنته أم المؤمنين أم حبيبة.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:12 – 5:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s02.mp3" data-label="٢" data-range="3:12–5:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما دخل عليها أراد أن يجلس على فراش…</h3>
+  <p>فلما دخل عليها أراد أن يجلس على فراش رسول الله فقامت أم حبيبة وطوت الفراش عنه أبعدت الفراش عن أبيها أبي سفيان فقال يا بنية ماذا صنعت أترغبين عني بهذا الفراش أو ترغبين بهذا الفراش عني؟ لما فعلت هذا؟ قالت هذا فراش رسول الله وأنت مشرك نجس حتى لو كان أبي لكنه رسول الله أغلى منك يا أبي وطوت الفراش فقال أبو سفيان لقد أصابك بعدي والله شر يا فلانة فخرج من عندها وأخذ يبحث عن النبي ﷺ في المدينة فوجده فذهب إليه يكلمه يطلب منه أن يشد في العقد كما أخبر النبي فلم يرد عليه النبي أي كلمة وكلما كلم الرسول يصد عنه النبي لا يرد عليه فذهب أبو سفيان إلى أبي بكر يطلب منه أن يشفع له عند الرسول فلم يرد عليه أبو بكر فذهب إلى من؟ إلى عمر بن الخطاب قال يا عمر اشفع لنا عند محمد فقال عمر أأنا أشفع لكم عند رسول الله والله لو لم أجد إلا الذر لو عندي نمل بس ما عندي جنود والله لو لم أجد إلا الذر لجاهدتكم به أنا أشفع لكم عند رسول الله أنا أريد أن أجاهدكم بأي شيء فذهب أبو سفيان إلى علي وجده مع فاطمة وعندهما الحسن طلب من علي أن يشفع له قال ما أنا بفاعل يا أبا سفيان ولا أظن أن هذا يغني عنكم قد أعد النبي أمرا لا رجعة فيه فإذا به يرى الحسن صبي صغير يلعب فقال لفاطمة رضي الله عنها هل لك أن تجعلي هذا الغلام يجيرنا ويصلح به ربنا بين العرب فيصير حديث الناس أبد الدهر فقال علي ما هذا الغلام بفاعل ولا أظن أحدا يجيرك يا أبا سفيان ولكن أذهب إلى الناس واطلب منهم الجوار فإن قبل منك النبي فهذا وإلا لن يغني عنك شيء ففعل أبو سفيان فلم يرد النبي عليه شيئا ثم أسرع إلى مكة يحذرهم وصل أبو سفيان إلى مكة قالوا ما الخبر فأخبرهم بالخبر فخافت مكة كلها ممن؟ من رسول الله أن ينقض العهد</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:59 – 8:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s03.mp3" data-label="٣" data-range="5:59–8:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فأجمع النبي على الخروج لمكة وعلى مقاتلة أهل…</h3>
+  <p>فأجمع النبي على الخروج لمكة وعلى مقاتلة أهل مكة لأنهم نقضوا العهد الذي بينه وبينهم وفعلا عبأ النبي الجيش واستعد للخروج وحدد الوقت والزمن لكنه دعا ربه وقال اللهم عم علينا العيون والأخبار حتى نباغتهم أراد النبي ﷺ أن يباغت أهل قريش وفعلا حصل هذا إلا أن رجلا من الصحابة اسمه حاطب بن أبي بلتعة صحابي جليل ضعفت نفسه فإذا به يكتب رسالة يحذر أهل مكة من أن محمدا سيغزوهم وجيش المسلمين سيأتيهم وأعطى الكتاب لامرأة لتسافر سرا فأوحى الله لنبيه بهذا فنادى عليا والمقداد والزبير وغيرهم أن اذهبوا إلى روضة اسمها خاخ ستجدون فيها ظعينة امرأة مسافرة عندها كتاب ائتوني به فأسرع الإمام علي والمقداد والزبير فوصلوا إلى تلك الروضة فوجدوا امرأة فتشوا رحلها ما وجدوا شيئا قالوا لها أخرجي لنا الكتاب قالت ما عندي كتاب قال علي كذبت وصدق رسول الله إما أن تخرجي الكتاب أو لأجردنك فأخرجت الكتاب من شعرها وجاءوا به إلى النبي من حاطب إلى قريش يحذرهم قال ويحك يا حاطب ماذا صنعت قال والله ما ارتدت يا رسول الله إني أحب الله ورسوله ولكن ليس لي يد في القوم وعندي أهل وأولاد وليست لي قرابة في قريش فأردت أن يكون لي يد عليهم فقال عمر دعني أضرب عنقه يا رسول الله فقد ارتد قال لا يا عمر وما يدريك أن الله اطلع إلى أهل بدر فقال اصنعوا ما شئتم قد غفرت لكم وحاطب شهد بدرا فإذا بعمر يطأطئ رأسه ويقول الله ورسوله أعلم الله ورسوله أعلم دخل شهر رمضان من السنة الثامنة للهجرة خرج النبي ﷺ بجيش قوامه عشرة آلاف مقاتل متوجها إلى مكة فاتحا لها في الطريق وفي الجحفة لقي عمه العباس مع أهله وعياله قادما من مكة ففرح به النبي ﷺ</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">8:59 – 11:48</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s04.mp3" data-label="٤" data-range="8:59–11:48">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم تقدم حتى وصل الأبواء. هنا لقيه ابن…</h3>
+  <p>ثم تقدم حتى وصل الأبواء. هنا لقيه ابن عمه أبو سفيان بن الحارث وابن عمته عبد الله بن أبي أمية جاءا مسلمين فلم يستقبلهما النبي لشدة وطأتهما على رسول الله ﷺ وكلما أراد أن يكلماه تركهما النبي وصد عنهما ﷺ فقال الإمام علي ينصح أبا الحارث قال اقرأ عليه ما قال إخوة يوسف ليوسف فجاء أبو سفيان وقال للنبي ﷺ تالله لقد آثرك الله علينا وإن كنا لخاطئين فقال النبي ﷺ لا تثريب عليكم اليوم يغفر الله لكم وهو أرحم الراحمين تقدم الجيش حتى وصل أطراف مكة تقدم عشرة آلاف مقاتل حتى وصلوا إلى أطراف مكة فإذا بالليل قد حل فأمرهم النبي أن يشعلوا مشاعلا من نار عشرة آلاف مقاتل يحمل كل واحد منهم مشعلا من نار أنار الأرض حول مكة فإذا بالنبي ﷺ ينظم الجيش ويعده عشرة آلاف مقاتل أضاءوا الأرض بمن فيها هذا المنظر العظيم الرهيب الذي ذكره الله عز وجل في القرآن قبل ثماني سنين خرج النبي من مكة إلى المدينة معه أبو بكر الصديق ثاني اثنين الآن عشرة آلاف مقاتل رجع بهم النبي من المدينة إلى مكة إن الذي فرض عليك القرآن لرادك سترجع إلى مكة بوعد الله عز وجل لرادك إلى معاد ملأوا الأرض نورا بمشاعلهم من رآهم خرج من مكة أبو سفيان بن حرب ليس بن الحارث قائد من قادة المعارك أبو سفيان بن حرب خرج من مكة وهاله هذا المنظر أي جيش هذا قال والله ما رأيت نيرانا ولا عسكرا مثل هذا سمع صوته من العباس عم النبي ﷺ فقال أبا حنظلة قال أبا الفضل فالتقيا فقال ما هذا يا أبا الفضل قال هذا رسول الله هذا رسول الله وهذا جيشه واصباح قريش والله واصباح قريش والله قال ماذا أفعل يا أبا الفضل ماذا أصنع قال لو رآك رسول الله لضرب عنقك</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:48 – 14:25</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s05.mp3" data-label="٥" data-range="11:48–14:25">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال اركب هذه البغلة، بغلة الرسول كانت عند…</h3>
+  <p>قال اركب هذه البغلة، بغلة الرسول كانت عند العباس، فأركبه على البغلة وغطى وجهه وردفه ثم أخذ يمشي به في الجيش بين النيران، وكلما مر على نار قوم من المسلمين قالوا من هذا؟ قالوا هذه بغلة رسول الله، فأمنوا حتى وصلوا إلى نار عمر بن الخطاب رضي الله عنه، فعرف أبا سفيان، قال هذا أبو سفيان عدو الله وعدو رسوله، الحمد لله الذي مكن منك، الحمد لله الذي مكن منك، فأسرع عمر ليبشر النبي بهذا، لكن العباس ضرب البغلة فأسرعت قبل وصول عمر إلى رسول الله، فأسرع العباس ودخل على رسول الله يقول له يا رسول الله يا رسول الله قد أجرت أبا سفيان، قد أجرت أبا سفيان، قال أذهب به وأتني به صباحا، فنام أبو سفيان في رحل العباس تلك الليلة والمشاعل قد أنارت الأرض والجيش يستعد لفتح مكة، وفي الصباح جاء أبو سفيان مع العباس إلى رحل النبي ﷺ، فقال له الرسول يا أبا سفيان، ويحك ويحك أما علمت أنه لا إله إلا الله؟ قال والله لو كان هناك إله غيره لنفعني، يعني امن أبو سفيان أنه لا إله إلا الله، قال أما أن لك أن تشهد إني رسول الله؟ قال هذه في النفس منها شيء، فلا زال به العباس حتى قال أبو سفيان اشهد أن لا إله إلا الله واشهد أن محمدا رسول الله.</p><p>قال العباس محذرا أبا سفيان انطلق إلى قومك حذرهم يا أبا سفيان، وجيش محمد يقبل إلى مكة فاتحا يدكون الأرض دكا</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">14:25 – 17:43</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s06.mp3" data-label="٦" data-range="14:25–17:43">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بقوتهم وسلاحهم وقوة إيمانهم، يأتون من كل طريق…</h3>
+  <p>بقوتهم وسلاحهم وقوة إيمانهم، يأتون من كل طريق كما أمر هم النبي من أنحاء مكة، وإذا بأبي سفيان يسرع إلى مكة محذرا فينادي الناس، يا معشر قريش، يا معشر قريش، جاءكم محمد بما لا قبل لكم به، يا معشر قريش، فلتف الناس حوله، قالوا ماذا نصنع يا أبا سفيان؟ قال من دخل دار أبي سفيان فهو آمن، من دخل دار أبي سفيان فهو آمن، وجيش محمد يقبل إلى مكة من كل فوج ومن كل طريق كتيبة من الكتائب، فإذا بالخبر تسمعه زوجة أبي سفيان، هند بنت عتبة، نظرت وإذا بزوجها أبو سفيان يستسلم، فجاءت إليه فقالت اقتلوه، اقتلوا الحميت الدسم الأخمش الساقين، قبح من طليعة قوم، قبح من طليعة قوم تحرض الناس على قتل زوجها أبي سفيان لأنه استسلم، فإذا بأبي سفيان يقول للناس لا عليكم بها، لا تغرنكم بأنفسكم، جاءكم محمد بجيش وبرجال لا قبل لكم بهم، قالوا ماذا نصنع؟ قال من دخل دار أبي سفيان فهو آمن، قالوا قاتلك الله، وما تغني دارك عنا؟ قال من دخل داره فهو آمن، من دخل داره فهو آمن، ومن دخل المسجد الحرام فهو آمن، فأسرع الناس إلى بيوتهم يرقبون جيش محمد يقبل إلى المسجد الحرام كما أخرجوه منه، من هذا المسجد قبل سنوات، الآن يرجع إليه فاتحا، أما خالد بن الوليد رضي الله عنه فقد أخذ الكتيبة وذهب إلى الطريق الذي أمر هم النبي أن يدخل منه، فواجهته كتيبة من المشركين، أوباش سفهاء، سحقهم خالد بن الوليد، ثم تقدم إلى الصفا كما وعده النبي ﷺ، والزبير وصل إلى الحجون، وصل إلى المنطقة التي أمر هم النبي بها، فنصب الراية فيها، وبنى القبة لرسول الله، ينتظر النبي ﷺ، ها هو جيش الإسلام يقبل إلى المسجد الحرام من كل فج ومن كل طريق، أما المشركون فقد فروا إلى دورهم وفروا إلى بيوتهم يرقبون جيش الإسلام يدك الأرض دكا داخلا لبيت الله الحرام.</p><p>يا فتح مكة يا فخار كل الأمجاد، يا مجدنا يوم العرب ما لها مداد، فتح النبي المصطفى فتح الأسياد، فتح الحجاز الذي تتساوى معاناد. ها هو جيش الإسلام، جيش الإيمان، يدخل إلى مكة المكرمة.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:43 – 21:01</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s07.mp3" data-label="٧" data-range="17:43–21:01">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ها هو جل وعلا يوافي رسول الله في…</h3>
+  <p>ها هو جل وعلا يوافي رسول الله في المكان الذي حدد لهم ثم يدخلون مكة من كل أبوابها ليملؤوها بالإيمان بعد أن ملئت بالكفر والشرك ها هو جيش التوحيد يدخل إلى مكة كما وعدهم الرب عز وجل ها هو الفتح الذي ذكر بالقرآن ها هو يتحقق الآن فتطرد شياطين الأرض وشياطين الجن هكذا يدخل النبي ﷺ وأصحابه فاتحين إلى بلد الله الحرام هنا في هذه البقعة كان يضرب النبي ﷺ هنا في هذه البقعة كان يجر بلال على الرمضاء هنا في هذه الأرض كان يتعذب أصحاب النبي ﷺ هنا قتلت أم عمار هنا ذبح أبوه هنا عذب أصحاب النبي ﷺ ها هم الآن جاءوا فاتحين إلى بلد الله الحرام أول ما بدأ النبي بالحجر بالركن فاستلمه ثم أخذ يطوف بالبيت وأصحابه يطوفون معه ثم بعدها بعد أن دخل النبي ﷺ وأصحابه إلى تلك البقعة المطهرة أراد أن يطهرها كما طهرها أبوه إبراهيم وابنه إسماعيل عليهم السلام جده إبراهيم توجه أصحاب النبي إلى الأصنام يقدمهم رسول الله ﷺ تقدموا إلى الأصنام يريدون زهقها ويريدون هدمها بإذن الله جل وعلا يا فتح مكة يا فخر كل الأمجاد يا مجدنا يوم العرب ما لها أمد فتح النبي المصطفى فتح لنا سياد فتح الحجاز اللي تسامى وما عنج يا فتح مكة يا فخر كل الأمجاد يا مجدنا يوم العرب ما لها مجد فتح النبي المصطفى فتح لنا سياد فتح الحجاز اللي تسامى وما عنج فتح الحجاز اللي تسامى وما عنج كل الملا صفت على رؤوس الأشهاد كلما مر النبي ﷺ على صنم نكته وضربه بعصا عنده وهو يقرأ قول الله عز وجل جاء الحق وزهق الباطل</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">21:01 – 24:11</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s08.mp3" data-label="٨" data-range="21:01–24:11">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">[إنشاد] هذه مظاهر الشرك حدت وبعد أن طهر…</h3>
+  <p>[إنشاد] هذه مظاهر الشرك حدت وبعد أن طهر النبي حول البيت من أصنام دخل داخل البيت يطهره وينظفه يأتي إلى كل ركن من أركان البيت. يكبر، الله أكبر، الله أكبر، فرأى صورة إبراهيم وصورة إسماعيل عليهما السلام يستقسمان بالأزلام، فأزال الصور وقال والله ما استقسما بالأزلام قط، والله ما استقسما بالأزلام قط، ثم بعد أن طهر البيت من داخله أخذ بعضادتي الباب، ثم كبر وهلل وحمد الله وأثنى عليه وهو يقول لا إله إلا الله.</p><p>[إنشاد] بالكعبة وملأ المسجد الحرام مؤمنهم ومشركهم، كل الناس ينظرون، أهل مكة ينظرون من بيوتهم، ينظرون عند باب المسجد الحرام ينتظرون النبي ﷺ. [إنشاد] أحب الناس إليه، الآن سينزل حكم الله عز وجل فيهم، ووقف عند الباب مخاطبا الناس فقال لهم: أيها الناس، يا معشر قريش إن الله قد أذهب عنكم فخركم بالآباء وطعنكم بالأنساب، الناس لآدم وآدم من تراب، ثم قرأ عليهم قول الله عز وجل يا أيها الناس إنا خلقناكم من ذكر أنا خلقناكم من ذكر وأنثى وجعلناكم شعوبا وقبائل لتعارفوا.</p><p>[إنشاد] ما تظنون أني فاعل بكم؟ فقال المشركون: أخ كريم وابن أخ كريم، الآن أخ كريم بعد أن طعنتموه سنوات طوال، بعد أن جرحتموه وشج وجهه في أحد بعد أن قتلتم أحب الناس إليه، الآن أخ كريم، فإذا به يقول لا أقول لكم إلا كما قال إخوتي يوسف.</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">24:11 – 27:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s09.mp3" data-label="٩" data-range="24:11–27:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لا تثريب عليكم اليوم، اذهبوا فأنتم الطلقاء، الله…</h3>
+  <p>لا تثريب عليكم اليوم، اذهبوا فأنتم الطلقاء، الله أكبر، اذهبوا فأنتم الطلقاء، عفا النبي عنهم وها هم الناس فرحون بعفو النبي عنهم، فإذا بالناس كل منهم يخرج من بيته آمنا سالما إلا بقايا من المجرمين، أكابر المجرمين يعدون على الأصابع، أمر النبي بقتالهم وقتلهم وإن تعلقوا بأستار الكعبة، ثم حانت الصلاة، فإذا بالنبي ﷺ يأمر من؟ يأمر بلالا بلالا الذي كان يجر على الرمضاء، الذي كان يعذب هنا، أمره أن يرقى الكعبة ويؤذن للصلاة، فقام بلال يؤذن للصلاة والناس يستمعون لرسول الله وكل منهم يقبل عليه آمنا سالما.</p><p>لمحمد خلق عظيم وبحبه من لا يهيم والله جل جلاله صلى عليه وسلما لمحمد خلق عظيم وبحبه من لا يهيم والله جل جلاله نادى النبي ﷺ عثمان بن طلحة فأعطاه مفتاح الكعبة وقال هي لكم لا ينزعها عنكم ومنكم إلا ظالم. النبي ﷺ ظل في مكة تسعة عشر يوما يعلمهم والناس تقبل على الدين وعلى الإسلام، في اليوم الثاني قام فيهم خطيبا فوعظ الناس وذكرهم وهم يستمعون وقال هذه مكة حرمها الله عز وجل يوم خلق السماوات والأرض فهي حرام إلى يوم القيامة لم تحل لأحد قبلي ولا لأحد بعدي وإنها حلت لي ساعة من نهار لا يسفك فيها دم ولا يعضد فيها شجرة ولا ينفر صيدها ولا تلتقط لقطتها، وهكذا كان النبي يعلم الناس أحكام الحرم وما يحرم فيه ثم بين لهم بعض الأحكام الشرعية والإسلامية ثم بدأت بيعة الناس، بدأ الناس يقبلون على دين الله جل وعلا، يدخلون في دين الله عز وجل أفواجا والنبي يبايعهم عند الصفا، الناس يأتون يبايعون والنبي يبايعهم حتى قضى الرجال من البيعة وبدأت بيعة النساء.</p><p>بدأ النساء يبايعن النبي ﷺ وعمر بن الخطاب معه يبايع النساء وعمر أكد من بيعتهن ثم يمشين ويمضين يأتين يبايعن أولا على ألا يشركن بالله شيئا، جاء من النساء امرأة كانت خائفة، من هي؟</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">27:23 – 31:11</div>
+    <button class="seg-play" type="button" data-src="audio/ep25/s10.mp3" data-label="١٠" data-range="27:23–31:11">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">إنها هند بنت عتبة. تلك التي تآمرت على…</h3>
+  <p>إنها هند بنت عتبة. تلك التي تآمرت على قتل من؟ عم النبي، حمزة في معركة أحد. التي أرسلت وحشيا لقتل حمزة ومثلت بجسمه وأصابت النبي بحزن شديد. الآن تريد أن تدخل في دين الله جل وعلا لكنها كانت خائفة تنكرت، لبست ما يغطيها ثم دخلت بين النساء والنبي يبايعهن. فلما أمرهن ألا يشركن بالله شيئا بايعن النساء. ثم أمرهن ألا يسرقن فقالت هند معترضة قالت إن زوجي رجل شحيح. قالت هذا الكلام تقصد من زوجها؟ أبو سفيان.</p><p>قالت إن زوجي رجل شحيح فهل علي ضرر إذا أخذت إذا أخذت من ماله؟ من تدخل؟ زوجها أبو سفيان خاف الفضيحة. قال يا امرأة خذي من مالي ما شئت. فلما سمع النبي صوتها علم أنها هند بنت عتبة بين النساء مندسة متنكرة لكن النبي لا يخطئ صوتها. قال: أو أنك هند؟ أنت هند بنت عتبة فإذا بهند انكشف أمرها من قتلت عم النبي؟ فإذا بها تقول كن خير آخذ يا نبي الله. اعف عفا الله عنك. فإذا بالنبي يبتسم ويقول عفا الله عنك يا هند.</p><p>عفا الله عنك يا هند. لا تثريب عليكم اليوم يغفر الله لكم وهو أرحم الراحمين. هذه أخلاق النبوة. هذا كرم النبي ﷺ. ثم البيعة الثالثة بعد الشرك وعدم السرقة قال ولا يزنين. دور الآن البند الثالث ولا يزنين فاعترضت هند مرة أخرى. قالت أو تزني الحرة؟ هل الحرة تزني؟ فقالت لها عائشة يا هند بايعي كلنا بايعنا. أما الرابع قال ولا يقتلن أولادهن فاعترضت هند أيضا. قالت ربيناهم صغارا وقتلتموهم كبارا.</p><p>يعني أولادها الذين قتلوا في بدر. هنا ضحك عمر بن الخطاب وضحك النبي له. انظروا ماذا تقول هند. حتى إذا أكمل النبي البيعة أمر الناس جميعا أن يكسروا الأصنام في بيوتهم. فذهبت هند إلى بيتها فمسكت صنمها وقالت والله إن كنا فيك لفي غرور. كنا مغرورين فيك. ثم رفعت الصنم وكسرته بالأرض وكسر الناس أصنامهم وعم الإسلام مكة كلها حتى والد أبي بكر لم يكن أسلم إلى ذلك الزمان وكان شيخا كبيرا جاء به أبو بكر إلى رسول الله فلما رآه النبي قام له قال يا أبا بكر لو تركت الشيخ في بيته وقمنا إليه أنا آتي إليه فقال أبو بكر لا يا رسول الله أنت أحق أن يؤتى إليك.</p><p>أسلم الناس ودخل الناس في دين الله أفواجا. هنا تم الفتح وانتشر الإسلام وحقق الله وعده لنبيه ورسوله.</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الخامسة والعشرون: فتح مكة»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch24.html"><div class="sira-num">٢٤</div><div><b>الحلقة السابقة: عمرة القضاء ومعركة مؤتة</b><small>٣١:٣٧ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

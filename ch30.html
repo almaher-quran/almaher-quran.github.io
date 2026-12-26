@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثلاثون: الحلقة الأخيرة | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-6">السيرة النبوية</a><span>›</span><span>الحلقة الثلاثون</span></div>
+<h1 class="sira-h1">الحلقة الأخيرة</h1>
+<div class="sira-meta"><span>الحلقة الثلاثون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٠:١١ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب السادس: حنين وتبوك والوداع</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep30/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s01.mp3" data-label="١" data-range="0:00–2:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بعث، فلما بعث كان مبعثه رحمة للبشرية، وما…</h3>
+  <p>بعث، فلما بعث كان مبعثه رحمة للبشرية، وما أرسلناك إلا رحمة للعالمين. صبر في تبليغ دعوة الله عز وجل. كم أوذي وتحمل. لما أمره الرب عز وجل بالجهر قال أيها الناس إني نذير لكم بين يدي عذاب شديد. ضرب، شتم، قالوا عنه ساحر، اتهموه بالجنون، وصفوه بالكهانة، قالوا إنه يهذي وكلامه شعر، واختلقه من أساطير الأولين. خنقه أشقى القوم، فما أيس وما توقف. ضرب ورموا على ظهره سلا الجزور، عذب أصحابه وكان يصبرهم.</p><p>قتل أحبابه وكان يبشرهم بالجنان. جلد، تجويع، ضرب، سحل، حتى أن الواحد منهم كان يوضع في الرمضاء جائع يقتله الجوع والعطش لا يبالون. يجلد الناس جلدا ولا يبالون. بل كان بلال رضي الله عنه ويملكه أمية بن خلف. كان يأمر الصبيان فيضع حبلا حول رقبته، رقبة من؟ بلال رضي الله عنه. خرج بأبي وأمي من أحب البلاد إليه. فارق موطنه في أخطر رحلة في تاريخ هذه الأمة. إلى المدينة.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:41 – 5:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s02.mp3" data-label="٢" data-range="2:41–5:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">جلس في الغار أياما والكل يتبعه لقتله. ووقف…</h3>
+  <p>جلس في الغار أياما والكل يتبعه لقتله. ووقف الفرسان عند غار ثور والنبي في الداخل وأبو بكر في الداخل فحزن أبو بكر. حزن على من؟ خاف على رسول الله ﷺ فقال ما لك يا أبا بكر؟ قال لا شيء. لو نظر أحدهم إلى قدمه لرآني يا رسول الله. رافق صاحبه إلى المدينة، فلما وصل إلى المدينة أنار في المدينة كل شيء. كالنور في جنح الظلام جاء الحبيب إلى الأنام هديا يضيء دروبهم وكأنه بدر السماء. كالنور في جنح الظلام جاء الحبيب إلى الأنام هديا يضيء دروبهم وكأنه بدر السماء.</p><p>وأمره الرب عز وجل بالقتال والجهاد في سبيله. كان بين ثلاث عدو خارجي وعدو مجاور اليهود وعدو في الداخل المنافقون. ومع هذا نصره الرب عز وجل. خرج في أول معركة بدر بعدد قليل كانوا أذلة لكن الرب نصرهم. وما رميت إذ رميت ولكن الله رمى. أما في أحد فقد جرح وشج وجهه وكسرت رباعيته وسقط في حفرة كاد أن يقتل فيها وقتل أحب أصحابه.</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:18 – 8:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s03.mp3" data-label="٣" data-range="5:18–8:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وجرح الكثيرون لكنه صبر وكان يمسح الدم ويقول…</h3>
+  <p>وجرح الكثيرون لكنه صبر وكان يمسح الدم ويقول كيف يفلح قوم شجوا وجه نبيهم. الخندق أصابهم الجوع والخوف والهلع ونقض اليهود عهدهم وأثار المنافقون القلاقل بين الصفوف وشككوا الناس بوعد النبي وهو يعدهم بكنوز كسرى والروم. خرج معهم في الحديبية وعدهم بالعمرة لكن قريشا منعوه وبايع أصحابه بيعة الرضوان. رجع من الحديبية فتح خيبر بأبي هو وأمي ﷺ. الله أكبر فتحت خيبر. دخل مكة فاتحا متواضعا واطلق الناس وعفى عمن عاداه وعمن ظلمه.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">8:18 – 11:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s04.mp3" data-label="٤" data-range="8:18–11:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">خرج مع الناس إلى تبوك وأرسل أصحابه إلى…</h3>
+  <p>خرج مع الناس إلى تبوك وأرسل أصحابه إلى مؤتة فقتل أحب الناس إليهم. هكذا عاش ﷺ، علم الناس الدين، قرأ عليهم القرآن، ذكرهم بالسنة، علمهم الحلال والحرام، يقول ما من شيء يقربكم إلى الجنة إلا أمرتكم به ولا شيء يبعدكم عن النار إلا نهيتكم عنه تركتكم على المحجة البيضاء ليلها كنهارها لا يزيغ عنها إلا هالك ثم لاقته منية ربه عز وجل وجاء يومه إنك ميت وإنهم ميتون، أعظم مصيبة على وجه هذه الأرض للمسلمين موت محمد ﷺ، لما مات أظلم في المدينة كل شيء.</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:18 – 14:30</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s05.mp3" data-label="٥" data-range="11:18–14:30">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">نحن نتحدث عن من؟ نتحدث عن محمد ﷺ.…</h3>
+  <p>نحن نتحدث عن من؟ نتحدث عن محمد ﷺ. خير الخلق. أفضل من مشى على هذه الأرض. إنه سيد الأولين والآخرين. سيد ولد آدم يوم القيامة ولا فخر. جاء في وصفه ﷺ. أنه لم يكن طويلا ولا قصيرا. كان وسطا. كان من أجمل الناس. يقول انس. ما ماست ديباجا ولا حريرا الين من كف رسول الله ﷺ. جميل الشعر. لم يكن جعدا ولا مسترسلا. كان بين كتفيه علامة تسمى خاتم النبوة. أقرب وجهه إلى الاستدارة. إذا ابتسم كأنه فلقة قمر.</p><p>يا الله ما أجمل ابتسامته. يقول أحد الصحابة. ما رآني رسول الله إلا متبسما. كان بساما كثير الابتسام. إذا ضحك أحيانا بدت نواجذه ولا يرتفع صوته. كان أصحابه حوله يجتمعون فيضحكون ويبتسم. وجهه جميل. يصفه الناس بأجمل الاوصاف. في عينيه احمرار قليل. إذا رأيت عينيه كأنه اكحل ولم يكتحل. واسع الجبين. لونه أبيض ليس بشديد البياض. بل كان أجمل الناس خلقا. وصفه الرب عز وجل بأنه رحمة للعالمين. إذا مشى كأنه ينحدر من صبب.</p><p>لا يتماوت في مشيه ولا يتسارع فيه بل كان يعتدل. يحب لبس القميص والأبيض من الثياب. يلبس الرداء والإزار. ويلبس عمامة ما أجملها. ليست بكبيرة ولا بصغيرة. متواضع.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">14:30 – 17:27</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s06.mp3" data-label="٦" data-range="14:30–17:27">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">إذا رأيته أحببته، رأيت الصدق في وجهه، إنه…</h3>
+  <p>إذا رأيته أحببته، رأيت الصدق في وجهه، إنه من؟ إنه أحب الناس إلى الله جل وعلا. إنه خاتم الأنبياء والرسل، إنه محمد ﷺ. في بيته لا تجد كثير طعام ولا شراب. يعتمد على الأسودين، التمر والماء. تقول عائشة يمر الهلال تلو الهلال تلو الهلال ولا يوقد في بيت أزواج رسول الله نار. لا يطبخ فيه طعام، أحيانا يجوع فيربط الحجر على بطنه. من؟ لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم حريص عليكم بالمؤمنين رءوف رحيم.</p><p>يحب الطيب ويستعمله كثيرا، بل كان عرقه الذي يخرج من جسده من أطيب الطيب، فلا تخرج منه إلا الرائحة الطيبة. حتى بكاؤه كأزيز المرجل، كالماء يغلي في القدر، فلا يرفع صوته لا ببكاء ولا بصياح ولا بغيره. أحسن الناس خلقا وخلقا، وصفه الرب فقال وإنك لعلى خلق وإنك لعلى خلق عظيم. يحب الخلوة والاختلاء بربه جل وعلا. كان كثيرا ما يقوم الليل، بل كل لياليه كان يقومها. يقوم الليل فيبكي، فيأتيه بلال ينظر إليه ﷺ يبكي، يقول يا رسول الله تفعل هذا بنفسك وقد غفر الله ما تقدم من ذنبك وما تأخر؟ فيرد على بلال يا بلال أفلا أكون عبدا شكورا؟ أفلا أكون عبدا شكورا؟ ثم قال لبلال قد أنزلت علي الليلة آيات ويل لمن قرأها ولم يتفكر فيها.</p><p>إن في خلق السماوات والأرض واختلاف الليل والنهار لآيات لأولي الألباب. خدمه أنس تسع سنين، يقول والله ما نهرني ولا كهرني ولا قال لي يوما لشيء فعلته لم فعلته؟ ولم يقل لي يوما لشيء لم أفعله لم لم تفعله؟ تسع سنين على هذه الحال. يمر على الصبيان فيسلم عليهم. سمع أن طفلا غلاما للأنصار مات طيره</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:27 – 20:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s07.mp3" data-label="٧" data-range="17:27–20:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فإذا به يذهب إليه ويواسيه. يقول يا أبا…</h3>
+  <p>فإذا به يذهب إليه ويواسيه. يقول يا أبا عمير، لطفل صغير يسميه أبا عمير. يا أبا عمير، ما فعل النغير؟ من مثله في خلقه؟ من مثله في وصفه؟ يحزن لحزن الناس ويفرح لفرحهم. متواضع حتى إنك إذا رأيته لا تعرف أنه رسول الله من شدة تواضعه. رآه بعضهم من رسل بعض الأمم، رأوا أخلاق أصحابه معه وحبهم له، فلم يروا ملكا في الدنيا كرسول الله ﷺ. هذه بعض أوصافه وبعض أخلاقه، والله لو تكلمنا لا مرت علينا الساعات والأيام والشهور لا نوفي رسول الله حقه، فهو إمام المتقين وسيد ولد آدم ولا فخر.</p><p>من تمام معرفتنا بالنبي ﷺ أن نعرف أهله وذريته وآل بيته بأبي هو وأمي ﷺ. أزواجه من هن؟ أولاده وبناته من هم؟ آل بيته الذين ذكرهم الله في القرآن من هم؟ أزواجه الذين سماهم الرب عز وجل في القرآن ووصفهم وأزواجه أمهاتهم. أي هن أمهات المؤمنين. أولهن خديجة بنت خويلد، أول زوجاته ﷺ. أحبها حبا عظيما ناصرته وأول من دخل في الإسلام واساه بمالها وبنفسها رضي الله عنها. أقرأها جبريل السلام من ربها عز وجل وبشرها النبي ﷺ ببيت في الجنة من قصب لا نصب فيه ولا وصب.</p><p>هذه السيدة سماها النبي ﷺ قال سيدات نساء العالمين أربع، وسما منهن خديجة رضي الله عنها أول زوجاته. ثم تزوج سودة بنت زمعة وكانت من السابقين في الإسلام. ثم تزوج عائشة بنت أبي بكر الصديق، هي الصديقة بنت الصديق، وفضل عائشة على النساء كفضل الثريد على سائر الطعام.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:28 – 23:04</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s08.mp3" data-label="٨" data-range="20:28–23:04">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">بل براها الرب عز وجل في القرآن بسورة…</h3>
+  <p>بل براها الرب عز وجل في القرآن بسورة تتلى إلى يوم القيامة. وسمى الله الحديث والطعن بعائشة بهتانا عظيما. وتزوج النبي ﷺ حفصة بنت عمر بن الخطاب رضي الله عن عمر ورضي الله عن ابنته حفصة. وتزوج كذلك النبي ﷺ زينب بنت جحش. تزوج زينب بنت جحش بنص القران بعد أن طلقها زيد بن حارثة. فلما قضى زيد منها وطرا زوجناكها. فكانت تفتخر إنها لم تزوج بولي انما زوجها الرب عز وجل. وكذلك تزوج النبي أم المساكين زينب بنت خزيمة.</p><p>وتزوج النبي أيضا ﷺ أم سلمة بعد أن توفي زوجها. وتزوج أم حبيبة رملة بنت أبي سفيان تلك التي لما جاء أبوها إلى بيتها قبل إسلامه أبو سفيان أبعدته عن فراش رسول الله. قالت هذا فراش رسول الله وأنت رجل مشرك نجس وهذا كان قبل إسلامه. كذلك تزوج النبي جويرية بنت الحارث رضي الله عنها. وكانت أيضا زوجة عاقلة لبيبة بنت سيد قومها. تزوج النبي أيضا صفية بنت حيي بن أخطب بنت سيد يهود بعد أن قتل فاعتقها النبي فاسلمت وحسن اسلامها وكانت من اعقل النساء.</p><p>بل روي أن جارية تكلمت بعرض لوجه الله. وكذلك تزوج النبي آخر زوجاته ميمونة بنت الحارث. هؤلاء زوجات النبي اللواتي وصفهن الرب عز وجل في القرآن وأزواجه أمهاتهم. فمن تمام حبنا لرسول الله نحب زوجاته ونوقرهن ونقدرهن. أما أولاده وذريته ﷺ فأكبرهم القاسم ولهذا يكنى بأبي القاسم. ثم الطيب ثم الطاهر. ثلاثة من البنين وأربعة من البنات أم كلثوم وزينب</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:04 – 26:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s09.mp3" data-label="٩" data-range="23:04–26:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ورقية وأصغرهن فاطمة من البنات، هؤلاء كلهم أبناؤه…</h3>
+  <p>ورقية وأصغرهن فاطمة من البنات، هؤلاء كلهم أبناؤه من خديجة رضي الله عنها. أما إبراهيم فقد رزقه الله عز وجل من مارية القبطية، هؤلاء هم أبناؤه، الذكور ماتوا جميعا قبل البعثة. أما البنات فأدركن البعثة وأسلمن وهاجرن معه ﷺ ومتن جميعا قبله إلا فاطمة. بقيت بعد النبي وأسرعت لحاقا به. هؤلاء أزواجه وذريته، أما آل بيته فهم ليس فقط أزواجه وذريته بل كذلك بنو هاشم وبنو عبد المطلب، آل جعفر، آل عقيل، آل عباس، آل علي، كلهم آل بيته.</p><p>يوم من الأيام رأى النبي الحسن فأدخله تحت كساء أسود، ثم رأى الحسين فأدخله، ثم رأى فاطمة الزهراء فأدخلها، ثم رأى عليا فأدخله، فقرأ إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرا، وكذلك ابن عمه عبد الله بن عباس وجعفر بن أبي طالب. علي أبو الحسن رجل يحبه الله ورسوله، أول الداخلين في الإسلام من الذكور. أما الحسن فهو سيد الناس، أصلح الله به بين الناس. أما الحسين ريحانة رسول الله هو وأخوه الحسن، كم كان النبي يحبهما حبا عظيما.</p><p>فاطمة بضعة منه وكان يحبها حبا كثيرا بل هي سيدة نساء العالمين. هي فاطمة الزهراء، من أبوها، من زوجها، من أبناؤها، من أمها، إنها فاطمة. أما علي، أما جعفر فهو الطيار وهبه الله جناحين يطير بهما في الجنة. أما ابن عباس فهو أفقه الناس بكتاب الله جل وعلا. ولا زالت ذرية آل بيته ﷺ باقية ما شاء الرب عز وجل، وأوصى النبي بآل بيته فقال، أذكركم الله في أهل بيتي، أذكركم الله في أهل بيتي، أذكركم الله في أهل بيتي.</p><p>كلنا نحبه ﷺ.</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">26:06 – 30:11</div>
+    <button class="seg-play" type="button" data-src="audio/ep30/s10.mp3" data-label="١٠" data-range="26:06–30:11">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما لا نحبه وقد قضى حياته كلها في…</h3>
+  <p>لما لا نحبه وقد قضى حياته كلها في سبيل هذه الأمة لإنقاذ هذه الأمة لآخر عمره وهو يجاهد في سبيل الله لإخراج الناس من الظلمات إلى النور سئلت عائشة عن سبب صلاته آخر عمره وهو جالس قاعد قالت مما حطمه الناس أي أن الناس اتعبوه بأبي هو وأمي ﷺ رأته ليلة يصلي الليل فبكى فاشتد بكاؤه حتى إذا سجد قال اللهم امتي امتي اللهم امتي امتي يأتي يوم القيامة كل الأنبياء يقولون نفسي نفسي يقولون نفسي نفسي إلا هو سيد ولد آدم يوم القيامة ولا فخر يقول أنا لها أنا لها فيأتي إلى ربه وما كان لأحد أن يدخل على الله جل وعلا إلا محمد ﷺ فيسجد بين يدي الله فإذا رفع رأسه يقول الرب له يا محمد سل تعط واشفع تشفع فلا يقول إلا اللهم امتي امتي اللهم امتي امتي يأتي رجل من أصحابه يبكي فيقول النبي له وما يبكيك يقول تذكرت الموت وأنه حائل بيني وبينك يا رسول الله من شدة حبه لرسول الله يبكي لأن الموت سيحول بينه وبينه فيبشره النبي بحديث يحشر المرء مع من احب ومن يطع الله والرسول فأولئك مع الذين أنعم الله عليهم من النبيين يستقبل أمته يوم القيامة عند الحوض ليسقيهم ﷺ فإذا راى الملائكة تذود بعض الذين أحدثوا في دينه ينادي فيقول اصحابي اصحابي إلى يوم القيامة وهو لا يبالي إلا بأمته لما لا نحبه وقد ضحى بكل شيء من أجل هذه الأمة حبه ليس كلاما يقال ولا شعرا ينثر انما حبه باتباعه وتصديق حديثه الائتمار بأمره والانتهاء عن نهيه وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا إن الإنسان منا لو أحب أي شخص في الدنيا لقلده ولاتبعه حتى في هيئته حتى في لبسه حتى في شعره حتى في كلامه فكيف بمن يحب النبي ﷺ إلا يحق له أن يتبعه إلا يحق له أن يستن بسنته كل امتي يدخلون الجنة إلا من ابى هناك جزء لا يريد دخول الجنة قال ومن يأبى يا رسول الله قال من اطاعني دخل الجنة ومن عصاني فقد أبى نتبعه في صلاته في حجه في صيامه في ذكره في قرآنه بل في مشيه حتى في نومه حتى في أكله حتى في شربه فهو أشرف الناس الذين وصفهم الرب عز وجل في القران وإنك لعلى خلق عظيم هكذا نحبه ولهذا نطيعه ونتبعه حتى نلقاه عند الله عز وجل عند حوضه نشرب شربه من يديه الشريفتين لا نظما بعدها أبدا</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثلاثون: الحلقة الأخيرة»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch29.html"><div class="sira-num">٢٩</div><div><b>الحلقة السابقة: بعث أسامة ووفاة النبي ﷺ</b><small>٣٤:١٨ · ١١ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الثامنة عشرة: غزوة حمراء الأسد | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-4">السيرة النبوية</a><span>›</span><span>الحلقة الثامنة عشرة</span></div>
+<h1 class="sira-h1">غزوة حمراء الأسد</h1>
+<div class="sira-meta"><span>الحلقة الثامنة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣١:١٨ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الرابع: بدر وأحد والأحزاب</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep18/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:54</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s01.mp3" data-label="١" data-range="0:00–2:54">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">واجعل المسلمون من أحد مثخنين بالجراح. قتلى وجرحى.…</h3>
+  <p>واجعل المسلمون من أحد مثخنين بالجراح. قتلى وجرحى. الهم قد علاهم. أي ليلة باتها المسلمون تلك الليلة؟ لما دخل النبي إلى بيته أعطى سيفه لابنته فاطمة. قال يا بنية اغسلي عنه الدم، فوالله لقد صدقني اليوم. ما تخيرة أصحاب النبي. ليت شعري كم بيت من بيوت المؤمنين مفجوع بقتيل أو جريح. تلك الليلة بات المسلمون والحراسة في المدينة مشددة، فربما يكر المشركون عليهم فلا آمن منهم. كيف بأتوا؟ العلم عند الله.</p><p>هم وغم وحزن وجرح وقتلى وثكلى وفي الصباح أمر النبي ﷺ أصحابه بالخروج مرة أخرى وهم في جراحهم وهم في آلامهم أمرهم بالغزو مرة أخرى قال لا يشهد معي هذه الغزوة إلا من شهد معي أحدا حتى رأس النفاق جاءه فرده ﷺ نعم هذه الرجولة هذه هي البطولة إن حصل ما حصل في أحد ننسى جراحنا ونبدأ مرة أخرى بغزوة جديدة في صبيحة اليوم الثاني خرج النبي مع الجيش المثقل بالجراح إلى منطقة تسمى حمراء الأسد يريد أن ينتظر المشركين مرة أخرى فإن رجعوا وجدوا المسلمين في قوتهم وبأسهم فإذا بالمشركين أيضا توقفوا يريدون أن يرجع رجعوا إلى المدينة فترددوا فجاء رجل أسلم حديثا لرسول الله اسمه معبد الخزاعي أسلم وحزن لما أصاب النبي وأصحابه فأمره النبي أن يذهب إلى المشركين يخذلهم فلما وصل إلى المشركين وجدهم هم منشقين بين طالب للرجوع لاستئصال المسلمين وبين خائف من المسلمين فخذلهم معبد قال إن محمدا قد جمعوا لكم وأصحابه يريدون أن يغير عليكم مرة أخرى وجاءه من لم يخرج معه بالأمس</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:54 – 5:50</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s02.mp3" data-label="٢" data-range="2:54–5:50">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقولون حسبنا الله ونعم الوكيل فزادهم إيمانا وقالوا…</h3>
+  <p>يقولون حسبنا الله ونعم الوكيل فزادهم إيمانا وقالوا حسبنا الله ونعم الوكيل لكن لم يصبهم شيء مكث النبي اياما ينتظر المشركين وهم في جراحهم لكن لم يجرؤ مشرك على أن يأتي للرسول وأصحابه وإذا بالرب عز وجل يقول فانقلبوا بنعمة من الله وفضل لم يمسسهم سوء واتبعوا رضوان الله سميت هذه الغزوة غزوة حمراء الاسد انتصر فيها النبي وأصحابه معنويا على المشركين تالم الصحابة الما شديدا بعد معركة أحد وكان الواحد منهم أما له فقيد شهيد أو جريح مصاب الألم ازداد فأنزل الرب عز وجل يطمئنهم إن تكونوا تألمون فإنهم يألمون كما تألمون.</p><p>اصابكم واصابهم لكن هناك فرق وترجون من الله ما لا يرجون انتم تريدون جنة عرضها السماوات والأرض أما هم فماذا يرجون؟ كيف حصل فينا هذا؟ وفينا رسول الله ونحن خير الناس وهذا دين الله كيف وقع فينا ما وقع؟ أولما أصابتكم مصيبة قد اصبتم مثليها أي في بدر قد انتصرتم لكن في أحد حصل ما حصل قلتم أنى هذا قل هو من عند انفسكم وإذا اردتم التفصيل من السبب فيما حصل لكم</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:50 – 9:20</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s03.mp3" data-label="٣" data-range="5:50–9:20">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ولقد صدقكم الله وعده في بدء الأمر إذ…</h3>
+  <p>ولقد صدقكم الله وعده في بدء الأمر إذ تحسونهم بإذنه الغلبة لكم لكن انظروا ما الذي حصل على جبل الرماة حتى إذا فشلتم وتنازعتم في الأمر من الناس من بقي ومنهم من عصى رسول الله وعصيتم من بعد ما أراكم ما تحبون. منكم من يريد الدنيا، الذين فارقوا جبل الرماة. ومنكم من يريد الآخرة. أما الذين بقوا فقد قتلوا جميعا. هذا هو السبب. هذه المعصية عمت العقوبة على الجميع حتى رسول الله أصابه ما أصابه.</p><p>يا رب ما حكمهم أولئك الذين عصوا وأوقعوا الجراح في المسلمين، قال الرب ولقد عفا عنكم، الله أكبر، نزل العفو مباشرة من رب رحيم، من رب عفو كريم، من رب رحمان، ولقد عفا عنكم والله ذو فضل على المؤمنين، بل أمر الله نبيه فاعف عنهم استغفر لهم وشاورهم في الأمر. الله عز وجل يأمر نبيه أن يصفح عنهم بعدما فعلوا. الجرم كان خطيرا إلى درجة أن الرسول كاد أن يقتل وقتل خيار الصحابة لكن الرب عفا عمن عصى وعمن أخطأ أراده أن يكون درسا للمؤمنين.</p><p>في هذه الأجواء ينطق رأس النفاق وأصحابه بدأوا يتكلمون، يقولون لو كانوا عندنا، أي هؤلاء الذين قتلوا ما ماتوا وما قتلوا، رد الرب عليهم فقال قل فادرأوا عن أنفسكم الموت، فادرأوا عن أنفسكم الموت إن كنتم صادقين، ادرأوا عن أنفسكم القتل والموت إن كنتم صادقين. الله رب [إنشاد]</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:20 – 12:17</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s04.mp3" data-label="٤" data-range="9:20–12:17">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">جاء وفد من قبيلتي عضل وقارة يطلبون من…</h3>
+  <p>جاء وفد من قبيلتي عضل وقارة يطلبون من النبي ﷺ أن يرسل معهم من يعلمهم دينهم، فأرسل معهم ستة وقيل عشرة ولكن الأمر كان مكيدة. لما وصلوا إلى بئر اسمه الرجيع كمنوا لهم بكمين، فغدروا بهم، قتلوا من قتلوا وأسروا من أسروا. وكان من الذين أسروا زيد بن الدثنة وخبيب بن عدي، أرسلهما إلى مكة وباعهما وقد كان أهل مكة يريدون أخذ الثأر من قتلاهم في بدر، وكان خبيب وزيد قتلا من قتلا. أسر الاثنان وجوعا وعذبا حتى رؤي خبيب رضي الله عنه يأكل عنبا في وقت ليس في مكة ثمر، الله يطعمه.</p><p>فلما صلب يريدون قتله طلب منهم طلبا قبل أن يقتل، وكان أول من يطلب هذا الطلب طلب أن يصلي ركعتين فصلاهما وخففهما، ثم سأله أبو سفيان أتود يا خبيب أن تكون عند أهلك وبين أولادك ومحمد مكانك؟ قال والله لا أحب أن أكون بين أهلي وأولادي ورسول الله بين أهله يشاك بشوكة، ماذا تقولون؟ ثم رفع يديه إلى السماء قبل أن يقتل، قال اللهم أحصهم عددا واقتلهم بددا ولا تغادر منهم أحدا وقال ولست أبالي حين أقتل مسلما على أي جنب في الله كان مصرعي وذلك في ذات الإله وإن يشا يبارك على أشلاء شلو ممزع، ثم قتل، وكذلك صلب زيد وقتل.</p><p>فأصيب النبي بمصاب جلل، عشرة من خيرة أصحابه يقتلون غدرا، وبعدها بفترة يسيرة جاءه رجل من نجد اسمه عامر بن مالك، قال أرسل لي قوما إلى أهل نجد يدعونهم إلى الإسلام، فأرسل سبعين من خيرة القراء وأهل العلم من أصحاب رسول الله. فلما وصلوا إلى بئر اسمها بئر معونة أرسلون رجلا اسمه حرام بن ملحان من خيرة أصحاب الرسول إلى قائد من قادات المشركين اسمه عامر بن الطفيل، فجاءه برسالة رسول الله، فلما قرأها هذا الخبيث عدو الله عامر بن الطفيل أرسل رجلا من وراء حرام بن ملحان ليطعنه غدرا فأخذ الرمح</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:17 – 15:58</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s05.mp3" data-label="٥" data-range="12:17–15:58">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ثم مسح وجهه وقال الله أكبر، فزت ورب…</h3>
+  <p>ثم مسح وجهه وقال الله أكبر، فزت ورب الكعبة، الله أكبر، فزت ورب الكعبة، نعم قتل حرام ثم قتل بقية الصحابة. سبعون رجلا غدرت بهم عصية ورعل وذكوان ثلاث قبائل، استنصر بهم عامر بن الطفيل، فغدروا بالصحابة فسمع النبي بالخبر سبعون من خيرة أصحابه يقتلون غدرا أي مصاب جلل هذا حل برسول الله. قال النبي مغضب عصية عصت ربها، عصية عصت ربها، فأخذ يدعو على الثلاثة شهرا كاملا في صلاة الفجر. في كل صلاة يقنت على هذه الثلاث قبائل لأنهم غدروا بخيرة أصحاب الرسول ﷺ حتى أنزل الرب عز وجل ليس لك من الأمر شيء هذا أمر مقدر أو يتوب عليهم أو يعذبهم فإنهم ظالمون.</p><p>مصيبتان متتاليتان على رسول الله وأصحابه، مصيبة الرجيع ثم مصيبة بئر معونة. بنو النضير قوم من اليهود لما رأوا ما حصل لرسول الله ﷺ في أحد بدأوا يدسون المؤامرات والمكائد لقتل رسول الله ﷺ. في أوائل السنة الرابعة من الهجرة ذهب النبي إلى بني النضير معه طائفة من أصحابه فيهم أبو بكر وعمر وعلي وبعض أصحابه. وصل إلى بني النضير يريد أن يستعين بهم في دية الكلابيين حسب العهد الذي بينه وبينهم. فرحوا برسول الله وفي قلوبهم يضمرون البغض ويريدون الكيد به فأجلسوا النبي عند حائط معه أصحابه فقالوا من يذهب إلى أعلى هذا الحائط ويرمي الرحى على رأس محمد أبي القاسم فنقتله ونستريح منه، فقام أشقى القوم عمرو بن جحاش وأخذ الرحى يريد أن يرميها على رأس رسول الله وهو الذي بينه وبينهم عهد لكن أي عهد بين المسلمين وبين يهود.</p><p>فلما فعل أوحى جبريل إلى رسول الله بخطتهم الماكرة فقام النبي مسرعا ورجع إلى بيته.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">15:58 – 19:31</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s06.mp3" data-label="٦" data-range="15:58–19:31">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">الصحابة بحثوا عن الرسول لم يجدوه، علموا أنه…</h3>
+  <p>الصحابة بحثوا عن الرسول لم يجدوه، علموا أنه غادر، فأسرعوا إليه فأخبرهم بالخبر، وبهذه المكيدة. فإذا بالنبي يقر قراره، بنو النضير لا يجاوروننا في المدينة، فقد نقضوا العهد. وأرسل إليهم محمد بن مسلمة على ألا يبقوا في بلادهم وبيوتهم أكثر من عشر أيام، وفعلا جاءهم وتجهزوا للرحيل، فلم يكونوا يستطيعون على مواجهة رسول الله وأصحابه. وهم يتجهزون للرحيل جاءهم عبد الله بن أبي بن سلول، رأس النفاق.</p><p>فقال لهم لا تفعلوا ولا تخرجوا، معي ألف مقاتل يقاتلون معكم وسأقاتل معكم أنا. كما أخبر الله عز وجل عن عبد الله وعن المنافقين، ألم تر إلى الذين نافقوا يقولون لإخوانهم يقولون لإخوانهم الذين كفروا من أهل الكتاب لئن أخرجتم لنخرجن معكم ولا نطيع فيكم أحدا أبدا وإن قوتلتم لننصرنكم والله يشهد إنهم لكاذبون. وفعلا توقف بنو النضير عن المغادرة واستعدوا للقتال، لأن المنافقين معهم، وغطفان أيضا واعدتهم، فاستعدوا للقتال، فعلم النبي بهذا.</p><p>فذهب إليهم وحاصرهم. أما عبد الله بن أبي بن سلول ما إن حصل هذا الأمر إلا وهرب. وخذلهم وتخلى عنهم، وكذلك غطفان وغيرهم. كما أخبر الله في وصفهم، كمثل الشيطان إذ قال للإنسان اكفر فلما كفر قال إني بريء منك. تخلوا عنهم فصارت بنو النضير لوحدها في المعركة، حتى بنو قريظة تركوهم. فإذا بهم يتحصنون بحصونهم. وظنوا أن هذه الحصون ستمنعهم. وكان عندهم نخل، وكانوا يختبئون وراء النخل ليرموا رسول الله وأصحابه.</p><p>فإذا بالنبي ﷺ يأذن الله له أن يحرق النخيل ويقطعها، فأمر الصحابة أن يحرقوا هذه النخيل وأن يقطعوها، ما قطعتم من لينة نخلة أو تركتموها قائمة على أصولها فبإذن الله وليخزي الفاسقين. وإذا ببني النضير ينكشفون بعد أن أحرقت هذه النخيل وقطعت، فإذا بهم ينهزمون، فلما هزموا أذنهم النبي أن يخرجوا من بلادهم.</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:31 – 22:29</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s07.mp3" data-label="٧" data-range="19:31–22:29">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ولا يأخذ معهم أي سلاح فقط ما تحمل…</h3>
+  <p>ولا يأخذ معهم أي سلاح فقط ما تحمل الإبل دون السلاح فإذا بهم يأخذون امتعتهم ويكسرون بيوتهم الأبواب النوافذ كل ما استطاعوا من بيوتهم خربوها وحملوها على الإبل وخرجوا من بلادهم من الذي اخرجهم؟ هو الذي أخرج الذين كفروا من أهل الكتاب من ديارهم لأول الحشر ما ظننتم أن يخرجوا وظنوا أنهم مانعتهم حصونهم من الله فأتاهم الله من حيث لم يحتسبوا وقذف في قلوبهم الرعب الصحابه ينظرون إليهم يكسرون بيوتهم التي بنوها يخربون بيوتهم بأيديهم وأيدي المؤمنين وهكذا اجلي بنو النضير ولم يبق منهم أحد جزاء لمكرهم ولنقضهم لعهدهم بعد مرور عام على معركة أحد ولم يكن أحد قد انتصر فيها فلا المسلمون قد انتصروا ولا المشركون كذلك قد انتصروا لكن الفريقين تواعدا في العام المقبل أن يصفي كل منهم حسابه من الآخر فلما جاءت السنة الرابعة للهجرة في شهر شعبان خرج النبي ﷺ في ١٥٠٠ مقاتل يحمل اللواء علي بن أبي طالب رضي الله عنه خرج النبي إلى مكان يسمى بدر وعسكر فيه ثمانية ايام بلياليها والقبائل وعرب الجزيرة والناس كلهم يسمعون بهذه وقعة وبهذه المعركة انتظر النبي جيش المشركين خرج أبو سفيان في ٢٠٠٠ مقاتل يفوقون المسلمين بـ ٥٠٠ وكان عند المشركين ٥٠ فارسا أما عند المؤمنين عشرة فوارس</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">22:29 – 25:23</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s08.mp3" data-label="٨" data-range="22:29–25:23">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لكن ابا سفيان وهو يقود جيشه إلى بدر…</h3>
+  <p>لكن ابا سفيان وهو يقود جيشه إلى بدر لينازل جيش المسلمين في الطريق تردد وقذف في قلبه الرعب واصابه الوهن فأخذ يبحث عن عذر يتراجع به وينسحب من القتال، يعرف من جيش المسلمين، يعرف القتال الذي سيقاتله محمد وأصحابه فإذا بابي سفيان يجمع الألفين مقاتل ويقول لهم أيها الناس قد علمتم أن هذا العام عام جدب وليس العام الذي نقاتل فيه فلو كان عام خصب نرعى فيه الشجر ونشرب فيه من اللبن لكان خيرا لنا وإني راجع فارجعوا فرجع الالف مقاتل ولم يتخلف منهم أحد كلهم اصابهم الوهن كلهم اصابهم الرعب ودخل في قلوبهم أن كان عام جدب عليكم فهو عام جدب على المسلمين أيضا لكنه الذل والهوان فانتظر النبي ﷺ انتظر ثمانية ايام لعل وعسى يأتي الكفار فيقاتلونهم ولكنه انسحبوا وذلوا ورجعوا خائبين فانتصر النبي ﷺ انتصارا معنويا لتعلم العرب والقبائل أن جيش المسلمين لا يهزم ولا يقهر فرجع النبي غالبا منتصرا إلى المدينة مكث في المدينة ستة شهور وبعد ستة شهور دخلت السنة الخامسة للهجرة سمع النبي ﷺ أن هناك قرية عند دمشق عند الشام تسمى دومة الجندل بينها وبين الشام بضع ليال تجمعت الأعراب فيها والقبائل يريدون قتال النبي ﷺ تجمعوا في تلك المنطقة يقطعون الطريق ويريدون قتال المدينة وأهل المدينة فلما سمع النبي بهذا أسرع بالف مقاتل جيش المسلمين للذهاب إلى تلك القرية أو المدينة أو المنطقة ليوقفهم عند حدهم خرج بالف مقاتل يسير ليلا ويكمن ويختبئ نهارا يفاجئهم ما أن وصل ﷺ وعسكر في تلك المدينة إلا هربت القبائل كلها وفزع الناس</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">25:23 – 28:38</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s09.mp3" data-label="٩" data-range="25:23–28:38">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">مشكلة كانت تواجه النبي ﷺ وأصحابه. الأعراب المنتشرين…</h3>
+  <p>مشكلة كانت تواجه النبي ﷺ وأصحابه. الأعراب المنتشرين في الصحراء الذين لا موطن لهم ولا قلعة ولا حصن يجمعهم. كانوا يضربون ويفرون يسلبون وينهبون فقرر النبي ﷺ أن يكسر شوكتهم. سمع أن ثلاثة من القبائل اجتمعوا من غطفان في مكان ما. فأسرع النبي بالخروج إليهم. فخرج إليهم قيل ٤٠٠ وقيل ٧٠٠. غزوه سميت بذات الرقاع. قيل لأن الأرجل تشققت فلف الصحابه على ارجلهم الخرق والرقاع. وقيل لأن الرايات خرقت فرقعوها وقيل لأن هناك جبل كان مرقعا بالالوان.</p><p>المهم أن النبي ﷺ خرج إليهم مسرعا فاقام في مكان يريد أن يضرب ويكسر شوكتهم فترامى الناس بالنبال من بعيد. لكن هذه الجموع من الأعراب سرعان ما تفرقت سرعان ما هربت سرعان ما فرت من قوه النبي وأصحابه ومن هيبة الإسلام والمسلمين. هنا سمع الكل بهذه المعركة التي سميت بذات الرقاع فهابوا رسول الله وهابوا دولة الإسلام. في طريق العوده والنبي ﷺ راجع مع أصحابه كان الصحابه إذا راوا شجرة فيها ظل تركوها لرسول الله وتفرقوا في الشعاب.</p><p>نام النبي تحت ظل شجرة وعلق سيفه على الشجرة. فجاء رجل من المشركين يتسلل ولم يكن عند النبي حراس. فجاء عند النبي والنبي نائم فأخذ سيف النبي</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">28:38 – 31:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep18/s10.mp3" data-label="١٠" data-range="28:38–31:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فاستيقظ الرسول ﷺ وكان جالسا فرفع الرجل السيف…</h3>
+  <p>فاستيقظ الرسول ﷺ وكان جالسا فرفع الرجل السيف على رسول الله يريد قتله ولا أحد يدفع عن النبي والنبي غير مسلح الآن والرجل رفع السيف فقال يا محمد من يمنعك الآن مني؟ خلاص انتهى كل شيء ضربه وينتهي كل شيء فقال النبي بكل ثقة قال الله أي الله سيمنعني منك فاهتز السيف بيد الرجل وسقط من يده فأخذ النبي السيف ورفعه على الرجل فقال من يمنعك أنت الآن مني؟ فقال الرجل حلمك وعفوك يا محمد كن خير أخذ كن خير أخذ دعاه النبي للاسلام فأبى قال لكن لأقاتلنك ما حييت فأطلقه النبي فذهب الرجل وهو مشرك إلى قومه يقول جئتكم من عند خير الناس جئتكم من عند خير الناس وما أرسلناك إلا رحمة للعالمين في هذه المعركة أيضا كان في ليلة من الليالي النبي ينتدب الصحابة للحراسة فقام عمار بن ياسر وعباد بن بشر يتناوبان على حراسة المسلمين هذا ينام أول الليل وهذا ينام آخر الليل ويتناوبان في قيام الليل والحراسة عباد كان يصلي فجاءه سهم من المشركين فأصابه واتم صلاته ثم اصابه الثانية ثم اصابه الثالثة ثم انتبه عمار فإذا بعباد ينزف رضي الله عنه قال له عمار لما لم توقظني؟ قال كنت اقرا سورة ما أحببت أن اقطعها أي تدبر لكتاب الله هذا هذا هو رسول الله وأولئك هم أصحابه رضي الله عنهم وصلى الله على نبينا وعلى إله وصحبه</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الثامنة عشرة: غزوة حمراء الأسد»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch17.html"><div class="sira-num">١٧</div><div><b>الحلقة السابقة: غزوة أحد</b><small>٣٤:٣١ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

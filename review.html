@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>المراجعة — الماهر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="container">
+  <section class="block">
+    <h2 class="section-title">مراجعة اليوم</h2>
+    <p class="section-sub">نظام التكرار المتباعد يحدد لك ما يحتاج مراجعة اليوم حتى لا ينسى الحفظ</p>
+    <div id="due"></div>
+    <h3 class="section-title mt" id="hLawhs">ألواح المراجعة</h3>
+    <div id="lawhs"></div>
+    <h3 class="section-title mt" id="hDiff">آيات سجلتها صعبة</h3>
+    <div id="difficult"></div>
+    <h3 class="section-title mt" id="hUp">المراجعات القادمة</h3>
+    <div id="upcoming"></div>
+  </section>
+</div>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+document.getElementById('hdr').innerHTML = AL.renderHeader('/review.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+(async () => {
+  const idx = await AL.loadIndex();
+  const nameOf = n => (idx.surahs.find(s => s.n === n) || {}).name || ('سورة ' + n);
+  const due = AL.dueReviews();
+  const dueBox = document.getElementById('due');
+  if (!due.length) {
+    dueBox.innerHTML = '<div class="card center"><p>لا توجد مراجعات مستحقة اليوم. أتمم حفظ سورة وسنذكرك بمراجعتها تلقائيًا.</p><a class="btn btn-gold btn-small mt" href="/surahs.html">ابدأ الحفظ</a></div>';
+  } else {
+    dueBox.innerHTML = due.map(n => {
+      const s = AL.state.surahs[n];
+      return `<div class="card mt"><div class="row" style="justify-content:space-between">
+        <div><strong>${nameOf(n)}</strong><br><span class="muted">أتممتها ${AL.toAr(s.completed)} — مستوى الإتقان ${AL.toAr(s.mastery || 0)}٪ — مستحقة منذ ${AL.toAr(s.nextReview)}</span></div>
+        <div class="row">
+          <a class="btn btn-gold btn-small" href="/test.html?n=${n}&kind=full&review=1">اختبار المراجعة</a>
+          <a class="btn btn-ghost btn-small" href="/surah.html?n=${n}&hide=1">تسميع ذاتي</a>
+          <label class="muted">تأجيل: <input type="date" data-surah="${n}" class="adjdate" value="${s.nextReview}"></label>
+        </div></div></div>`;
+    }).join('');
+  }
+  // review lawhs
+  const range = l => `من الآية ${AL.toAr(l.from)} إلى ${AL.toAr(l.to)}`;
+  const lbox = document.getElementById('lawhs');
+  const revs = AL.state.lawhs.filter(l => l.type === 'review');
+  const t = AL.todayStr();
+  lbox.innerHTML = revs.length
+    ? revs.map(l => `<div class="card mt"><div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:10px">
+        <div><strong>${nameOf(l.surah)}</strong> <span class="muted">${range(l)}</span><br>
+        <span class="muted">${l.nextDue <= t ? '<span style="color:var(--gold-ink)">مستحقة الآن</span>' : 'القادمة: ' + AL.toAr(l.nextDue)}</span></div>
+        <div class="row">
+          <a class="btn btn-gold btn-small" href="/test.html?n=${l.surah}&from=${l.from}&to=${l.to}&lawh=${l.id}&review=1">اختبار المراجعة</a>
+          <a class="btn btn-ghost btn-small" href="/surah.html?n=${l.surah}&from=${l.from}&to=${l.to}&hide=1">تسميع ذاتي</a>
+        </div></div></div>`).join('')
+    : '<p class="muted center">لا ألواح مراجعة. حدد آيات للمراجعة من <a href="/lawh.html">صفحة الألواح</a>.</p>';
+  // difficult ayahs
+  const dbox = document.getElementById('difficult');
+  const rows = [];
+  for (const [n, arr] of Object.entries(AL.state.difficult))
+    for (const a of arr) rows.push([+n, a]);
+  dbox.innerHTML = rows.length
+    ? '<div class="card mt"><ul class="list-clean">' + rows.map(([n, a]) =>
+        `<li><a href="/surah.html?n=${n}&a=${a}">${nameOf(n)} — الآية ${AL.toAr(a)}</a> <a class="badge" href="/surah.html?n=${n}&a=${a}&hide=1">سمّعها</a></li>`).join('') + '</ul></div>'
+    : '<p class="muted center">لم تسجل آيات صعبة. أثناء الحفظ اضغط «صعبة عليّ» على أي آية لتظهر هنا.</p>';
+  // upcoming
+  const up = [];
+  for (const [n, s] of Object.entries(AL.state.surahs))
+    if (s.completed && s.nextReview && s.nextReview > AL.todayStr()) up.push([+n, s.nextReview]);
+  up.sort((a, b) => a[1] < b[1] ? -1 : 1);
+  document.getElementById('upcoming').innerHTML = up.length
+    ? '<div class="card mt"><ul class="list-clean">' + up.map(([n, d]) => `<li>${nameOf(n)} — <span class="badge">${AL.toAr(d)}</span></li>`).join('') + '</ul></div>'
+    : '<p class="muted center">لا مراجعات مجدولة بعد.</p>';
+  /* زائر جديد من غير أي بيانات: سطر واحد وزرار واحد بس بدل البلوكات الفاضية المتكدسة */
+  if (!due.length && !revs.length && !rows.length && !up.length)
+    for (const id of ['hLawhs', 'lawhs', 'hDiff', 'difficult', 'hUp', 'upcoming'])
+      document.getElementById(id).style.display = 'none';
+  document.querySelectorAll('.adjdate').forEach(inp => inp.onchange = () => {
+    AL.setNextReview(+inp.dataset.surah, inp.value);
+    inp.insertAdjacentHTML('afterend', '<span class="badge">تم التأجيل</span>');
+  });
+})();
+</script>
+<script src="/assets/sard-links.js"></script> <!-- remove with assets/sard-links.js + sard.html -->
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة الرابعة عشرة: السرايا والبعوث قبل بدر | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-3">السيرة النبوية</a><span>›</span><span>الحلقة الرابعة عشرة</span></div>
+<h1 class="sira-h1">السرايا والبعوث قبل بدر</h1>
+<div class="sira-meta"><span>الحلقة الرابعة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٣:٣٢ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الثالث: الهجرة وقيام الدولة</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep14/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 3:29</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s01.mp3" data-label="١" data-range="0:00–3:29">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لما نزل الأذن بالقتال بدأ النبي ﷺ يدرس…</h3>
+  <p>لما نزل الأذن بالقتال بدأ النبي ﷺ يدرس الطرق كلها من المدينة إلى مكة ومن مكة إلى تجارتهم بالشام وبدأ يرسل السرايا سرية بعد أخرى في السنة الأولى من الهجرة أرسل سرية فيها حمزة بن عبد المطلب أسد الله واسد رسوله إلى قافلة عليها أبو جهل لكن لم يحصل بينهما قتال وكذلك أرسل سرية بقياده عبيده بن الحارث وفي رجب في نهاية الشهر أرسل إلى منطقة تسمى نخلة سرية عليها عبيد الله بن جحش فلما أرسل هذه السرية وكان آخر يوم في يوم رجب اختلف الصحابة هل نقاتلهم أو لا نقاتلهم؟ لأن اليوم آخر يوم في رجب ورجب شهر حرام لا يحل القتال فيه قال بعضهم ربما انتهى الشهر دخل ما يليه وقال الاخرون وربما أكمل الشهر ٣٠ يوما فاختلفوا قالوا أن تركناهم اليوم هربوا منا ودخلوا للحرم وأن قاتلناهم أصبناهم فاستقر الراي عندهم أن يبدأ القتال وفعلا حصل قتال وقتل أحد المشركين وأسر اثنان فسمع المشركون بهذا فنشروا في جزيرة العرب أن محمدا لا يراعي الأشهر الحرم وأنه لا يقدسها وأنه لا يحرم القتال فيها يسألونك عن الشهر الحرام قتال فيه قل قتال فيه كبير نعم نحن نقركم اننا لا نقاتل في هذه الأشهر الحرم لكن ما تفعلونه حلال من صد عن سبيل الله من اخراج الناس من بيت الله من منعهم عن الطواف بالحرم هل هذا حلال؟ إذا كان القتال حراما فكيف بالكفر بالله والزام الناس بالكفر بالله عز وجل وكفر به وصد عن سبيل الله والمسجد الحرام وكفر به اليس هذا أعظم من القتال في ذلك الشهر والفتنة أكبر من القتل أي فتنة الناس عن دينهم أكبر من قتلهم ثم ارجع النبي الاسيرين واعطى دية المقتول وبدات السرايا سرية بعد أخرى وأنزل الرب عز وجل وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا إن الله لا يحب المعتدين جاءت آيات القتال تتنزل شيئا فشيئا</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">3:29 – 6:38</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s02.mp3" data-label="٢" data-range="3:29–6:38">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أما المنافقون الذين اندسوا بين الصفوف، الذين أظهروا…</h3>
+  <p>أما المنافقون الذين اندسوا بين الصفوف، الذين أظهروا إيمانهم في بادئ الأمر ما كانوا يظنون أن الأمر فيه قتال وفيه دماء وفيه سيوف وفيها فتن، ما كانوا يظنون الأمر هكذا. ظنوا الإسلام فقط صلاة وصيام وبعض العبادات الظاهرية فلهذا دخلوا في الإسلام ظاهريا. لكن لما نزل القتال، فإذا أنزلت سورة محكمة وذكر فيها القتال رأيت الذين في قلوبهم مرض ينظرون إليك ينظرون إليك نظر المغشي عليه من الموت. وكأن الموت نزل بهم لما سمعوا آيات القتال وبدأت السرايا وسمعت العرب بهذا وعرف الناس أن هناك قوة جديدة بدأت في جزيرة العرب.</p><p>قبلة النبي ﷺ وأصحابه كانت طوال تلك الفترة إلى بيت المقدس. ومع هذا كان النبي ينظر إلى السماء كان يحب أن تتغير القبلة إلى بيت أبيه إبراهيم الذي بناه منذ آلاف السنين. لكن الإذن من ربه إلى الآن ما أتى. حتى جاء شهر شعبان من السنة الثانية للهجرة فأنزل الرب عز وجل قد نرى تقلب وجهك في السماء فلنولينك قبلة ترضاها فول وجهك شطر المسجد الحرام. ففرح النبي ﷺ بهذا التحول من بيت المقدس إلى تلك الكعبة التي شرفها الرب عز وجل.</p><p>حتى أن الصحابة كانوا يصلون صلاة فجاءهم المنادي يقول لهم إن رسول الله أمرنا أن نحول القبلة من بيت المقدس إلى الكعبة فلم يتردد الصحابة أبدا بل</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:38 – 9:53</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s03.mp3" data-label="٣" data-range="6:38–9:53">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وهم في الصلاة حولوا قبلتهم، فول وجهك شطر…</h3>
+  <p>وهم في الصلاة حولوا قبلتهم، فول وجهك شطر المسجد الحرام وحيث ما كنتم فولوا وجوهكم شطره. تكلم هنا بعض المنافقين واليهود، أخذوا يثيرون الشكوك حول الإسلام والمسلمين، يقولون كيف هذا؟ سنوات يصلي إلى بيت المقدس ثم الآن يحول القبلة إلى الكعبة، هذا لعب في الدين. إن كانت القبلة الأولى على حق فالآن هو على باطل، وإن كان الآن على حق فهو قديما كان على باطل. أخذوا يثيرون الشكوك بين الناس، والرب عز وجل سماهم سفهاء.</p><p>سيقول السفهاء من الناس ما ولاهم عن قبلتهم التي كانوا عليها. والرد على أولئك أن القبلة الأولى لله والقبلة الثانية أيضا لله، قل لله المشرق والمغرب يهدي من يشاء إلى صراط مستقيم. هذا التحول كان اختبارا، كانت فتنة لأهل الإيمان ليعلم الرب عز وجل من يتبع الرسول ممن ينقلب على عقبيه. بعض الصحابة جاء إلى رسول الله فقال يا رسول الله لنا إخوان كانوا يصلون إلى بيت المقدس ماتوا قبل أن يصلوا إلى الكعبة ما حكمهم وما حكم صلاتهم؟ سمى الله عز وجل الصلاة هنا إيمانا وأخبرهم أنه لن يضيع هذه الصلاة سواء صلوها على القبلة الأولى قبل النسخ أو على القبلة الثانية، وما كان الله ليضيع إيمانكم إن الله بالناس لرءوف رحيم.</p><p>فترة من فترات التشريع في هذا الدين في شهر شعبان في السنة الثانية للهجرة تحولت القبلة من بيت المقدس إلى الكعبة المشرفة.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:53 – 12:52</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s04.mp3" data-label="٤" data-range="9:53–12:52">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">علم النبي ﷺ أن هناك قافلة تجارية خرجت…</h3>
+  <p>علم النبي ﷺ أن هناك قافلة تجارية خرجت من مكة إلى الشام وعلم إنها ستعود مرة أخرى قافلة كبيرة فيها ١٠٠٠ بعير محملة باقتابها واحلاسها واموالها وعليها أبو سفيان بن حرب فأخبر النبي ﷺ أصحابه بهذا وقال لهم خرجوا إلى هذه العير إلى هذه القافلة فأن فيها أموال قريش اموالهم التي سلبت منهم قال لعل الله أن ينفلكموها لعلكم تحصلوا على هذه الأموال فقد سلبت قريش منكم اموالكم فخرج الصحابة ببعض سلاحهم لم يكونوا يتوقعون قتالا فالقافلة تجارية اصلا فلم يخرج منهم إلا ٣٠٠ وبضعة عشر نفرا والاكثرون جلسوا ولم يكن فيهم إلا فارسان الزبير بن العوام والمقداد بن أسود وبعضهم جلس لأن النفير لم يكن عاما خرج الجيش من المدينة جعل النبي ﷺ اللواء لمصعب بن عمير وقسمهم إلى فرقتين المهاجرون والأنصار أما المهاجرون فعليهم علي بن أبي طالب رضي الله عنه وأما الأنصار فعليهم سعد بن معاذ علم بالخبر من أبو سفيان فأرسل رسولا مسرعا إلى مكة يحذرهم أن الأموال ستسلب ولم يكن رسول الله ولا أصحابه يتوقعون هذا فجاءهم الرسول اسمه ضمضم الغفاري أسرع إلى مكة فشق قميصه وصرخ بالناس يا معشر قريش يا معشر قريش اللطيمة اللطيمة فتجمع الناس ما الخبر قال اموالكم مع أبي سفيان قد عرض لها محمد وأصحابه الغوث الغوث فثار الناس في مكة كل منهم يتجهز للقتال ويقولون أيظن محمد وأصحابه إنها ستكون كعير بن الحضرمي أيظن اننا بهذه السهولة تسلب أموالنا والله ليعلمن محمد وأصحابه من القوم وتجهزت مكة كلها بسلاحها ورجالها وقادتها وفرسانها ١٣٠٠ رجل</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">12:52 – 16:26</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s05.mp3" data-label="٥" data-range="12:52–16:26">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كل أشراف قريش خرجوا، تخلف من؟ أبو لهب.…</h3>
+  <p>كل أشراف قريش خرجوا، تخلف من؟ أبو لهب. تعذر بعذر وأرسل مكانه رجلا، أراد أمية بن خلف أن يتخلف فجلس فجاءه عقبة بن أبي معيط صاحبه فقال يا أمية استجمر يعني تطيب وتزين فانما أنت من النساء. قال ولما تقول هذا؟ قال لا يتخلف عن القتال إلا النساء، قال قبحك الله وقبح ما جئت به، فقام أمية وجهز نفسه. لم يبق من السادة والأشراف أحد. جاءهم إبليس بنفسه بصورة سراقة ابن مالك فقال لهم أيها الناس انكم اليوم غالبون وأنا جار لكم من كنانة، كنانة لن تقترب منكم فإنكم اليوم إنكم اليوم منتصرون، أخذ يحرضهم ويشجعهم وينفخ فيهم وإذ زين لهم الشيطان أعمالهم وقال لا غالب لكم اليوم من الناس وإني جار لكم، وإذا بالناس يتشجعون وإذا بهم يتجهزون.</p><p>أبو سفيان وهو يعود بالقافلة كان حذرا متوجسا أرسل بعض المستكشفين في الطرق فإذا به يعلم أن الطريق الرئيسي قطعه محمد وأصحابه. أبو سفيان ماذا فعل؟ اتخذ طريقا آخر طريق الساحل ليفر بالعين وبالقافلة ١٠٠٠ بعير لا يحرسها إلا ٤٠ رجلا لا يستطيعون أن يقفوا أمام محمد وأصحابه. فلتت العير. فأرسل رسولا إلى مكة يخبرهم اننا فلتنا وأن محمدا لم يدركنا، جاء الخبر إلى من؟ إلى كفار قريش وقد جهزوا ١٣٠٠ مقاتل بسلاحهم وعتادهم.</p><p>فلما وصل الخبر إلى قريش أرادت العودة والرجوع. فنفخ فيهم إبليس وشجعهم مرة أخرى تقدموا وقاتلوا فانكم اليوم غالبون هذه فرصتكم، فقام فيهم أبو جهل خطيبا قال والله لا نرجع أبدا بل نسير إلى بدر فنمكن فيها ثلاثة ايام ننحر الجزور نطعم الطعام ونسقي الخمر وتعزف القيان وتسمع بنا العرب ولا تكونوا كالذين خرجوا ولا تكونوا كالذين خرجوا من ديارهم بطرا ورئاء الناس، اهم شيء عندهم السمعة. بطرا ورئاء الناس ويصدون عن سبيل الله، وهكذا خرجت قريش فإذا بالأخنس بن شريق زعيم بني زهرة ينسحب.</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:26 – 19:26</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s06.mp3" data-label="٦" data-range="16:26–19:26">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وانسحب معه ٣٠٠ رجل فبقي ١٠٠٠ مقاتل يتوجهون…</h3>
+  <p>وانسحب معه ٣٠٠ رجل فبقي ١٠٠٠ مقاتل يتوجهون إلى بدر. جيش المسلمين يتحرك. كان يتمنى ويريد أن يدرك عير أبي سفيان لكنه علم أن العير أفلتت وأنه لابد من المواجهة مع جيش أبي جهل والقتال. ولم يكن جيش المسلمين مستعدا لهذا. جمع النبي أصحابه وأهل الراي فيهم قال أشيروا علي أيها القوم ماذا افعل؟ ماذا نصنع؟ رجعنا إلى المدينة هاجمونا فيها وأن واجهناهم لم نكن مستعدين لهذا. كما أخرجك ربك من بيتك بالحق وأن فريقا من المؤمنين لكارهون يجادلونك في الحق بعد ما تبين كأنما يساقون إلى الموت وهم ينظرون.</p><p>أيها القوم أشيروا علي ماذا أصنع وماذا افعل؟ قام أبو بكر فأحسن الكلام فأثنى النبي عليه ثم قام عمر رضي الله عنه فأحسن الكلام فأثنى النبي ﷺ عليه ثم قام المقداد بن عمرو فأحسن الكلام وقال يا رسول الله لا نقول لك كما قال قوم موسى لموسى اذهب أنت وربك فقاتلا إنا هاهنا قاعدون، بل اذهب أنت وربك فقاتلا إنا معكم مقاتلون والله لو سرت بنا حتى برك الغماد لسرنا معك نقاتل دونك يا رسول الله. فسر النبي بهذا لكنه قال أيضا أشيروا علي أيها القوم يريد من؟ يريد الأنصار الثلاثة من المهاجرين وهو يريد رأي الأنصار.</p><p>فالأنصار بايعوا النبي على القتال في المدينة لم يبايعوه على القتال خارج المدينة. أشيروا علي أيها القوم ففهم لهذا سعد بن معاذ قال كانك تريدنا يا رسول الله؟ قال أجل أريدكم انتم. قال يا رسول الله آمنا بك وصدقناك وبايعناك يا رسول الله. بايعناك أي بايعناك على القتال وبايعناك على الإيمان ولك منا السمع والطاعة. هو والله يا رسول الله لو استعرضت بنا هذا البحر</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:26 – 23:06</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s07.mp3" data-label="٧" data-range="19:26–23:06">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فأخذته، لأخذناه معك ما تخلف منا رجل واحد.…</h3>
+  <p>فأخذته، لأخذناه معك ما تخلف منا رجل واحد. سعد بن معاذ تكلم عن نفسه وعن الأنصار جميعا، يقول والله ما تخلف منا رجل واحد. وأنا لنكره أن نلقى العدو غدا، وأنا لصبر في الحرب، صدق عند اللقاء. ولعل الله أن يريك منا خيرا. فسر النبي ﷺ، ثم قال سيروا وأبشروا، فإن الله عز وجل وعدني إحدى الطائفتين. والله لكأني أرى مصارع القوم، لكأني أرى مصارع القوم. وإذ يعدكم الله إحدى الطائفتين أنها لكم وتودون أن غير ذات الشوكة تكون لكم، كان يتمنون عيرا لسفيان.</p><p>ويريد الله أن يحق الحق بكلماته ويقطع دابر الكافرين ليحق الحق ويبطل الباطل ولو كره المجرمون. [إنشاد] وتحرك النبي ﷺ مع جيش المسلمين باتجاه بدر ونزل قريبا من بدر وعسكر النبي ﷺ مع أصحابه ثم ذهب مع صاحبه أبي بكر يستكشفان في مكان ويستطلعان الأمر. فوجد النبي شيخا كبيرا من العرب. فجاءه النبي ﷺ وسأله سؤالا. قال أيها الرجل أخبرنا عن قريش وجيش قريش وأخبرنا عن محمد وأصحابه. فقال الرجل ومن أنتما؟ قال لن نخبرك حتى تخبرنا.</p><p>وسأل النبي عن نفسه وعن أصحابه فيعمي عليه فالحرب خدعة. فسأل الرجل وممن أنتما؟ قالا لن نخبرك حتى تخبرنا. قال أواذعك بذاك؟ قال نعم ذاك بذاك. فقال الرجل العربي وكان عالما خبيرا</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">23:06 – 26:07</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s08.mp3" data-label="٨" data-range="23:06–26:07">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في المسير وفي السفر وفي الطرق وبمشى الناس…</h3>
+  <p>في المسير وفي السفر وفي الطرق وبمشى الناس قال اخبرت أن قريشا خرجت في يوم كذا وكذا فأن كان الذي اخبرني صادقا فهم الآن بمكان كذا أخبر النبي بمكان قريش قال واخبرت أن محمدا وأصحابه خرجوا يوم كذا وكذا فأن كان الذي اخبرني صادقا فهم الآن في مكان كذا وكذا فأخبر النبي بمكانه وأخبره عن مكان قريش ثم ساله أي الرجل العربي الشيخ العربي سال النبي ﷺ قال ممن انتما فقال النبي نحن من ماء نحن من ماء ثم غادر النبي والرجل يسال وأي ماء هذا اهو ماء العراق والنبي ﷺ كان يقصد الماء الذي خلق الانسان منه فكل انسان جاء من ماء فأخبره بهذا ليعمي عليه من هو ومن صاحبه رجع النبي إلى معسكره وإلى جيشه ثم لما امسى المساء أرسل ثلاثة يستطلعون الأمر علي بن أبي طالب الزبير بن العوام سعد بن أبي وقاص أرسل النبي أولئك الثلاثة يستخبرون الأمر ويستكشفون المكان فوصلوا إلى بئر في بدر فوجدوا غلامين يستسقيان من البئر يجلبون ماء من البئر فمسكوهما وألقوا عليهم القبض اثنان غلامان فسئلا من انتما قالوا نحن نسقي لقريش فجاءوا بهما إلى من إلى النبي ﷺ وأصحابه فوجدوا النبي يصلي فمسك الغلامين قالوا لمن تسقيان قال نسقي لقريش فضربوهما قال نسقي لقريش فضربوهما وكان الصحابة لم يكن يريدان هذا الجواب كان يريدون أن يقول الغلامان نحن نسقي لابي سفيان أراد الصحابة ولا زال في قلوبهم أن يحصلوا على جيش وعير أبي سفيان فضربوهما حتى قال الغلامان قالا نحن لابي سفيان فتركهم الصحابة فلما قضى النبي صلاته قال لما صدقاكم ضربتموهما ولما كذباكم تركتموهما هما لقريش ثم جاء النبي يسال الغلامين قال أين القوم قال الغلامان هم وراء هذا الكثيب في العدوة القصوى</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">26:07 – 29:18</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s09.mp3" data-label="٩" data-range="26:07–29:18">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قال وكم القوم؟ قال كثير، قال كم عدتهم؟…</h3>
+  <p>قال وكم القوم؟ قال كثير، قال كم عدتهم؟ قال لا ندري، الغلامان لا يدريان، قال النبي لهما كم ينحران؟ قالوا يوم ينحرون تسعة من الإبل ويوم ينحرون عشرة، فقال النبي لأصحابه هم بين التسعمائة والألف، عرف النبي عدتهم، ثم قال لهما من فيهما من الأشراف؟ فقال الغلامان عتبة وشيبة ابنا ربيعة، أبو البختري، أمية بن خلف، حكيم بن حزام، فلان وفلان، فقال النبي أيها الناس إن مكة ألقت إليكم أفلاذ أكبادها.</p><p>وصل النبي ﷺ إلى بدر مع أصحابه وعسكر عند بئر من الآبار. فقام إليه الحباب بن المنذر فقال يا رسول الله أهذا منزل أنزله الله عز وجل لا نتقدم عليه ولا نتأخر أم هو الرأي والحرب والمكيدة؟ قال بل الرأي والحرب والمكيدة. قال إذا ليس هذا بمنزل يا رسول الله. ننزل عند أدنى بئر من القوم فنغور ما عداه يعني نخرب ما عداه ثم نبني حوضا ونملؤه ماء فنقاتل القوم ونشرب ولا يشربون. فتبسم النبي وقال نعم الرأي.</p><p>الرأي رأيك وأخذ النبي برأيه لأن وأمرهم شورى بينهم. ثم جاء إليه سعد بن معاذ قال يا رسول الله نبني لك عريشا مقرا تجلس فيه ليخطط للمعركة وينظم للمعركة مقرا للقيادة. فاستحسن النبي الرأي فبنوا له مقرا بأبي هو وأمي ﷺ يجلس فيه يخطط للمعركة، ثم جاءت فتية شبيبة من الأنصار يتطوعون لشراسة النبي يلتفون حوله وحول مقر قيادته يحرسونه فهو قائد المعركة وهو إمام هذه الأمة. ثم بعد أن نظم الجيش وأعطى كل واحد منهم مقره مكانه الميمنة الميسرة المقدمة المؤخرة وأعطى كل واحد وظيفته أخذ يرفع المعنويات وقال هذا مصرع فلان غدا إن شاء الله، هذا مصرع فلان غدا إن شاء الله، يبين مصارع القوم وارتفعت المعنويات.</p><p>وفي المقابل</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">29:18 – 33:32</div>
+    <button class="seg-play" type="button" data-src="audio/ep14/s10.mp3" data-label="١٠" data-range="29:18–33:32">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">كفار قريش قد عسكروا قريبا منهم في بدر…</h3>
+  <p>كفار قريش قد عسكروا قريبا منهم في بدر وحاولوا الوصول إلى البئر ليشربوا فلم يستطيعوا وكلما اقترب واحد منهم قتل وكلما أراد رجل منهم أن يشرب صرع إلا حكيم بن حزام لأن الله سيقدر له أنه سيسلم وبات الجيش جيش مكة خائفون وجلون مع أنهم أكثر عددا وأكثر عتادا وعدة وقد جهزوا أنفسهم للقتال أرسلون رجلا منهم اسمه عمير بن وهب يستطلع جيش المسلمين فرجع قالوا ماذا رأيت؟ قال هم ٣٠٠ يزيدون أو يقلون يعني بين هذا العدد ثم قال يا معشر قريش والله لقد رأيت البلايا تحمل المنايا نواجذ يثرب تحمل الموت أي الموت معهم والله لن يموت أحد منهم إلا ويقتل رجلا منكم انظروا للمعنويات فدب الرعب والخوف في الصفوف فقام حكيم بن حزام يريد أن يسحب الجيش يريد أن يتراجع معنويات في الأرض ونفوس خارت قواها فإذا بحكيم يذهب إلى عتبة قال يا عتبة أقنع معي الناس وأخبر الناس لنتراجع فقام عتبة في القوم قال علام تقتلون الناس؟ قال إن يقتل أحد منكم واحدا منهم فلا يزال الرجل ينظر في وجهه طوال حياته قتل ابن عمه أو قتل ابن خاله لم تقتلون دعوا محمدا والعرب سمع أبو جهل بهذا فغضب وقال عن عتبة انتفخ سحره لما رأى محمدا ثم ذهب أبو جهل الخبيث يريد القتال في قلبه حقد على رسول الله فذهب إلى رجل اسمه عامر قتل أخوه قبل هذا قال نظرت إلى ثأرك الآن بعينيك وعتبة يريد أن يضعف الهمم ويخور الجيش فقام عامر إلى الناس وهو يقول وا عمراه وا عمراه يصرخ يتذكر ثأر أخيه فثارت مرة أخرى قواهم وإذا بهم يستعدون للقتال حل الليل أي ليلة؟ ليلة السابع عشر من شهر رمضان وكانت ليلة جمعة من السنة الثانية للهجرة جيش المسلمين عسكر جيش الكافرين عسكر ظل النبي قائما يصلي طوال الليل وأنزل الله على المؤمنين النعاس لتهدأ أنفسهم ثم نزل المطر رحمة على المؤمنين وعذابا على الكافرين إذ يغشيكم النعاس أمنة منه وينزل عليكم من السماء ماء ليطهركم به ويذهب عنكم رجز الشيطان وليربط على قلوبكم ويثبت به الأقدام إنها ليلة صبيحتها أعظم معركة في تاريخ هذه الأمة</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة الرابعة عشرة: السرايا والبعوث قبل بدر»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch13.html"><div class="sira-num">١٣</div><div><b>الحلقة السابقة: بداية المرحلة المدنية</b><small>٣٥:١٩ · ١١ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

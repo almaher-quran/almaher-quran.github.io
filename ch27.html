@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة السابعة والعشرون: معركة تبوك | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-6">السيرة النبوية</a><span>›</span><span>الحلقة السابعة والعشرون</span></div>
+<h1 class="sira-h1">معركة تبوك</h1>
+<div class="sira-meta"><span>الحلقة السابعة والعشرون من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٠:٥٦ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب السادس: حنين وتبوك والوداع</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep27/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s01.mp3" data-label="١" data-range="0:00–2:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في السنة التاسعة من الهجرة، بعد أن دانت…</h3>
+  <p>في السنة التاسعة من الهجرة، بعد أن دانت العرب لرسول الله ﷺ لم يبق إلا دولة الروم. أقرب الدول إلى رسول الله ﷺ. الروم لم يعجبها ما حصل في مؤتة لأن كرامتها قد جرحت فأعدت جيشا عظيما لغزو المدينة. جمعت الروم عشرات الآلاف وتجمع نصارى العرب معهم ليغزو مدينة رسول الله. فسمع النبي بهذا ﷺ فاستنفر الناس ولم يكن من عادته أن يخبرهم أين يتوجهوا في المعارك إلا في هذه المعركة التي سميت معركة تبوك.</p><p>في السنة التاسعة من الهجرة بدأ النفير العام فتجمع الناس من خارج المدينة كلهم يريد القتال مع رسول الله. جاء الآلاف كلهم يريدون الجهاد مع رسول الله. يريدون الجنة عن طريق الجهاد في سبيل الله. تجمع الناس ولم يدر النبي ماذا يصنع لهم فالمؤنة والسلاح لا يكفي لهذه الألوف التي جاءت لتقاتل مع رسول الله. وكان بالإضافة إلى هذا قلة المؤنة، كان الجو حارا والحر شديد. حتى أن النبي ﷺ رد بعض الناس لأنهم ما يملك شيئا يحملهم عليه فأخذوا يبكون.</p><p>يبكون لأنهم ما خرجوا للجهاد مع رسول الله في غزوة تبوك. ولا على الذين إذا ما أتوك لتحملهم</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:41 – 5:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s02.mp3" data-label="٢" data-range="2:41–5:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قل لا أجد ما أحملكم عليه تولوا وأعينهم…</h3>
+  <p>قل لا أجد ما أحملكم عليه تولوا وأعينهم تفيض من الدمع حزنا ألا يجدوا ما ينفقون. فاستنهض رسول الله الهمم: من ينفق؟ من يتبرع ليجهز الجيش؟ وكان لعثمان بن عفان قافلة مئتي بعير محملة يريد أن يسيرها إلى الشام فأرجعها وتبرع بها كلها في سبيل الله. ثم جاء بمئة بعير أخرى وتبرع بها محملة، ثم جاء بألف دينار ونثرها بين رسول الله، فقال النبي له: ما ضر عثمان ما فعل بعد اليوم، ما ضر عثمان ما فعل بعد اليوم.</p><p>جاء عبد الرحمن بن عوف بأموال كثيرة وجاء طلحة بأموال وجاء أبو بكر بماله كل في سبيل الله، قال: يا أبا بكر ما تركت لأهلك؟ قال: تركت لهم الله ورسوله. وجاء عمر بنصف ملكه كله. وتسابق الصحابة حتى من لم يجد إلا القليل تمر جاء به، دريهمات جاء بها. هنا بدأ المنافقون يتكلمون فيقولون للأغنياء أنتم مراؤون، وقالوا للفقراء الذين تصدقوا باليسير: ماذا يغني هذا المال في هذه المعركة؟ الله غني عن [إنشاد]</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">5:28 – 8:28</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s03.mp3" data-label="٣" data-range="5:28–8:28">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أهل الأعذار معذورون، لم يتخلف من أهل الإيمان…</h3>
+  <p>أهل الأعذار معذورون، لم يتخلف من أهل الإيمان إلا ثلاثة. أما بقية المنافقين فإنهم جلسوا فرحين لأنهم ما خرجوا للقتال. جلسوا فرحين أنهم ما خرجوا للجهاد. لو كان عرضا قريبا وسفرا قاصدا لاتبعوك. لم لم يتبعوك؟ ولكن بعدت عليهم الشقة. هكذا كان الجيش يتجهز للسير لمواجهة أعظم دولة في ذلك الزمان إنها دولة الرومان. انطلق جيش المسلمين إلى تبوك ٣٠ ألفا. خلف النبي ﷺ عليا على أهله. فحزن الإمام علي فقد كان بطلا يحب الجهاد في سبيل الله.</p><p>فجاء إلى النبي ﷺ يستأذنه أن يسير معهم. فذكره النبي بقصة هارون مع موسى. قال أما ترضى أن تكون مني بمنزلة هارون من موسى؟ إلا أنه لا نبي بعدي. فإن موسى لما ذهب يكلم ربه خلف هارون على قومه وانطلق الجيش إلى تبوك. العدد كبير حتى أن الثمانية عشر نفرا يتناوبون على البعير الواحد. أصابهم الجوع. أهلكهم العطش. حتى أوراق الأشجار أكلوها رضي الله عنهم. وما فت ذلك من جهدهم وجهادهم حتى سمي ذلك الجيش جيش العسرة.</p><p>لما أصابهم من العسرة فيه. وصل الجيش في طريقه إلى ديار صالح. ديار أوقع الله عز وجل عليهم عذابا وسخطا. ونزل فيهم لعنة من اللعائن. دخلها الصحابة فوجدوا فيها ماء. فأخذوا يشربون فنهاهم النبي ﷺ. قال حتى العجين الذي عجنتموه من هذا الماء فأطعموه للإبل وللدواب ولا تأكلوا منه شيئا. لم؟ لأنها ديار ملعونة. حتى قال النبي ﷺ لا تدخلوا مساكن الذين ظلموا إلا أن تكونوا باكين حتى لا تصيبكم اللعنة.</p><p>حتى لا تنزل عليكم اللعنة التي نزلت في الأمم الذين من قبلكم. مر الصحابة على هذه الديار وعلى هذه الجبال المنحوتة فتذكروا عذاب الله الذي نزل على قوم صالح. ثم انطلق الجيش مرة أخرى.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">8:28 – 11:16</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s04.mp3" data-label="٤" data-range="8:28–11:16">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">أخبر النبي الصحابة قبل أن يصلوا إلى تبوك…</h3>
+  <p>أخبر النبي الصحابة قبل أن يصلوا إلى تبوك أن فيها ماء، فيها عين فلا تمسوها، لكن اثنان من الثلاثين ألفا سبقوا الجيش الإسلامي ووصلوا إلى البئر وشربوا منها، فقال النبي فيهم ما قال ولامهم على فعلهم، ثم لما وصل الصحابة إلى هذه البئر وإلى هذه الماء وكانت الماء ضعيفة جدا، كيف تغني جيشا من ثلاثين ألفا فيه ما فيه من الدواب ومن الإبل ومن الحيوانات والبهائم؟ كيف تغني هذه الماء القليلة هذا الجيش العظيم؟ لكن النبي وضع يديه في هذه الماء ودعا الله عز وجل، فبارك الرب عز وجل في هذا الماء وسقى الجيش كله إنسه وبهائمه حتى رووا.</p><p>فعسكر النبي في تبوك وقام يخطب في الناس خطبة بليغة تأثر الناس بها ورفع بها الهمم، وإذا بالرومان الذين جهزوا جيشا عرمرما لما سمعوا بجيش الإسلام والمسلمين دب الرعب في قلوبهم فتفرقت جيوشهم وانسحب من كان يقف مع الرومان وفروا في الوديان وبين الشعاب فهزم الروم وكفى الله المؤمنين القتال، فعسكر النبي أياما هناك يعلم المسلمين ويذكرهم أحكام دينهم، وجاءت القرى والقبائل المحيطة برؤسائها يعلنون رضوخهم لدولة الإسلام، حتى من لم يدخل في الإسلام رضخ لرسول الله وأدى الجزية لرسول الله، فعرفت الرومان أن دولة الإسلام قادمة لا محالة.</p><p>رجع النبي ﷺ وأصحابه من تبوك منتصرين وكفى الله المؤمنين القتال. في طريق عودته إلى المدينة استغل المنافقون الفرصة وهموا أن ينالوا من النبي ﷺ</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">11:16 – 14:25</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s05.mp3" data-label="٥" data-range="11:16–14:25">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فات اتفقت مجموعة من المنافقين أن يأتوا إلى…</h3>
+  <p>فات اتفقت مجموعة من المنافقين أن يأتوا إلى الرسول فيؤذوه، فعلم بالخبر من كان يمشي مع النبي وهو حذافة حذيفة رضي الله عنه. فإذا به يسمع بالخبر فضربهم بمحجنه ضرب الخيول. فقذف الله في قلوبهم الرعب وفروا هاربين. فأتى إلى النبي ﷺ أخبره بالذي حصل. فناداهم النبي وسألهم فحلفوا بالله أنهم ما قالوا هذا الكلام وما هموا بهذا الأمر، ففضحه الرب عز وجل. يحلفون بالله ما قالوا ولقد قالوا كلمة الكفر وكفروا بعد إسلامهم وهموا بما لم ينالوا.</p><p>وكذلك في طريق عودته إلى المدينة جاءه المنافقون فقالوا يا رسول الله بنينا مسجدا. بنوا مسجدا ليشققوا صف المؤمنين ويفرقوا بينهم. المؤمنون الذين بنوا أول مسجد وهو قباء بنوا في مقابله مسجدا آخر سمي مسجد ضرار. قالوا يا رسول الله تعال صل فيه، ففضحه الرب عز وجل. والذين اتخذوا مسجدا ضرارا وكفرا وتفريقا بين المؤمنين وإرصادا لمن حارب الله من قبل وليحلفن إن أردنا إلا الحسنى والله يشهد إنهم لكاذبون.</p><p>لا تقم فيه أبدا. بل أمر النبي أصحابه أن يذهبوا إلى هذا المسجد ويهدموه لأنه ما أسس على التقوى. رجع النبي إلى المدينة فاستقبله الناس مهللين مكبرين فرحين النساء والصبيان يقولون طلع البدر علينا من ثنيات الوداع. ثم لما دخل النبي المدينة والكل يستقبل أهله وأصحابه ذهب إلى المسجد كعادته فصلى ركعتين وينتظر أهل الأعذار. ما عذرك في التخلف من الغزو؟ جاء المنافقون وكانوا أكثر من ٨٠ رجلا كلهم تخلفوا بلا عذر.</p><p>دخلوا المسجد يكذبون على الرسول. كل واحد منهم يختلق عذرا ويطلب من النبي الاستغفار. وفعلا كان النبي يستغفر لهم يأخذهم على ظاهرهم. يحلفون بالله ليرضوكم والله ورسوله أحق أن يرضوه إن كانوا مؤمنين. بل لما عفا النبي عنهم عاتبه الرب عز وجل فقال له عفا الله عنك لم أذنت لهم حتى يتبين لك الذين صدقوا وتعلم الكاذبين. أي حتى يتميز الصف</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">14:25 – 17:43</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s06.mp3" data-label="٦" data-range="14:25–17:43">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فتعرف المنافق من غيره. هذه غزوة تبوك وما…</h3>
+  <p>فتعرف المنافق من غيره. هذه غزوة تبوك وما جرى فيها، ونصر الله عباده وهابتهم كل الأمم بعد هذه الغزوة. كان من الذين تخلفوا عن هذه الغزوة ثلاثة لم يكونوا من أهل النفاق. كعب بن مالك، هلال بن أمية، مرارة بن الربيع. يقول كعب عن قصته في بداية الغزوة يقول لما دعا النبي الناس للتجهز لهذه الغزوة يقول لم أكن قط أيسر مني في هذه الغزوة. كنت ميسورا وقد ابتعت ناقتين راحلتين. يقول وكنت قد شهدت كل المشاهد إلا بدرا مع رسول الله ﷺ.</p><p>فلما غدا الناس يتجهزون يقول كنت أقول في نفسي أقضي حاجتي وجهازي غدا فإنني أقدر على هذا. وكلما جاء الغدو أذهب لأتجهز فأرجع ولم أقضي شيئا وأقول إنني أقدر على هذا. أستطيع أن أقضي جهازي متى ما أردت. يقول حتى تم جهاز الناس قبل الغزوة. يقول فلما غدا رسول الله مع أصحابه في الجهاد يقول نظرت إليهم فقلت أدركهم بعد يوم أو يومين أستطيع. يقول فلما جاء يوم ويومين الشيطان يسوف له. يقول حتى صعب علي إدراكهم.</p><p>يقول مما زاد في همي وحزني أنني نظرت في المدينة فلم أرى إلا منافقا مغموس النفاق أو صاحب عذر. يقول إلا أنا وقد طابت الثمار والظلال في المدينة. يقول فجلست في همي وغمي وذكرني رسول الله في تبوك. ذكرني فقال لأصحابه ما فعل كعب بن مالك؟ فقام رجل من القوم قال يا رسول الله حبسه برداه والنظر في عطفيه. فقام معاذ بن جبل وقال كذبت بئس ما قلت. والله ما علمنا فيه إلا خيرا. وسكت رسول الله ﷺ. النبي يسأل عن كعب بن مالك وكعب في المدينة جالس ليس له عذر أبدا بل كان ميسور الحال لكنه لم يذهب مع رسول الله.</p><p>يقول فلما علمت أن النبي قد قفل من تبوك إلى المدينة تذكرت الكذب والعذر وأخبرني أهلي ببعض أعذاري. تجهزت بأعذار وقد أوتيت جدلا. يعني أستطيع أن أتعذر بأي عذر. فلما دخل الناس إلى مسجد رسول الله يتعذرون له المنافقون أكثر من ٨٠ رجل. يقول فلما دخلت إلى المسجد فنظر إلي النبي وتبسم تبسم المغضب. متبسم لكن غضبان. فناداني فقال لي تعال يا كعب. يقول فجلست بين يديه فقال لي يا كعب ما الذي خلفك؟</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">17:43 – 20:51</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s07.mp3" data-label="٧" data-range="17:43–20:51">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">ألم تكن قد ابتعثت ظهرك؟ يعني كعب غير…</h3>
+  <p>ألم تكن قد ابتعثت ظهرك؟ يعني كعب غير الناس يأتون ويتعذرون والرسول يستغفر لهم لكن كعب غير. كان النبي يريده معه. قال ما الذي خلفك يا كعب؟ ألم تكن قد ابتعثت ظهرك؟ يقول يا رسول الله والله لو كان غيرك من أهل الدنيا لعلمت أنني أستطيع أن أكذب عليه فأخرج برضاه لكن يوشك أن يسخطك الله علي وقد أوتيت جدلا لكن علمت أنه لن ينجيني إلا الصدق والله ما كنت أيسر ولا أكثر مني قدرة على الذهاب مني في هذه الغزوة ولكن لا عذر لي لا عذر لي يا رسول الله فإذا بالنبي ﷺ يقول أما هذا يقول لأصحابه أما هذا فقد صدق الله أما هذا فقد صدق الله قم يا كعب حتى يقضي الله فيك فإذا بكعب يخرج فيأتيه قومه يقولون ماذا صنعت يا كعب؟ لو أنك قلت له أي عذر فيستغفر لك رسول الله يقول فلا زالوا بي حتى هممت أن أرجع فأكذب عليه فسألت القوم هل فعل مثل فعلي أحد من الناس؟ فذكروا لي رجلين صالحين هلال بن أمية ومرارة بن الربيع يقول فسكت وقلت أصبر حتى يقضي الله في فأمر النبي ألا يكلم أحد من الناس هؤلاء الثلاثة اعتزال تام هجر تام ثلاثة يقول أما صاحبي هلال ومرارة فكان كبيرين في السن فجلسا في بيوتهما أما أنا فكنت أشب القوم وأجلدهم كنت أخالط الناس في الأسواق وأصلي معهم في المسجد ولا يرد أحد منهم السلام علي ولا يكلمني أحد تخيلوا الناس قد حزنوا على الثلاثة لأنهم يعلمون أنهم من أهل الإيمان والصدق ومع هذا منع الجميع حتى من الكلام معهم ومن السلام عليهم يقول كنت أصلي في المسجد فأتعمد الصلاة عند رسول الله فأسلم فلا أسمعه يرد علي السلام فأنظر إلى شفتيه أرى هل يرد علي السلام أم لا من حبه لرسول الله يقول فكنت إذا صليت أعلم أن النبي ينظر إلي فإذا قضيت صلاتي نظرت إليه التفت وأعرض عني تخيل أحب الناس إليه لا يرد عليه السلام ولا يكلمه كل الناس يقول خرجت من همي وغمي ذهبت إلى جدار تسورت حائط لأبي قتادة ابن عم لي ومن أحب الناس إليه يقول دخلت عليه فسلمت عليه فلم يرد السلام مسكته وقلت له أنشدك الله أنشدك الله يا أبا قتادة ألا تعلم أني أحب الله ورسوله؟ ألا تعلم أني أحب الله ورسوله؟</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">20:51 – 23:31</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s08.mp3" data-label="٨" data-range="20:51–23:31">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقول فلا يرد علي. ناشدته بالله ثلاثا حتى…</h3>
+  <p>يقول فلا يرد علي. ناشدته بالله ثلاثا حتى قال وتكلم. انظروا كيف رد. قال: الله ورسوله أعلم. الله ورسوله أعلم. يقول ففاضت عيناي. يقول أخذت أبكي. خرجت من عنده إلى السوق لا يرد علي أحد. يقول فجاءت رسالة من نبطي من الشام يسأل عني. يقول أين كعب بن مالك؟ أين كعب بن مالك؟ فقرأت الرسالة أشار الناس علي. فإذا من زعيم في الشام من رئيس قوم يقول قد بلغنا أن صاحبك قد جفاك. وصل الأمر للشام. ثم قال ولم يجعلك الله بدار هوان ولا مضيعة، فالحق بنا نواسك.</p><p>يقول فلما قرأت الرسالة رميتها في التنور وقلت هذا من البلاء. يقول قضيت أربعين ليلة لا يكلمني أحد. هم وغم. يقول فطرق الباب علي رجل. فتحت الباب فإذا هو رسول رسول الله. قلت ما الخبر؟ ظن أنه الفرج. قال إن رسول الله يأمرك أن تعتزل امرأتك. قلت أفأمرني أن أطلقها؟ قال لا. يقول فأرسلت امرأتي إلى بيت أهلها. يقول وقضينا على هذه الحال خمسين ليلة. حتى الزوجة. يقول قلت إذا أرادني أن أطلقها أطلقها طاعة لرسول الله.</p><p>قال لا. أي فتنة أي بلاء ظل فيه كعب وصاحبيه خمسون ليلة لا يكلمه أحد من الناس ولا يكلم أحدا من الناس. خمسون ليلة ما أصعبها على الثلاثة الذين خلفوا.</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">23:31 – 26:52</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s09.mp3" data-label="٩" data-range="23:31–26:52">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">لا أحد يكلمهم، لا أحد يخالطهم، لا أحد…</h3>
+  <p>لا أحد يكلمهم، لا أحد يخالطهم، لا أحد يجالسهم، لا أحد ينظر إليهم أو حتى يرد السلام عليهم. حتى إذا ضاقت عليهم الأرض بما رحبت وضاقت عليهم أنفسهم وظنوا أن لا ملجأ من الله إلا إليه. يقول كعب بن مالك: حتى إذا مرت ٥٠ ليلة صليت الصبح وقت الفجر، يقول: ثم رقيت سطحا لي وجلست، ماذا كان يفعل؟ لابد أنه كان يلجأ إلى الله عز وجل وكان يتوب إلى الله جل وعلا وكان يستغفر الله، حتى زوجته أمر باعتزالها ٥٠ ليلة، ما أصعبها.</p><p>كان على سطح منزله وقت صلاة الصبح، صلى الناس الصبح، يقول: فجأة سمعت صوتا. [إنشاد] أحدهم راكب مسرع إلي يريد أن يبشرني، أما الآخر يقول: فارتفع على مكان فأخذ يصرخ من بعيد: أبشر يا كعب بن مالك بتوبة الله عليك، أبشر بتوبة الله عليك. يقول: فلما جاء الذي بشرني نزعت ثوبي وأعطيته إياهما من البشارة، يقول: ولم يكن عندي ثوب لأذهب إلى رسول الله، يقول: فاستعرت ثوبين ثم أسرعت. [إنشاد] وإني ما أنسى حال طلحة، يقول: فلما جلست عند النبي نظرت إليه مبتسما، وجهه كأنه فلقة قمر، ينظر إلي فقال: أبشر يا كعب بخير يوم مر عليك منذ ولدتك أمك، هذا أفضل يوم لك في حياتك الدنيا يا كعب.</p><p>فقلت له: يا رسول الله أهو من عندك أم من عند الله؟ قال: [إنشاد]</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">26:52 – 30:56</div>
+    <button class="seg-play" type="button" data-src="audio/ep27/s10.mp3" data-label="١٠" data-range="26:52–30:56">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">[إنشاد] يا أيها الذين آمنوا اتقوا الله وكونوا…</h3>
+  <p>[إنشاد] يا أيها الذين آمنوا اتقوا الله وكونوا مع الصادقين. الصحابة يهنئون الثلاثة، يباركون للثلاثة، يجلسون مع الثلاثة، فرحت المدينة كلها بتوبة الله على أولئك الثلاثة. خمسون ليلة صدقوا في الاختبار، صدقوا مع الله فصدق الله معهم، كانوا صادقين فنجاهم الرب عز وجل، وهكذا انتهت بتوبة سطرت في القرآن وكانت سببها الصدق مع الله ومع رسوله. في هذه السنة حصلت حوادث أخرى، بلغ النبي ﷺ موت النجاشي عظيم الحبشة، الرجل العادل أصحمة، بلغ النبي موته فحزن حزنا أليما شديدا، ثم صلى عليه صلاة الغائب وشرعت صلاة وأيضا في تلك السنة مات رأس النفاق عبد الله بن أبي بن سلول، فاستغفر النبي له، فأنزل الله إن تستغفر لهم سبعين مرة فلن يغفر الله لهم، فقال النبي سأستغفر لهم أكثر من سبعين مرة.</p><p>عبد الله بن أبي الذي آذى رسول الله سنوات طوال، أمر النبي بتغسيله وتكفينه ليصلي عليه، قال عمر: أتصلي على رأس النفاق؟ أتصلي على هذا الرجل الذي فعل وفعل؟ قال: نعم. ورحمة رسول الله بالخلق وبالناس، أرحم الخلق بالخلق. فلما صلى عليه أنزل الله ولا تصل على أحد منهم مات أبدا ولا تقم على قبره إنهم كفروا بالله وبرسوله. أيد القرآن كلام عمر. وفي تلك السنة أيضا رجمت الغامدية، من الغامدية؟ أول ما زنت جاءت إلى رسول الله قالت: يا رسول الله ائت، فطهرني.</p><p>فما رضي النبي، تركها. قال: حتى تلدي. ولدت، جاءت بالولد، يريد النبي أن تتراجع بكلامها رحمة بها، قال: يا رسول الله هذا الولد من الزنا، فطهرني. قال: لا، اذهبي حتى تفطميه. فجاءت بعد سنتين، فطمته وبيدها الطفل وكسرة خبز ياكل منها، قالت: فطمته يا رسول الله، مصرة. فلما رأى النبي إصرارها أخذ الولد منها وأعطاها أحد الصحابة، ثم رجمت الغامدية في تلك السنة. [إنشاد]</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة السابعة والعشرون: معركة تبوك»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch26.html"><div class="sira-num">٢٦</div><div><b>الحلقة السابقة: غزوة حنين</b><small>٣٠:١٧ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>

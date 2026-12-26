@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>سور القرآن الكريم — الماهر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="container">
+  <section class="block">
+    <h2 class="section-title">سور القرآن الكريم</h2>
+    <p class="section-sub">اختر سورة لبدء الحفظ أو المراجعة</p>
+    <div class="searchbar">
+      <input type="text" id="q" placeholder="ابحث باسم السورة… مثل: الكهف">
+      <select id="juz"><option value="">كل الأجزاء</option></select>
+    </div>
+    <div class="surah-grid" id="list"></div>
+    <p class="center muted mt" id="empty" style="display:none">لا توجد سورة بهذا الاسم.</p>
+  </section>
+</div>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+document.getElementById('hdr').innerHTML = AL.renderHeader('/surahs.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+(async () => {
+  const idx = await AL.loadIndex();
+  const juzSel = document.getElementById('juz');
+  for (let j = 1; j <= 30; j++) juzSel.insertAdjacentHTML('beforeend', `<option value="${j}">الجزء ${AL.toAr(j)}</option>`);
+  const list = document.getElementById('list');
+  function render() {
+    const q = AL.normalizeAr(document.getElementById('q').value);
+    const jz = +juzSel.value || 0;
+    const items = idx.surahs.filter(s => {
+      if (q && !AL.normalizeAr(s.name).includes(q) && !AL.normalizeAr(s.en).includes(q)) return false;
+      if (jz && !(s.juzStart <= jz && jz <= s.juzEnd)) return false;
+      return true;
+    });
+    list.innerHTML = items.map(s => {
+      const pct = AL.surahProgress(s.n, s.ayahs);
+      const done = AL.state.surahs[s.n] && AL.state.surahs[s.n].completed;
+      return `<a class="surah-item" href="/surah.html?n=${s.n}" data-juzstart="">
+        <span class="snum">${AL.toAr(s.n)}</span>
+        <div class="sname">${s.name}</div>${AL.lang === 'en' ? `<div class="sen">${s.en} · ${s.tr}</div>` : ''}
+        <div class="smeta"><span data-noi18n>${AL.lang === 'en' ? s.rev : (s.rev === 'Meccan' ? 'مكية' : 'مدنية')}</span><span data-noi18n dir="${AL.lang === 'en' ? 'ltr' : 'rtl'}">${AL.lang === 'en' ? s.ayahs + ' verses' : AL.toAr(s.ayahs) + ' آية'}</span></div>
+        ${done ? '<span class="badge">أتممت حفظها</span>' : pct ? `<div class="progress-wrap mt" style="height:6px"><div class="progress-bar" style="width:${pct}%"></div></div>` : ''}
+      </a>`;
+    }).join('');
+    document.getElementById('empty').style.display = items.length ? 'none' : 'block';
+  }
+  document.getElementById('q').addEventListener('input', render);
+  juzSel.addEventListener('change', render);
+  render();
+})();
+</script>
+</body>
+</html>

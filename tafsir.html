@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>التفسير — الماهر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/tafsir.css">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<div class="tf-wrap">
+  <div class="tf-hero">
+    <div>
+      <div class="tf-sname" id="sname">…</div>
+      <div class="tf-meta" id="smeta"></div>
+    </div>
+    <button class="tf-pick" id="pickbtn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      اختر السورة
+    </button>
+  </div>
+
+  <div class="tf-card" id="card">
+    <div class="tf-top">
+      <span class="tf-chip" id="achip">الآية ١</span>
+      <span class="tf-juz" id="ajuz"></span>
+      <button class="tf-listen" id="listen">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        استمع
+      </button>
+      <button class="tf-reciter" id="recbtn" title="اختر القارئ">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span id="recname">…</span>
+        <span style="font-size:.7em;opacity:.7">▾</span>
+      </button>
+    </div>
+    <div class="tf-ayah l1" id="atext"></div>
+    <div class="tf-sep"></div>
+    <div class="tf-body">
+      <div class="tf-src">
+        <span class="tf-lbl" id="tlbl">التفسير:</span>
+        <span class="tf-name" id="tname">…</span>
+        <span class="tf-chip" id="rangechip" style="display:none"></span>
+      </div>
+      <div class="tf-text" id="ttext"><div class="tf-skel" style="width:92%"></div><div class="tf-skel" style="width:78%"></div></div>
+      <div class="tf-foot" id="tfoot" style="display:none"></div>
+    </div>
+  </div>
+
+  <div class="tf-ctrl">
+    <div class="seg scroll" id="tsel">
+      <button data-k="moyassar" aria-pressed="true">التفسير الميسر</button>
+      <button data-k="mokhtasar" aria-pressed="false">المختصر في التفسير</button>
+      <button data-k="kathir" aria-pressed="false">ابن كثير</button>
+    </div>
+    <div class="seg scroll" id="esel" style="display:none">
+      <button data-k="kathirEn" aria-pressed="true">Ibn Kathir (English)</button>
+    </div>
+    <div class="seg tight" id="lsel">
+      <button data-l="ar" aria-pressed="true">عربي</button>
+      <button data-l="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+  <p style="font-size:.76rem;color:var(--muted);margin:14px 2px 0;line-height:1.7" id="credit"></p>
+</div>
+
+<div class="tf-nav">
+  <div class="tf-prog"><i id="pbar"></i></div>
+  <div class="inner">
+    <button id="prev">→ السابق</button>
+    <span class="tf-count" id="count">١ / ٧</span>
+    <button class="next" id="next">التالي ←</button>
+  </div>
+</div>
+
+<div class="tf-sheet" id="sheet">
+  <div class="veil" id="veil"></div>
+  <div class="panel">
+    <div class="head">
+      <div class="grab"></div>
+      <h3>اختر السورة</h3>
+      <input class="tf-search" id="search" placeholder="ابحث باسم السورة أو رقمها…" autocomplete="off">
+      <div class="tf-filters" id="filters">
+        <button data-f="all" aria-pressed="true">الكل</button>
+        <button data-f="Meccan" aria-pressed="false">مكية</button>
+        <button data-f="Medinan" aria-pressed="false">مدنية</button>
+      </div>
+    </div>
+    <div class="tf-list" id="list"></div>
+  </div>
+</div>
+
+<div class="tf-sheet" id="recsheet">
+  <div class="veil" id="recveil"></div>
+  <div class="panel">
+    <div class="head">
+      <div class="grab"></div>
+      <h3>اختر القارئ</h3>
+      <p style="text-align:center;color:var(--muted);font-size:.8rem;margin:0 0 6px">التلاوة آية بآية</p>
+    </div>
+    <div class="tf-list" id="reclist"></div>
+  </div>
+</div>
+
+<audio id="audio" preload="none"></audio>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  const p = new URLSearchParams(location.search);
+  let S = Math.min(114, Math.max(1, +(p.get('s')||1)));
+  let A = Math.max(1, +(p.get('a')||1));
+  let TK = p.get('t') || (AL.state.settings.tafsir || 'moyassar');
+  let LANG = p.get('lang')==='en' ? 'en' : 'ar';
+  const ENK = 'kathirEn';
+  let idx=null, surah=null, taf=null, trEn=null, filter='all';
+  const API='https://api.quran.com/api/v4/tafsirs/';
+  const SRC = {
+    moyassar:  {name:'التفسير الميسر',        dir:'arabic_moyassar',  kind:'ayah',  credit:'التفسير الميسر — المجمع'},
+    mokhtasar: {name:'المختصر في التفسير',    dir:'arabic_mokhtasar', kind:'ayah',  credit:'المختصر في التفسير — مركز تفسير'},
+    kathir:    {name:'تفسير ابن كثير',        live:14,  kind:'block', credit:'تفسير ابن كثير — الحافظ ابن كثير'},
+    kathirEn:  {name:'Ibn Kathir (Abridged)', live:169, kind:'block', credit:'Ibn Kathir (Abridged)'},
+    maarifEn:  {name:"Ma'arif al-Qur'an",     live:168, kind:'block', credit:"Ma'arif al-Qur'an — Mufti Muhammad Shafi"},
+    rwwad:     {name:'ترجمة معاني الآية',      dir:'en_rwwad', kind:'ayah', credit:'ترجمة معاني القرآن — Rowwad Translation Center'}
+  };
+  const $ = id => document.getElementById(id);
+  const pad3 = n => String(n).padStart(3,'0');
+  const ar = n => AL.toAr(n);
+
+  document.getElementById('hdr').innerHTML = AL.renderHeader('/surahs.html');
+  document.getElementById('ftr').innerHTML = AL.renderFooter();
+  if(!SRC[TK] || SRC[TK].live) TK = 'moyassar';
+
+  const audio = $('audio');
+  let playing=false;
+  const cache = {};
+  const AYAH_RECITERS = AL.RECITERS.filter(r => r.type !== 'surah');
+  let REC = (AL.state.settings.tafsirReciter && AYAH_RECITERS.some(r => r.id === AL.state.settings.tafsirReciter))
+    ? AL.state.settings.tafsirReciter
+    : (AYAH_RECITERS.some(r => r.id === AL.state.settings.reciter) ? AL.state.settings.reciter : AYAH_RECITERS[0].id);
+  const recOf = id => AYAH_RECITERS.find(r => r.id === id) || AYAH_RECITERS[0];
+  const SHORT = {'ar.alafasy':'العفاسي','husary-muallim':'الحصري (المعلم)','minshawi-muallim':'المنشاوي (المعلم)','ar.mahermuaiqly':'المعيقلي','ar.muhammadayyoub':'أيوب','ar.yasserdossari':'الدوسري'};
+  const shortOf = id => SHORT[id] || recOf(id).name;
+
+  async function boot(){
+    idx = await AL.loadIndex();
+    buildList();
+    await loadSurah(S, A);
+  }
+
+  async function loadSurah(n, a){
+    S = n;
+    surah = await AL.loadSurah(S);
+    A = Math.min(Math.max(1, a||1), surah.ayahs.length);
+    const meta = idx.surahs[S-1];
+    $('sname').textContent = surah.name;
+    $('smeta').textContent = `${meta.rev==='Meccan'?'مكية':'مدنية'} • ${ar(surah.ayahs.length)} آية • الجزء ${ar(meta.juzStart)}${meta.juzEnd!==meta.juzStart?'–'+ar(meta.juzEnd):''}`;
+    document.title = `${surah.name} — التفسير — الماهر`;
+    await loadTafsir();
+    render();
+  }
+
+  const curKey = () => LANG==='en' ? ENK : TK;
+
+  function cleanHtml(t){
+    let s = String(t||'');
+    s = s.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi,'');
+    s = s.replace(/<li[^>]*>/gi,'\n• ');
+    s = s.replace(/<\/(p|div|h[1-6]|li|tr|blockquote)>|<br\s*\/?>/gi,'\n');
+    s = s.replace(/<[^>]+>/g,'');
+    s = s.replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
+    s = s.replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n');
+    return s.trim();
+  }
+
+  async function fetchLive(id, n){
+    const rows=[]; let page=1;
+    while(page<=30){
+      const r = await fetch(`${API}${id}/by_chapter/${n}?per_page=50&page=${page}`);
+      if(!r.ok) break;
+      const d = await r.json();
+      rows.push(...(d.tafsirs||[]));
+      const nxt = (d.pagination||{}).next_page;
+      if(!nxt) break;
+      page = nxt;
+    }
+    const blocks=[];
+    for(const r of rows){
+      const a = +(r.verse_key||'').split(':')[1];
+      const txt = cleanHtml(r.text);
+      if(!a) continue;
+      const last = blocks[blocks.length-1];
+      if(last && last.t===txt && last.to===a-1) last.to=a;
+      else blocks.push({f:a,to:a,t:txt});
+    }
+    return {sura:n, blocks};
+  }
+
+  async function fetchTaf(key, n){
+    const ck = key+'/'+n;
+    if(cache[ck]!==undefined) return cache[ck];
+    const src = SRC[key];
+    try{
+      if(src.live){ cache[ck] = await fetchLive(src.live, n); return cache[ck]; }
+      const r = await fetch(`/data/tafsir/${src.dir}/${pad3(n)}.json`,{cache:'force-cache'});
+      cache[ck] = r.ok ? await r.json() : null;
+    }catch(e){ cache[ck]=null; }
+    return cache[ck];
+  }
+
+  async function loadTafsir(){
+    taf = await fetchTaf(curKey(), S);
+    trEn = null;
+  }
+
+  function pickText(src, key){
+    if(!src) return {t:'',f:'',from:0,to:0};
+    if(SRC[key].kind==='ayah'){
+      const row = src.ay ? (src.ay.find(x=>x.n===A) || src.ay[A-1]) : null;
+      return row ? {t:row.t||'', f:row.f||'', from:A, to:A} : {t:'',f:'',from:0,to:0};
+    }
+    const b = (src.blocks||[]).find(x=>x.f<=A && A<=x.to);
+    return b ? {t:b.t||'', f:'', from:b.f, to:b.to} : {t:'',f:'',from:0,to:0};
+  }
+
+  async function render(){
+    const ay = surah.ayahs[A-1];
+    const key = curKey();
+    $('achip').textContent = `الآية ${ar(A)}`;
+    $('ajuz').textContent = `الجزء ${ar(ay.juz)} • صفحة ${ar(ay.page)}`;
+    $('atext').textContent = ay.text;
+    const len = (ay.text||'').length;
+    $('atext').className = 'tf-ayah ' + (len>420?'l4':len>260?'l3':len>150?'l2':'l1');
+    $('tname').textContent = SRC[key].name;
+    $('tlbl').textContent = LANG==='en' ? 'Tafsir' : 'التفسير:';
+    const row = pickText(taf, key);
+    $('ttext').setAttribute('dir', LANG==='en'?'ltr':'rtl');
+    if(row.t){
+      $('ttext').innerHTML = escapeHtml(row.t).replace(/\n/g,'<br>');
+    } else if(LANG==='en'){
+      $('ttext').innerHTML = '<span style="color:var(--muted)">No commentary for this ayah in the English abridged edition.</span>'
+        + '<div id="trbox" style="margin-top:14px;padding-top:12px;border-top:1px dashed rgba(227,207,171,.9);color:var(--ink2)"><span style="display:block;font-size:.78rem;color:var(--muted);margin-bottom:6px">Meaning of the ayah (not a commentary) — Rowwad Translation Center</span><span id="trtext">…</span></div>'
+        + '<button class="tf-fallback" id="toar">Open the Arabic commentary for this ayah</button>';
+      const t = await fetchTaf('rwwad', S);
+      const r2 = pickText(t, 'rwwad');
+      const el = document.getElementById('trtext');
+      if(el) el.textContent = r2.t || '—';
+      const bo = document.getElementById('toar');
+      if(bo) bo.onclick = async ()=>{ LANG='ar'; TK='kathir'; await switching(); };
+    } else {
+      $('ttext').innerHTML = '<span style="color:var(--muted)">لا يوجد تفسير مستقل لهذه الآية في هذه النسخة. جرّب «التفسير الميسر» أو «المختصر».</span>';
+    }
+    if(row.to>row.from){ $('rangechip').style.display='inline-block'; $('rangechip').textContent = `يغطي الآيات ${ar(row.from)}–${ar(row.to)}`; }
+    else $('rangechip').style.display='none';
+    if(row.f){ $('tfoot').style.display='block'; $('tfoot').textContent = row.f; } else $('tfoot').style.display='none';
+
+    $('count').textContent = `${ar(A)} / ${ar(surah.ayahs.length)}`;
+    $('prev').disabled = (A<=1 && S<=1);
+    $('next').disabled = (A>=surah.ayahs.length && S>=114);
+    $('pbar').style.width = (A/surah.ayahs.length*100).toFixed(1)+'%';
+    $('tsel').style.display = LANG==='en' ? 'none' : '';
+    $('esel').style.display = LANG==='en' ? '' : 'none';
+    [...$('tsel').children].forEach(b=>b.setAttribute('aria-pressed', LANG==='ar' && b.dataset.k===TK));
+    [...$('esel').children].forEach(b=>b.setAttribute('aria-pressed', LANG==='en' && b.dataset.k===ENK));
+    [...$('lsel').children].forEach(b=>b.setAttribute('aria-pressed', b.dataset.l===LANG));
+    $('credit').textContent = SRC[key].credit;
+    $('recname').textContent = shortOf(REC);
+    history.replaceState(null,'',`?s=${S}&a=${A}&t=${TK}${LANG==='en'?'&lang=en&et='+ENK:''}`);
+    stopAudio();
+  }
+  function escapeHtml(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+  function stopAudio(){ try{ audio.pause(); }catch(e){} playing=false; $('listen').classList.remove('on'); }
+
+  $('listen').onclick = ()=>{
+    if(playing){ stopAudio(); return; }
+    const rec = recOf(REC);
+    const ay = surah.ayahs[A-1];
+    audio.src = AL.audioUrl(rec, S, ay);
+    audio.play().then(()=>{ playing=true; $('listen').classList.add('on'); }).catch(()=>{});
+  };
+  audio.onended = stopAudio;
+  audio.onerror = stopAudio;
+
+  async function go(d){
+    const n = A + d;
+    if(n<1){ if(S>1){ await loadSurah(S-1, 9999); window.scrollTo({top:0,behavior:'smooth'}); } return; }
+    if(n>surah.ayahs.length){ if(S<114){ await loadSurah(S+1, 1); window.scrollTo({top:0,behavior:'smooth'}); } return; }
+    A = n; await loadTafsir(); await render(); window.scrollTo({top:0,behavior:'smooth'});
+  }
+  $('prev').onclick = ()=>go(-1);
+  $('next').onclick = ()=>go(1);
+  document.addEventListener('keydown', e=>{
+    if($('sheet').classList.contains('open')) return;
+    if(e.key==='ArrowLeft') go(1);
+    if(e.key==='ArrowRight') go(-1);
+  });
+  let tx=0;
+  $('card').addEventListener('touchstart', e=>{ tx=e.touches[0].clientX; }, {passive:true});
+  $('card').addEventListener('touchend', e=>{
+    const dx = e.changedTouches[0].clientX - tx;
+    if(Math.abs(dx)>70) go(dx>0?-1:1);
+  }, {passive:true});
+
+  async function switching(){ $('ttext').innerHTML = '<div class="tf-skel" style="width:92%"></div><div class="tf-skel" style="width:78%"></div>'; await loadTafsir(); await render(); $('card').scrollIntoView({behavior:'smooth',block:'start'}); }
+
+  $('tsel').onclick = async e=>{
+    const b = e.target.closest('button'); if(!b) return;
+    TK = b.dataset.k; AL.state.settings.tafsir = TK; AL.save();
+    await switching();
+  };
+  $('esel').onclick = async e=>{
+    const b = e.target.closest('button'); if(!b) return;
+    await switching();
+  };
+  $('lsel').onclick = async e=>{
+    const b = e.target.closest('button'); if(!b) return;
+    LANG = b.dataset.l;
+    await switching();
+  };
+
+  const sheet=$('sheet'), list=$('list'), search=$('search');
+  const recsheet=$('recsheet'), reclist=$('reclist');
+  function buildReciters(){
+    reclist.innerHTML = AYAH_RECITERS.map(r=>`
+      <div class="tf-row${r.id===REC?' cur':''}" data-id="${r.id}">
+        <div class="tf-num" style="background:${r.id===REC?'var(--gold)':'var(--green-soft)'};color:${r.id===REC?'#152a21':'var(--green)'}">
+          ${r.id===REC?'✓':''}
+        </div>
+        <div style="flex:1"><div class="tf-rn">${r.name}</div></div>
+      </div>`).join('');
+  }
+  $('recbtn').onclick = ()=>{ buildReciters(); recsheet.classList.add('open'); };
+  $('recveil').onclick = ()=>recsheet.classList.remove('open');
+  reclist.onclick = e=>{
+    const r = e.target.closest('.tf-row'); if(!r) return;
+    REC = r.dataset.id;
+    AL.state.settings.tafsirReciter = REC; AL.save();
+    recsheet.classList.remove('open');
+    stopAudio();
+    $('recname').textContent = shortOf(REC);
+  };
+  function buildList(){
+    const raw = (search.value||'').trim();
+    const q = AL.normalizeAr(raw);
+    const rows = idx.surahs.filter(s=>{
+      if(filter!=='all' && s.rev!==filter) return false;
+      if(!q) return true;
+      return AL.normalizeAr(s.name).includes(q) || String(s.n)===q || (s.en||'').toLowerCase().includes(raw.toLowerCase());
+    });
+    list.innerHTML = rows.map(s=>`
+      <div class="tf-row${s.n===S?' cur':''}" data-n="${s.n}">
+        <div class="tf-num">${ar(s.n)}</div>
+        <div style="flex:1">
+          <div class="tf-rn">${s.name}</div>
+          <div class="tf-rm">${s.en} • <b>${ar(s.ayahs)}</b> آية • ${s.rev==='Meccan'?'مكية':'مدنية'}</div>
+        </div>
+      </div>`).join('') || '<p style="text-align:center;color:var(--muted);padding:26px">لا نتائج</p>';
+  }
+  $('pickbtn').onclick = ()=>{ sheet.classList.add('open'); buildList(); setTimeout(()=>search.focus(),80); };
+  $('veil').onclick = ()=>sheet.classList.remove('open');
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ sheet.classList.remove('open'); recsheet.classList.remove('open'); } });
+  search.oninput = buildList;
+  $('filters').onclick = e=>{
+    const b=e.target.closest('button'); if(!b) return;
+    filter=b.dataset.f;
+    [...$('filters').children].forEach(x=>x.setAttribute('aria-pressed', x===b));
+    buildList();
+  };
+  list.onclick = e=>{
+    const r = e.target.closest('.tf-row'); if(!r) return;
+    sheet.classList.remove('open'); search.value='';
+    loadSurah(+r.dataset.n, 1); window.scrollTo({top:0,behavior:'smooth'});
+  };
+
+  boot();
+})();
+</script>
+</body>
+</html>

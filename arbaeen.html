@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script src="/assets/splash.js"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<title>دورة الأربعين النووية — الماهر</title>
+<meta name="description" content="دورة الأربعين النووية: ٤٢ حديثًا، لكل حديث درس وأسئلة، ولا يُفتح الحديث التالي حتى تنجح بـ٨٠٪، وشهادة إتمام في الآخر.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.pcard{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);margin:14px 0}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.prow b{color:#0F3A2F;font-size:1.05rem}
+.prow span{color:#8A6414;font-weight:800}
+.pbar{height:12px;border-radius:999px;background:#EADCC4;overflow:hidden}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,#D4A73A,#A4663F);border-radius:999px;transition:width .4s}
+.hlist{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.hcard{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow);cursor:pointer;text-align:right;width:100%;font:inherit;color:inherit}
+.hcard:active{transform:scale(.995)}
+.hcard .hno{flex:0 0 40px;height:40px;border-radius:50%;background:#0F3A2F;color:#E8C66A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem}
+.hcard .htt{flex:1;font-weight:700;color:#0F3A2F;font-size:.98rem;line-height:1.5}
+.hcard .hst{flex:0 0 auto;font-size:.72rem;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.hst.done{background:#e7efe3;color:#1c6a4f}
+.hst.open{background:#FFF3CF;color:#8A6414;border:1px solid #D4A73A}
+.hst.lock{background:#EFE6D6;color:#8a7c64}
+.hsub{display:block;margin-top:4px;font-size:.7rem;font-weight:700;color:#6b3f7a;background:#F3E8F7;border:1px solid #C9A7D6;border-radius:999px;padding:2px 9px;width:fit-content}
+.hcard.locked{opacity:.62}
+.hcard.locked .hno{background:#8a7c64}
+#q{width:100%;padding:12px 14px;border:1px solid var(--card-border);border-radius:12px;font:inherit;background:#fff;margin-top:12px}
+.lsn{max-width:780px;margin:0 auto}
+.back{display:inline-block;margin:12px 0 4px;color:#8A6414;font-weight:700;text-decoration:none}
+.ltxt{font-family:'Amiri','Amiri Quran',serif;font-size:1.35rem;line-height:2.2;color:#0F3A2F;background:#FFF9EC;border:1px solid var(--card-border);border-radius:14px;padding:16px 18px;margin:14px 0 8px}
+.tk{font-size:.88rem;color:#6b5a48;margin-bottom:10px}
+.wtab{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:.92rem}
+.wtab td{border-bottom:1px dashed #D8C7AC;padding:7px 6px;vertical-align:top}
+.wtab td:first-child{font-weight:800;color:#7B5333;width:34%;white-space:nowrap}
+.lsn h3{color:#0F3A2F;margin:18px 0 6px;font-size:1.1rem}
+.lsn h4{color:var(--copper);margin:14px 0 4px}
+.lsn ul{margin:4px 0 0;padding-inline-start:20px;line-height:1.9}
+.src{margin-top:12px;font-size:.8rem;color:#7a6a55;border-top:1px dashed #D8C7AC;padding-top:8px}
+.aud{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 4px}.aud button{font:inherit;font-size:.9rem;font-weight:700;background:#D4A73A;color:#152a21;border:0;border-radius:999px;padding:6px 16px;cursor:pointer}.aud button.on{background:#0F3A2F;color:#E8C66A}.aud small{color:#7a6a55;font-size:.78rem}
+.rdr{margin:8px 2px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.rdr select{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--card-border);background:#fff}
+.qz{margin-top:22px;border-top:2px solid var(--card-border);padding-top:16px}
+.qz .qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.qz .qhead h3{margin:0}
+.qcard{background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:14px 16px;margin:12px 0}
+.qcard .qq{font-weight:800;color:#0F3A2F;margin-bottom:10px;line-height:1.7}
+.opt{display:flex;align-items:flex-start;gap:9px;padding:9px 10px;border:1px solid #E3CFAB;border-radius:11px;margin:7px 0;cursor:pointer;background:#FFFDF7;font-size:.95rem;line-height:1.6}
+.opt input{margin-top:3px;accent-color:#0F3A2F}
+.opt.sel{border-color:#0F3A2F;background:#F2F7F1}
+.opt.ok{border-color:#1c6a4f;background:#e7efe3}
+.opt.bad{border-color:#a4663f;background:#f8ece3}
+.qres{margin-top:14px;border-radius:14px;padding:14px 16px;display:none}
+.qres.pass{display:block;background:#e7efe3;color:#1c6a4f}
+.qres.fail{display:block;background:#f8ece3;color:#a4663f}
+.qres b{font-size:1.15rem}
+.qres p{margin:6px 0 0;line-height:1.8}
+.guestbox{background:#FFF3CF;border:1px solid #D4A73A;border-radius:14px;padding:14px 16px;margin-top:14px;color:#6b4d0c;line-height:1.8}
+.certbox{background:linear-gradient(180deg,#FFFDF7,#FFF6E3);border:1.5px solid #D4A73A;border-radius:16px;padding:18px;margin:16px 0;text-align:center}
+.certbox h3{margin:0 0 6px;color:#0F3A2F}
+.certbox .code{font-size:1.3rem;font-weight:800;letter-spacing:2px;direction:ltr;background:#fffdf7;border:1.5px dashed #D4A73A;border-radius:12px;padding:12px;margin:12px 0}
+.certbox input{width:100%;margin:6px 0;padding:11px 13px;border:1px solid #d8c39c;border-radius:12px;font:inherit;background:#fff}
+.btnline{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div><div id="hdr"></div>
+<div class="container"><section class="block" style="max-width:780px;margin:0 auto" id="app">
+<div id="loading" class="center muted" style="padding:40px 0">بنحمّل الأربعين…</div>
+</section></div>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+document.getElementById('hdr').innerHTML = AL.renderHeader('/arbaeen.html');
+document.getElementById('ftr').innerHTML = AL.renderFooter();
+const esc = s => String(s).replace(/[<>&"]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const fmtDate = iso => { const m = String(iso || '').match(/(\d{4})-(\d{2})-(\d{2})/); return m ? AL.toAr(+m[3]) + ' ' + AR_MONTHS[+m[2] - 1] + ' ' + AL.toAr(m[1]) : (iso || ''); };
+const app = document.getElementById('app');
+let items = [], AUD = null, me = null, progress = {}, cert = null;
+let CERT_TITLE = 'شهادة إتمام'; // من /data/arb-config.json — مكان واحد لتغيير مسمّى الشهادة
+const passed = n => !!progress[n];
+const isOpen = n => n === 1 || passed(n - 1);
+const passedCount = () => Object.keys(progress).filter(n => passed(+n)).length;
+const TOTAL = () => items.length; // ٥٠: ٤٢ النووية + ٨ زيادات ابن رجب
+const qs = new URLSearchParams(location.search);
+const aud = new Audio(); aud.preload = 'none';
+let curN = 0, curEnd = 0;
+function curReader() { return AUD && AUD.readers[localStorage.getItem('al_nreader')] ? localStorage.getItem('al_nreader') : (AUD ? Object.keys(AUD.readers)[0] : null); }
+function audioBox(n) {
+  if (!AUD) return '';
+  const r = AUD.readers[curReader()], seg = r.starts[n]; if (!seg) return '';
+  return `<div class="aud"><button type="button" data-aud="${n}">▶ استمع للحديث</button><small>قراءة ${esc(r.title)}</small></div>`;
+}
+function stopAud() { aud.pause(); curN = 0; document.querySelectorAll('.aud button.on').forEach(b => { b.classList.remove('on'); b.textContent = '▶ استمع للحديث'; }); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-aud]'); if (!b || !AUD) return;
+  const n = +b.dataset.aud;
+  if (curN === n && !aud.paused) { stopAud(); return; }
+  stopAud();
+  const r = AUD.readers[curReader()], seg = r.starts[n];
+  if (r.clips) { curN = n; curEnd = 1e9; aud.src = r.clips + String(n).padStart(2, '0') + '.mp3'; aud.dataset.rd = ''; aud.play().catch(() => stopAud()); b.classList.add('on'); b.textContent = '■ إيقاف'; return; }
+  if (!aud.src || aud.dataset.rd !== curReader()) { aud.src = r.url; aud.dataset.rd = curReader(); }
+  curN = n; curEnd = seg[1];
+  const go = () => { aud.currentTime = seg[0]; aud.play().catch(() => stopAud()); };
+  if (aud.readyState >= 1) go(); else { aud.addEventListener('loadedmetadata', go, { once: true }); aud.load(); }
+  b.classList.add('on'); b.textContent = '■ إيقاف';
+});
+aud.addEventListener('timeupdate', () => { if (curN && aud.currentTime >= curEnd) stopAud(); });
+aud.addEventListener('ended', stopAud);
+
+function renderList() {
+  const cnt = passedCount();
+  const done = cnt === TOTAL();
+  app.innerHTML = `
+    <h2 class="section-title">الأربعون النووية</h2>
+    <p class="section-sub">أحاديث جمعها الإمام النووي رحمه الله، وزاد عليها ابن رجب ثمانية في «جامع العلوم والحكم» حتى صارت خمسين. لكل حديث درس وأسئلة، والنجاح ٨٠٪، ولا يُفتح الحديث التالي حتى تنجح فيه.</p>
+    <div class="pcard">
+      <div class="prow"><b>تقدمك</b><span>${AL.toAr(cnt)} / ${AL.toAr(TOTAL())}</span></div>
+      <div class="pbar"><i style="width:${Math.round(cnt / TOTAL() * 100)}%"></i></div>
+      ${me ? '' : '<p class="muted" style="margin:10px 0 0;font-size:.88rem">سجّل دخولك عشان يتحفظ تقدمك وتقدر تحل الأسئلة. <a href="https://almaher-quran.pages.dev/account">تسجيل الدخول</a></p>'}
+    </div>
+    ${(done || qs.get('certdemo')) ? certSection() : ''}
+    <input id="q" type="search" placeholder="ابحث برقم الحديث أو كلمة فيه…" aria-label="بحث">
+    <div class="hlist" id="hlist"></div>`;
+  const qEl = document.getElementById('q');
+  qEl.addEventListener('input', paintCards);
+  paintCards();
+  wireCert();
+}
+function paintCards() {
+  const norm = s => String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+  const q = norm((document.getElementById('q').value || '').trim());
+  const list = document.getElementById('hlist');
+  list.innerHTML = items.map(h => {
+    const open = me ? isOpen(h.n) : true;
+    const st = passed(h.n) ? '<span class="hst done">خلصت ✓</span>' : open ? '<span class="hst open">متاح</span>' : '<span class="hst lock">مقفول</span>';
+    const add = h.added ? '<span class="hsub">زيادة ابن رجب</span>' : '';
+    const show = !q || String(h.n) === q.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)) || norm(h.title + ' ' + h.text).includes(q);
+    return show ? `<button type="button" class="hcard${open ? '' : ' locked'}" data-n="${h.n}"><span class="hno">${AL.toAr(h.n)}</span><span class="htt">${esc(h.title)}${add}</span>${st}</button>` : '';
+  }).join('') || '<p class="muted center">لا نتائج.</p>';
+  list.querySelectorAll('.hcard').forEach(c => c.onclick = () => {
+    const n = +c.dataset.n;
+    if (me && !isOpen(n)) { flash('اتعدِّ الحديث اللي قبله الأول'); return; }
+    location.href = '/arbaeen?n=' + n;
+  });
+}
+function flash(msg) {
+  const d = document.createElement('div');
+  d.textContent = msg;
+  d.style.cssText = 'position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#0F3A2F;color:#F8F3E2;padding:10px 18px;border-radius:999px;font-size:.9rem;z-index:100;box-shadow:0 8px 20px rgba(0,0,0,.25)';
+  document.body.appendChild(d);
+  setTimeout(() => d.remove(), 2200);
+}
+function certSection() {
+  if (qs.get('certdemo')) {
+    return `<div class="certbox"><span class="hsub" style="margin:0 auto 8px">معاينة</span><h3>${esc(CERT_TITLE)}</h3>
+      <p style="margin:4px 0">اسم الطالب</p>
+      <p class="muted" style="margin:4px 0">أتمّ حفظ وفهم أحاديث الأربعين النووية وزيادات ابن رجب الخمسين، بتاريخ ${fmtDate('2026-12-06')}</p>
+      <div class="code">ARB-0000-0000</div>
+      <div class="btnline"><a class="btn btn-gold btn-small" href="/cert?demo=1">شوف شكل الشهادة</a></div>
+      <p class="muted" style="font-size:.85rem">الشهادة بتتفتح فعليًا بعد ما تخلّص الخمسين حديث، وكودها بيتأكد من صفحة التحقق.</p></div>`;
+  }
+  if (!cert) {
+    const nm = (me && me.name) ? esc(me.name) : '';
+    if (!nm) {
+      return `<div class="certbox"><h3>مبروك، كمّلت الأربعين حديث 🎉</h3>
+        <p class="muted" style="margin:6px 0 10px">الشهادة بتطلع بالاسم المسجل في حسابك. حسابك لسه من غير اسم — اكتبه مرة واحدة وهنطلّعلك الشهادة على طول.</p>
+        <div class="btnline"><a class="btn btn-gold" href="https://almaher-quran.pages.dev/account.html">اكتب اسمك في حسابك</a></div></div>`;
+    }
+    return `<div class="certbox"><h3>مبروك، كمّلت الأربعين حديث 🎉</h3>
+      <p class="muted" style="margin:6px 0 10px">الشهادة هتطلع باسمك المسجل في حسابك: <b style="color:var(--green-dark,#0b2e26)">${nm}</b> — وهنطلّعلك كود تحقق تقدر تتأكد منه في أي وقت. لو عايز تغيّره، عدّله من <a href="https://almaher-quran.pages.dev/account.html">صفحة حسابك</a>.</p>
+      <div class="btnline"><button class="btn btn-gold" id="cgo" type="button">استخرج ${esc(CERT_TITLE)}</button></div>
+      <p class="muted" id="cmsg" style="font-size:.85rem;margin-top:8px"></p></div>`;
+  }
+  return `<div class="certbox"><h3>${esc(CERT_TITLE)}</h3>
+    <p style="margin:4px 0">${esc(cert.name)}</p>
+    <p class="muted" style="margin:4px 0">أتمّ حفظ وفهم أحاديث الأربعين النووية وزيادات ابن رجب الخمسين، بتاريخ ${esc(fmtDate(cert.issued_at))}</p>
+    <div class="code">${esc(cert.code)}</div>
+    <div class="btnline"><a class="btn btn-gold btn-small" href="/cert?code=${encodeURIComponent(cert.code)}">عرض الشهادة وتحميلها</a><a class="btn btn-ghost btn-small" href="/shahada?code=${encodeURIComponent(cert.code)}">التحقق منها</a></div></div>`;
+}
+function wireCert() {
+  const go = document.getElementById('cgo'); if (!go) return;
+  go.onclick = async () => {
+    go.disabled = true;
+    try {
+      const r = await AL.fetchJSON('/api/arb/cert', { method: 'POST', body: '{}' });
+      if (r.error) { document.getElementById('cmsg').textContent = r.error; go.disabled = false; return; }
+      cert = r.cert; renderList();
+    } catch (e) { document.getElementById('cmsg').textContent = 'حصل خطأ، جرّب تاني'; go.disabled = false; }
+  };
+}
+
+let attempt = null;
+function renderLesson(n) {
+  const h = items[n - 1];
+  if (!h) { location.href = '/arbaeen'; return; }
+  if (me && !isOpen(n)) { location.href = '/arbaeen'; return; }
+  attempt = null;
+  app.innerHTML = `<div class="lsn">
+    <a class="back" href="/arbaeen">→ الأربعون النووية</a>
+    <h2 class="section-title" style="margin-bottom:2px">الحديث ${AL.toAr(n)}: ${esc(h.title)}</h2>
+    <p class="section-sub">${passed(n) ? 'عدّيت الحديث ده — تقدر تعيد المحاولة في أي وقت.' : 'اقرأ الحديث والشرح، وبعدين حلّ الأسئلة.'}</p>
+    ${h.pending ? '<div class="guestbox">نص الحديث وشرحه بيتراجعوا على «جامع العلوم والحكم» لابن رجب وبيتضافوا خلال الشغل الجاي. الدرس والأسئلة هيتفتحوا أول ما يتموا.</div>' : `<div class="ltxt" data-noi18n>${esc(h.text)}</div>`}
+    ${audioBox(n)}
+    <div class="tk">التخريج: ${esc(h.takhrij)}</div>
+    ${h.words && h.words.length ? `<h3>معاني الكلمات</h3><table class="wtab">${h.words.map(w => `<tr><td>${esc(w[0])}</td><td>${esc(w[1])}</td></tr>`).join('')}</table>` : ''}
+    ${h.explain ? `<h3>الشرح</h3>${h.explain.split(/\n\n+/).map(par => `<p style="line-height:1.95">${esc(par)}</p>`).join('')}` : ''}
+    ${h.lessons ? `<h3>ماذا نتعلم؟</h3><ul>${h.lessons.map(l => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}
+    ${h.src ? `<div class="src">الشرح والأسئلة مبنية على: ${esc(h.src)}</div>` : ''}
+    ${h.pending ? '' : '<div class="qz" id="qz"></div>'}
+  </div>`;
+  if (!h.pending) renderQuiz(n);
+}
+function renderQuiz(n) {
+  const box = document.getElementById('qz');
+  if (!me) {
+    box.innerHTML = `<div class="guestbox"><b>الأسئلة للمسجلين</b><p style="margin:6px 0 10px">سجّل دخولك عشان تحل أسئلة الحديث، ويتحفظ تقدمك على حسابك ويفضل معاك على أي جهاز.</p><a class="btn btn-gold btn-small" href="https://almaher-quran.pages.dev/account">تسجيل الدخول</a></div>`;
+    return;
+  }
+  box.innerHTML = `<div class="qhead"><h3>اختبر نفسك</h3><button class="btn btn-gold btn-small" id="qstart" type="button">${passed(n) ? 'أعد المحاولة' : 'ابدأ الأسئلة'}</button></div>
+    <p class="muted" style="font-size:.88rem;margin:8px 0 0">النجاح ٨٠٪ من الأسئلة. ترتيب الأسئلة والاختيارات بيتغير كل محاولة.</p>
+    <div id="qbody"></div>`;
+  document.getElementById('qstart').onclick = () => startQuiz(n);
+}
+async function startQuiz(n) {
+  const body = document.getElementById('qbody');
+  body.innerHTML = '<p class="muted">بنجهّز الأسئلة…</p>';
+  try {
+    const r = await AL.fetchJSON('/api/arb/lesson?n=' + n);
+    if (r.error) { body.innerHTML = `<div class="msg err">${esc(r.error)}</div>`; return; }
+    attempt = r;
+    body.innerHTML = r.questions.map((q, i) => `<div class="qcard" data-qid="${esc(q.id)}">
+      <div class="qq">${AL.toAr(i + 1)}. ${esc(q.q)}</div>
+      ${q.opts.map((o, j) => `<label class="opt"><input type="radio" name="${esc(q.id)}" value="${j}"><span>${esc(o)}</span></label>`).join('')}
+    </div>`).join('') + `<button class="btn btn-gold" id="qsubmit" type="button" style="width:100%">سلّم الإجابات</button><div class="qres" id="qres"></div>`;
+    body.querySelectorAll('.opt input').forEach(inp => inp.onchange = () => {
+      body.querySelectorAll(`input[name="${inp.name}"]`).forEach(x => x.closest('.opt').classList.toggle('sel', x.checked));
+    });
+    document.getElementById('qsubmit').onclick = () => submitQuiz(n);
+  } catch (e) { body.innerHTML = '<div class="msg err">حصل خطأ في التحميل، جرّب تاني</div>'; }
+}
+async function submitQuiz(n) {
+  const body = document.getElementById('qbody');
+  const answers = {};
+  let answered = 0;
+  attempt.questions.forEach(q => {
+    const sel = body.querySelector(`input[name="${q.id}"]:checked`);
+    if (sel) { answers[q.id] = +sel.value; answered++; }
+  });
+  if (answered < attempt.questions.length) { flash('جاوب على كل الأسئلة الأول'); return; }
+  const btn = document.getElementById('qsubmit'); btn.disabled = true;
+  try {
+    const r = await AL.fetchJSON('/api/arb/submit', { method: 'POST', body: JSON.stringify({ attempt: attempt.attempt, answers }) });
+    if (r.error) { document.getElementById('qres').className = 'qres fail'; document.getElementById('qres').textContent = r.error; btn.disabled = false; return; }
+    r.review.forEach(rv => {
+      const card = body.querySelector(`.qcard[data-qid="${rv.id}"]`);
+      if (!card) return;
+      card.querySelectorAll('.opt input').forEach(inp => {
+        const j = +inp.value;
+        inp.disabled = true;
+        const lab = inp.closest('.opt');
+        if (j === rv.correct) lab.classList.add('ok');
+        else if (j === rv.chosen) lab.classList.add('bad');
+      });
+    });
+    btn.remove();
+    const res = document.getElementById('qres');
+    if (r.passed) {
+      progress[n] = 1;
+      const all = r.passedCount >= TOTAL();
+      res.className = 'qres pass';
+      res.innerHTML = `<b>نجحت: ${AL.toAr(r.score)} من ${AL.toAr(r.total)} ✓</b>
+        <p>${all ? 'خلّصت الخمسين حديث كلهم! تقدر تستخرج شهادتك من صفحة الدورة.' : 'الحديث اللي بعده اتفتح.'}</p>
+        <div class="btnline">${n < TOTAL() ? `<a class="btn btn-gold btn-small" href="/arbaeen?n=${n + 1}">الحديث اللي بعده</a>` : ''}<a class="btn btn-ghost btn-small" href="/arbaeen">رجوع للقائمة</a></div>`;
+      if (all) { cert = null; }
+    } else {
+      res.className = 'qres fail';
+      res.innerHTML = `<b>${AL.toAr(r.score)} من ${AL.toAr(r.total)} — لسه محتاج ${AL.toAr(Math.ceil(r.total * 0.8) - r.score)} صح</b>
+        <p>النجاح ٨٠٪. الإجابات الصح معلّمة بالأخضر فوق. راجع الشرح وجرّب تاني.</p>
+        <div class="btnline"><button class="btn btn-gold btn-small" id="qretry" type="button">جرّب تاني</button></div>`;
+      document.getElementById('qretry').onclick = () => startQuiz(n);
+    }
+  } catch (e) { btn.disabled = false; flash('حصل خطأ، جرّب تاني'); }
+}
+
+Promise.all([
+  fetch('/data/nawawi.json').then(r => r.json()),
+  fetch('/data/nawawi-audio.json').then(r => r.json()).catch(() => null),
+  AL.loadMe(),
+  fetch('/data/arb-config.json').then(r => r.json()).catch(() => null)
+]).then(async ([d, a, u, cfg]) => {
+  items = d.items; AUD = a; me = u || null;
+  if (cfg && cfg.certTitle) CERT_TITLE = cfg.certTitle;
+  if (me) {
+    try {
+      const st = await AL.fetchJSON('/api/arb/state');
+      if (st && st.progress) { st.progress.forEach(p => { if (p.passed_at) progress[p.n] = 1; }); cert = st.cert || null; }
+    } catch (e) {}
+  }
+  const n = parseInt(qs.get('n'), 10);
+  if (n >= 1 && n <= TOTAL()) renderLesson(n); else renderList();
+  if (AUD && Object.keys(AUD.readers).length > 1) {
+    const rdr = document.createElement('div');
+    rdr.className = 'rdr';
+    rdr.innerHTML = `<label>القارئ <select id="rsel"></select></label>`;
+    document.querySelector('.lsn') && document.querySelector('.lsn').insertBefore(rdr, document.querySelector('.ltxt'));
+    const sel = document.getElementById('rsel');
+    if (sel) {
+      sel.innerHTML = Object.entries(AUD.readers).map(([k, v]) => `<option value="${k}">${esc(v.name)}</option>`).join('');
+      sel.value = curReader();
+      sel.onchange = () => { stopAud(); localStorage.setItem('al_nreader', sel.value); };
+    }
+  }
+});
+</script>
+</body></html>

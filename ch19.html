@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة التاسعة عشرة: غزوة الأحزاب | الماهر</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+.sira-wrap{padding:22px 16px 54px;max-width:900px}
+.sira-crumbs{display:flex;flex-wrap:wrap;gap:7px;font-size:.84rem;color:var(--muted);margin:6px 0 12px}
+.sira-crumbs a{color:var(--green)}
+.sira-h1{font-size:1.75rem;line-height:1.5;color:var(--ink-strong);font-weight:800;margin:0 0 8px}
+.sira-sub{font-size:.95rem;color:var(--muted);margin:0 0 18px;line-height:1.8}
+.sira-meta{display:flex;flex-wrap:wrap;gap:9px;font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.sira-audio{background:#0f3a2f;border:1px solid #1e5040;border-radius:var(--radius);padding:15px 17px;color:#f3edda;box-shadow:var(--shadow);margin-bottom:18px}
+.sira-audio-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sira-audio-title{font-weight:700;font-size:1.02rem;color:#f8f3e2}
+.sira-audio-sub{font-size:.82rem;color:#a8c1b3}
+.sira-reader{font-size:.78rem;line-height:1.7;color:var(--gold);text-align:left}
+.sira-player{width:100%;display:block}
+.sira-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:16px}
+.sira-card h2{font-size:1rem;color:var(--gold-ink);margin:0 0 14px;font-weight:700}
+.sira-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.15;color:#243a31;text-align:justify}
+.sira-text p{margin:0 0 14px}
+.sira-text h3{font-family:'Tajawal',sans-serif;font-size:1.02rem;color:var(--green-dark);margin:22px 0 10px;font-weight:800;border-inline-start:3px solid var(--gold);padding-inline-start:10px}
+.sira-notes{font-size:.8rem;line-height:1.9;color:var(--muted)}
+.sira-notes p{margin:0 0 6px}
+.sira-actions{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 10px}
+.sira-hint{font-size:.78rem;color:var(--muted);margin:0 0 16px}
+.sira-src{font-size:.78rem;line-height:1.9;color:var(--muted);margin-top:6px}
+.sira-nav{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sira-list{display:grid;gap:10px}
+.sira-item{display:flex;gap:12px;align-items:flex-start;background:var(--field);border:1px solid var(--card-border);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.sira-item.soon{opacity:.62}
+.sira-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.sira-item b{display:block;font-size:1rem;color:var(--ink-strong);margin-bottom:2px}
+.sira-item small{color:var(--muted);font-size:.8rem}
+.sira-item .go{margin-inline-start:auto;color:var(--gold-ink);font-size:.82rem;font-weight:700;white-space:nowrap}
+#al-install-launcher{display:none!important}
+@media(max-width:600px){
+  .sira-h1{font-size:1.42rem}
+  .sira-card{padding:18px 16px}
+  .sira-text{font-size:1.1rem;line-height:2.05;text-align:right}
+  .sira-reader{text-align:right;width:100%}
+}
+
+.sira-audio{position:sticky;top:0;z-index:30}
+.sira-audio .now{font-size:.8rem;color:#a8c1b3;margin-top:8px;min-height:1.2em}
+.seg{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.seg-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.seg-num{width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.seg-time{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg-play{margin-inline-start:auto;background:var(--gold);color:#152a21;border:none;border-radius:999px;padding:8px 16px;font:700 .85rem Tajawal,sans-serif;cursor:pointer}
+.seg-play.on{background:var(--green-dark);color:#f8f3e2}
+.seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-family:'Amiri',serif;font-size:1.18rem;line-height:2.1;color:#243a31;text-align:justify;margin:0}
+.seg p .unk{background:#fdeccd;color:#8a6414;border-radius:6px;padding:0 6px;font-family:'Tajawal',sans-serif;font-size:.9em}
+.seg.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-soft),var(--shadow)}
+@media(max-width:600px){
+  .seg{padding:14px 14px}
+  .seg-title{font-family:'Tajawal',sans-serif;font-size:1.02rem;font-weight:800;color:var(--green-dark);margin:0 0 8px;border-inline-start:3px solid var(--gold);padding-inline-start:10px;line-height:1.7}
+.seg p{font-size:1.08rem;line-height:2;text-align:right}
+  .sira-h1{font-size:1.4rem}
+}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الماهر"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b2e26">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+</head>
+<body>
+<div id="al-mirror-bar" dir="rtl" lang="ar" style="position:relative;z-index:99999;background:#0b2e26;color:#f6e7bc;border-bottom:1px solid #d4a73a;font-family:Tajawal,system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.6;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center"><span>وضع القراءة المؤقت — القراءة والاستماع شغالين، الحسابات متوقفة مؤقتًا</span><a href="https://almaher-quran.pages.dev" target="_blank" rel="noopener" style="color:#f0c95a;font-weight:700;text-decoration:underline">الموقع الأساسي ←</a></div>
+<div id="hdr"></div>
+<main class="container sira-wrap">
+<div class="sira-crumbs"><a href="library.html">المكتبة</a><span>›</span><a href="sira.html#bab-4">السيرة النبوية</a><span>›</span><span>الحلقة التاسعة عشرة</span></div>
+<h1 class="sira-h1">غزوة الأحزاب</h1>
+<div class="sira-meta"><span>الحلقة التاسعة عشرة من سلسلة السيرة النبوية</span><span>·</span><span>الشيخ نبيل العوضي</span><span>·</span><span>٣٣:٤٢ دقيقة</span><span>·</span><span>١٠ مقاطع</span><span>·</span><span>الباب الرابع: بدر وأحد والأحزاب</span></div>
+
+<div class="sira-audio">
+  <div class="sira-audio-top">
+    <div><div class="sira-audio-title">استمع للحلقة</div><div class="sira-audio-sub">اضغط «شغّل من هنا» جنب أي مقطع يشتغل من مكانه</div></div>
+    <div class="sira-reader">المحاضرة<br><b>الشيخ نبيل العوضي</b></div>
+  </div>
+  <audio id="player" class="sira-player" controls preload="metadata" src="audio/ep19/s01.mp3"></audio>
+  <div class="now" id="now"></div>
+</div>
+
+<section class="seg" id="s1">
+  <div class="seg-head">
+    <div class="seg-num">١</div>
+    <div class="seg-time">0:00 – 2:52</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s01.mp3" data-label="١" data-range="0:00–2:52">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">قل إن صلاتي ونسكي ومحياي ومماتي لله رب…</h3>
+  <p>قل إن صلاتي ونسكي ومحياي ومماتي لله رب العالمين لا شريك له [إنشاد] يسعد فؤادي كلما ذكر الحبيب ترنما ذاك الذي رب العلى ﷺا نبي رب العالمين الصادق الهادي الأمين الطاهر [إنشاد] العرب وقبائلها كلهم بدأوا الآن يهابون رسول الله ﷺ، لكن اليهود لا يهدأ لهم بال حتى يدبروا مؤامرة جديدة على رسول الله وأصحابه.</p>
+</section><section class="seg" id="s2">
+  <div class="seg-head">
+    <div class="seg-num">٢</div>
+    <div class="seg-time">2:52 – 6:31</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s02.mp3" data-label="٢" data-range="2:52–6:31">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فسار ٢٠ من سادات بني النضير الذين أجلاهم…</h3>
+  <p>فسار ٢٠ من سادات بني النضير الذين أجلاهم النبي ﷺ لكنهم لم يرتدعوا ولم يتوبوا مع هذا فسار ٢٠ منهم من ساداتهم يؤلبون القبائل والعرب على رسول الله فذهبوا أول ما ذهبوا إلى قريش وذكروا قريش بأنهم انسحبوا من بدر الثانية وأن هيبتهم قد ضعفت أمام العرب والقبائل فحرضوهم على قتال رسول الله وأن العرب كلهم سيكونوا معهم ونحن معكم قوموا وقاتلوه وسنقاتله معكم ولنضربه ضربة رجل واحد فوافقت قريش على هذه الخطة وهذه المكيدة فجهزت قريش وحلفاؤها ٤٠٠٠ مقاتل ثم ذهبت يهود إلى سائر القبائل في الجزيرة العربية قبيلة قبيلة يحرضونهم على القتال كلما أوقدوا نارا للحرب فهم لا يحاربون هم جبناء لا يقاتلون لكنهم يؤججون غيرهم ليقاتل نيابة عنهم هم فقط يوقدون نار الحروب كلما أوقدوا نارا للحرب أطفأها الله ثم ذهبوا إلى غطفان حلفائهم وحرضوهم على قتال رسول الله ﷺ وهم يعلمون أنه رسول الله أي كفر وأي حقد حقدهم فوافقت غطفان وتجمع حلفاؤها وقبائلها جميعا ذهبت يهود إلى قبيلة قبيلة إلى بلد تلو الآخر يؤججونهم ضد رسول الله ﷺ فتجمعت القبائل كلها العرب كلها تريد أن ترمي النبي بقوس واحدة والذين كفروا بعضهم والذين كفروا بعضهم أولياء بعض فتجمع جيش قوامه ١٠٠٠٠ مقاتل لأول مرة هذا العدد الكبير يتوجه إلى مدينة رسول الله للقضاء على النبي وعلى أصحابه الشيطان يقودهم ويهود تحرضهم وتجمعت ملة الكفر الواحدة متوجهة إلى المدينة وبلغ النبي الخبر أن العرب كلها قد تجمعت والأحزاب تألبت تريد قتال النبي وأصحابه من بعد ما زلزلوا زلزالا شديدا أتاهم رب السما نصرا أكيدا فصبرهم في غزوة الأحزاب لن ينسى فقد أعطى لنا مجدا تليدا ولما بلغ النبي ﷺ أن</p>
+</section><section class="seg" id="s3">
+  <div class="seg-head">
+    <div class="seg-num">٣</div>
+    <div class="seg-time">6:31 – 9:59</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s03.mp3" data-label="٣" data-range="6:31–9:59">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">والقبائل تكالبت عليه لقتاله في المدينة، جمع الصحابة…</h3>
+  <p>والقبائل تكالبت عليه لقتاله في المدينة، جمع الصحابة يستشيرهم ماذا نفعل وماذا نصنع وأمرهم شورى بينهم هل نخرج إليهم نقاتلهم أم ننتظرهم في المدينة يقاتلوننا؟ ماذا نفعل؟ أشيروا علي أيها القوم هنا قام سلمان الفارسي وقال يا رسول الله نحن كنا في فارس إذا جاءت إلينا الأقوام تقاتلنا خندقنا حولنا خندقا فلنسمع هذا هنا قال نعم فجمع الصحابة كل مجموعة وكل عشرة لهم أربعون ذراعا يحفرون فيه خندقا، وأخذ الصحابة يحفرون ويصنعون هذا الخندق حول المدينة، ولأن المدينة محاطة بجبال من جهة أما الجهة الأخرى أمر النبي بحفر خندق حولها، فبدأ الصحابة يعملون ويحفرون حتى أن بعضهم قال لسلمان يحفر معنا، يروى أن [إنشاد] لكن الصحابة لا يكلون ولا يملون.</p><p>من شدة الجوع قال جابر بن عبد الله قال لي رسول الله ﷺ يا رسول الله قد صنعنا طعاما في بيتنا، طعام قدر، ذبحنا ذبيحة تكفي أنا معك وبعض الناس فتعال يا رسول الله معنا إلى البيت. صنع طعاما لرسول الله يكفي بضعة نفر فلما سمع النبي ﷺ بأن هناك طعام يكفي بضعة نفر في بيت جابر بن عبد الله صاحب النص، أيها الناس هلموا إلى بيت جابر وكانوا ٣٠٠٠.</p>
+</section><section class="seg" id="s4">
+  <div class="seg-head">
+    <div class="seg-num">٤</div>
+    <div class="seg-time">9:59 – 13:35</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s04.mp3" data-label="٤" data-range="9:59–13:35">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فإنه قد صنع لكم طعاما، قال جابر أي…</h3>
+  <p>فإنه قد صنع لكم طعاما، قال جابر أي طعام؟ الطعام لبضعة نفر ليس لثلاثة آلاف، لكنه أمر النبي. فأسرع الصحابة من شدة الجوع إلى بيت جابر. فدخل النبي إلى البيت، قال أين القدر؟ قالوا هذا القدر. يكفي خمسة ستة عشرة. فنظر النبي إليه ودعا ونفث فيه وقال للصحابة تعالوا. كل منهم يغرف لم يبق أحد من الصحابة ثلاثة آلاف إلا غرف من القدر. يقول الصحابي فنظرت بعد أن فرغ الناس وشبعوا إلى القدر كأنه كان بل أكثر مما كان قبل هذا.</p><p>معجزة لرسول الله في ذلك اليوم. بل جاءت امرأة أخت النعمان بن بشير في وقت الجوع جاءت ببعض صحن من تمر، قال النبي لها ما هذا؟ قالت تمر لأخي وأبي وخاله. فقال النبي لها أعطني هذا التمر، فنثره على بساط. ثم دعا الله عز وجل وأمر الصحابة أن يغرفوا. يقول الصحابي إن التمر ليزداد على هذا البساط حتى إنه ليتناثر حوله. وكفى كل الصحابة. المعجزات ظهرت وهم يحفرون الخندق ظهرت لهم كدية صخرة كبيرة لم يستطيعوا كسرها.</p><p>من أقوى الناس؟ من أشجع الناس؟ إنه رسول الله ﷺ. يا رسول الله ماذا نفعل وماذا نصنع عند هذه الصخرة؟ قال أعطوني المعول. فأخذ المعول فضرب ضربة فبرقت برقة. ثم قال للصحابة الله أكبر. الله أكبر أعطيت مفاتيح الشام. إني لأرى قصورها الحمر الآن. ثم ضرب ضربة أخرى. ثم برقت برقة فقال الله أكبر أعطيت فارس. إني لأرى قصور المدائن الآن في مكاني. ثم ضرب الثالثة وفتت الصخرة وقال الله أكبر أعطيت مفاتيح صنعاء.</p><p>إني لأرى أبوابها الآن إني لأرى أبوابها الآن. والصحابة ينظرون إلى النبي كيف يشجعهم وهم يحفرون هذا الخندق. في النهار يحفرون وفي الليل يذهبون إلى بيوتهم يمسون عند أهلهم يرتاحون. هكذا كان الصحابة يتجهزون لهذه المعركة. من بعد ما زلزلوا زلزالا شديدا أتاهم رب السما نصرا أكيدا فصبرهم في غزوة الأحزاب لن ينسى فقد أعطى لنا مجدا تليدا فصبرهم في غزوة الأحزاب لن ينسى فقد أعطى لنا مجدا تليدا</p>
+</section><section class="seg" id="s5">
+  <div class="seg-head">
+    <div class="seg-num">٥</div>
+    <div class="seg-time">13:35 – 16:41</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s05.mp3" data-label="٥" data-range="13:35–16:41">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">وصل الأحزاب إلى المدينة احزاب الكفر والشرك ٤٠٠٠…</h3>
+  <p>وصل الأحزاب إلى المدينة احزاب الكفر والشرك ٤٠٠٠ من قريش لوحدها و٦٠٠٠ من غطفان ومن معها من القبائل وصلوا إلى المدينة فوجدوا الخندق يحجزهم يمنعهم أما أهل الإيمان في المدينة فكانوا لا يتجاوزون ال٣٠٠٠ مقاتل نظروا إلى هذه الجيوش الغفيره إلى هذا الجيش الكبير من الكفار والمشركين في هذه اللحظات ازدادوا إيمانا ويقينا بأن النصر لهذا الدين هنا قالوا ولما رأى المؤمنون الأحزاب قالوا هذا ما وعدنا الله ورسوله وصدق الله ورسوله وما زادهم إلا إيمانا وتسليما أما أهل النفاق المندسون بين الصفوف فقالوا قولتهم وإذ يقول المنافقون والذين في قلوبهم مرض ما وعدنا الله ورسوله إلا غرورا الخوف بدأ يزداد فجيوش الكفر كبيره أما جيش المسلمين مع قلتهم إلا أنهم كانوا ثابتين صابرين شعارهم حاميم لا ينصرون كل منهم أخذ موقعه لما راى جيوش الكفر هذا الخندق قالوا هذه مكيده لا تعرفها العرب ارادوا أن يخترقوا الخندق لم يستطيعوا فسهام المؤمنين لهم بالمرصاد حتى وجدوا منفذا في الخندق فاخترقوه بقياده عمرو بن عبد ود عمرو بن عبد ود وعكرمه بن أبي جهل وضرار بن الخطاب اخترقوا الخندق فكان لهم في المواجهه علي بن أبي طالب وثله من المؤمنين فنزل عمرو بن عبد ود يريد المبارزه فنزل إليه علي بن أبي طالب فتبارزا فصرعه الأمام علي فهرب البقيه ورجعوا مرة أخرى حاول المشركون أن يخترقوا الخندق لكنهم لم يستطيعوا الوضع عصيب</p>
+</section><section class="seg" id="s6">
+  <div class="seg-head">
+    <div class="seg-num">٦</div>
+    <div class="seg-time">16:41 – 19:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s06.mp3" data-label="٦" data-range="16:41–19:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">والأمر كئيب في تلك الساعات تراضق الطرفان، مات…</h3>
+  <p>والأمر كئيب في تلك الساعات تراضق الطرفان، مات ستة من المؤمنين شهداء ومات عشرة من المشركين حتى أن الصحابة شغلوا عن الصلاة من شدة الخوف وانشغالهم بالمعركة حتى الرسول ﷺ لم يصلي العصر حتى غربت الشمس فدعا الله عليهم وقال شغلونا عن الصلاة الوسطى حتى غربت الشمس، ملا الله عليهم قبورهم وبيوتهم نارا من استغل الفرصة؟ سيد بني النضير الذين البوا الأحزاب حيي بن أخطب تسلل إلى المدينة وذهب إلى بني قريظة القوم من اليهود الذين بقوا في حلفهم مع رسول الله ذهب إلى سيدهم كعب بن اسد القرظي، طرق الباب عليه فلم يفتح، طرق الباب قال افتح أنا حيي بن أخطب، لم يفتح حتى فتح الباب له، قال ماذا تريد؟ قال جئتك بعز الدهر، قريش كفؤها وجيوشها، غطفان واسيدها واشرافها وجيوشها عاهدوني إلا يبادروا ويغادروا المدينة حتى يقتلوا محمدا وأصحابه قال بل والله جئتك بذل الدهر لم ار من محمد وأصحابه إلا الخير والوفاء بالعهد وإني لن اقاتلهم معك قال بل تقاتلني بل تقاتل معي حتى اقنعه بعد أن الح عليه ونقضت بنو قريظة العهد الأمر صعب عشرة الاف مقاتل ويهود كانوا يجاورون المؤمنين بالمدينة وليس في بيوت المؤمنين إلا النساء والأطفال والصبيان الصغار لا أحد يحرسهم وبنو قريظة نقضوا العهد فارسلوا جاسوسا يتجسس على المؤمنين على بيوت النساء والأطفال يتجسس عليهم، قراته من؟ صفية عمة النبي فاخذت عمودا فضربت به راسه وسقط على الأرض صريعا ففزعت يهود أن هناك من يحرس المؤمنين ولم تكن ثمة إلا صفية بنت عبد المطلب عمة النبي ﷺ، سمع النبي بالخبر لكن الأمر سر فأرسل فريقا من المؤمنين يستطلعون الأمر في المدينة يستطلعون الأمر هل قريظة نقضت العهد أم لا، قال لا تخبروا الناس ولكن الحوا لي لحنا، فذهب سعد بن معاذ، سعد بن عبادة، عبد الله بن رواحة، بعض الصحابة رجعوا وعلموا أن قريظة نقضت العهد لحنوا لحنا قالوا عضل وقارة يعني معركة غدر بها الصحابة</p>
+</section><section class="seg" id="s7">
+  <div class="seg-head">
+    <div class="seg-num">٧</div>
+    <div class="seg-time">19:42 – 23:26</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s07.mp3" data-label="٧" data-range="19:42–23:26">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">علم النبي أن بني قريظة نقضت العهد، ما…</h3>
+  <p>علم النبي أن بني قريظة نقضت العهد، ما هي إلا سويعات وانتشر الخبر بين المسلمين، فدب الرعب وبلغت القلوب الحناجر وإذ زاغت الأبصار وبلغت القلوب الحناجر وتظنون بالله الظنونا، هنالك ابتلي المؤمنون وزلزلوا زلزالا شديدا. أما ثالثة الاثافي المشركون في الخارج، بنو قريظة في الداخل، ثالثة الاثافي المنافقون. بداوا بالانسحاب. بداوا باثارة القلاقل. بداوا بشق الصفوف. وإذ يقول المنافقون والذين في قلوبهم مرض ما وعدنا الله ورسوله إلا غرورا، وإذ قالت طائفة منهم يا أهل يثرب لا مقام لكم فارجعوا، ارجعوا إلى بيوتكم واحمو بيوتكم واحمو نساءكم، يستاذنون النبي يقولون أن بيوتنا عورة وما هي بعورة إن يريدون إلا فرارا.</p><p>ذهب المنافقون فانشق الصف. لم يمر المؤمنون بمحنة مثل هذه المحنة حتى أن احدهم لم يستطع أن يقضي حاجته. هلع وخوف وفزع غطى النبي وغفاء اغفاءة. ماذا يفعل الصحابة الآن؟ فلما قام قال أبشروا بنصر من الله. استشار المؤمنين أن يحالف غطفان ويعطيهم ثلث ثمار المدينة فيتراجعوا. فقالت الأنصار لا والله يا رسول الله ما أعطيناهم ثمرة على الإسلام أفنعطيهم ثمارنا على إسلامنا وديننا؟ نحن قبل الإسلام ما أعطيناهم شيء، اليوم نعطيهم؟ قال إذا ماذا نفعل؟ فجأة دخل عليهم رجل اسمه نعيم بن مسعود.</p><p>قالوا له من أنت؟ قال أنا من غطفان، أسلمت ولم يعلم أحد بإسلامي، أسلمت. مرني يا رسول الله، قال خذل عنا ما شئت إنما أنت رجل واحد والحرب خدعة. وكان ذكيا نعيم بن مسعود. ذهب إلى يهود. قال تعرفون قدري عندكم ومحبتي لكم وإني لكم ناصح، قالوا نعرفك يا نعيم. قال لهم أن قريشا لن تقاتل معكم. أن انتصرت انتصرت وإلا رجعت وتركتكم لمحمد لا تستطيعون مقاومته. قالوا ماذا نفعل؟ قال اطلبوا منهم رهائن حتى لا يتراجعوا.</p><p>قالوا نعم الرأي رأيك. وذهب إلى قريش وقال لهم أن يهود قد غدرت بكم، ماذا تقول؟ قال نعم غدرت بكم وسوف يطلبون منكم رهائن يسلموهم لمحمد وأصحابه وإني لكم ناصح امين.</p>
+</section><section class="seg" id="s8">
+  <div class="seg-head">
+    <div class="seg-num">٨</div>
+    <div class="seg-time">23:26 – 26:32</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s08.mp3" data-label="٨" data-range="23:26–26:32">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">فلما كانت ليلة السبت، أرسلت قريش إلى يهود…</h3>
+  <p>فلما كانت ليلة السبت، أرسلت قريش إلى يهود أننا لن نجلس في هذه الأرض أبد الدهر، فقوموا معنا نقاتل محمدا ونناجز أصحابه. فقالت يهود، وكل من الفريقين الآن يشك بالآخر، قالت يهود لقريش، تعلمون أن الليلة سبت وأن القتال عندنا فيه محرم، ثم أننا لن نقاتل معكم محمدا إلا بعد أن تسلمونا رهائن. فلما سمعت قريش بهذا قالت صدقكم والله نعيم. صدقكم نعيم. فأرسلت إلى يهود أننا لن نرسل إليكم أي رهائن، فقوموا معنا نقاتل.</p><p>فلما سمعت يهود بالخبر قالت والله صدقنا نعيم. إن قريشا غدرت بنا. فاتهم كل فريق الآخر. ودبت الفرقة بينهما ونجحت خطة نعيم ودب الرعب بين الصفوف وإذا بالفريقين كل منهما ينقض العهد بينه وبين الآخر هذا أول النصر أما المسلمون فكانوا في معسكرهم في مدينتهم يرفعون الأيادي واشتد الدعاء في تلك الليلة وعلت الاستغاثة بربهم جل وعلا وإذا بالمؤمنين يقولون اللهم استر عوراتنا، وآمن روعاتنا، وإذا بالنبي ﷺ في تلك الليلة يقوم الليل ويرفع يديه إلى السماء، اللهم منزل الكتاب، اللهم سريع الحساب، اللهم اهزم الأحزاب، اللهم اهزمهم وزلزلهم، إذ تستغيثون ربكم فاستجاب لكم، فبدأت الإجابة من عند الله عز وجل في تلك الليلة، أرسل رب عز وجل جنديا من جنوده.</p><p>أي جندي هذا؟ إنه الريح. الريح وكفى. ريح شديدة القوة، شديدة البرودة، فالبرد قارس والريح شديدة. نزلت هذه الريح إلى صفوف المشركين فإذا بها تقلع خيامهم وإذا بها تقلب قدورهم وتكفئها وتقلع أطنابهم وإذا الخيام تطير</p>
+</section><section class="seg" id="s9">
+  <div class="seg-head">
+    <div class="seg-num">٩</div>
+    <div class="seg-time">26:32 – 29:33</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s09.mp3" data-label="٩" data-range="26:32–29:33">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">في تلك الليلة، وكانت الريح شديدة وشديدة البرودة.…</h3>
+  <p>في تلك الليلة، وكانت الريح شديدة وشديدة البرودة. جاءت الريح واشتدت على صفوف المشركين والنبي ﷺ في تلك الليلة وقد بلغ الحصار ما يقارب الشهر لا يدري ما الذي يحصل بعد الخندق. فجمع أصحابه وقال إلا رجل يأتيني بخبر القوم واحد بس أريد واحدا يأتيني بخبر القوم ويكون صاحبي يوم القيامة يكون معي يوم القيامة. فلم يقم أحد. لما؟ الخوف شديد والرعب كبير والموقف صعب. فقال النبي مرة ثانية إلا رجل يأتيني بخبر القوم يكون صاحبي يوم القيامة.</p><p>لم يقم أحد. فقال ثالثا إلا رجل يأتيني بخبر القوم. فلم يقم أحد. الخوف بلغ مبلغه. الرعب جعل القلوب تبلغ الحناجر. فإذا بالنبي ﷺ ينظر إلى كاتم سره حذيفة فقال يا حذيفة قم قم وائتنا بخبر القوم. يقول حذيفة لم استطع أن ارد الأمر خلاص. الأمر جاء باسمي. قال قم فائتنا بخبر القوم ولا تحدث امرا ولا تذعرهم علي. لا تفعل شيئا فقط اتني بالخبر. فتقنع حذيفة وتسلل في الخندق ودخل بين صفوف المشركين وكانوا مشغولون في تلك الليلة فالبرد شديد والريح شديدة البرد قارس والريح شديدة والظلام حالك.</p><p>دخل بين الناس حذيفة بن اليمان يقول اخذت اتلفت ما الذي يحدث في القوم؟ الخيام تطير والأطناب تقلع والقدور تكفى والناس دب في قلوبهم الرعب. ما الذي يجري؟ يقول نظرت إلى الناس فرأيت بينهم ابا سفيان القائد. يقول قد اعطى ظهره للنار ليتدفأ بالنار. يقول فوضعت السهم في كبد قوسي. يقول وهو قريب مني والناس منشغلة</p>
+</section><section class="seg" id="s10">
+  <div class="seg-head">
+    <div class="seg-num">١٠</div>
+    <div class="seg-time">29:33 – 33:42</div>
+    <button class="seg-play" type="button" data-src="audio/ep19/s10.mp3" data-label="١٠" data-range="29:33–33:42">شغّل من هنا</button>
+  </div>
+  <h3 class="seg-title">يقول والله لو رميته بالسهم لاصبته ضربه واحده…</h3>
+  <p>يقول والله لو رميته بالسهم لاصبته ضربه واحده وينتهي قائد المشركين يقول لكني تذكرت وصية النبي ﷺ تذكرت الوصية لا تذعرهم علي لا تحدث امرا يقول فلما تذكرت الوصية ارجعت السهم في مكانه وتركت الأمر يقول ثم رجعت إلى النبي ﷺ متخفيا فسالني عن الأخبار فبشرته بالخبر الناس تنسحب وأبو سفيان قال للناس أيها الناس إني راجع إلى مكة فمن احب أن يرجع فليرجعن معي يقول فإذا بالناس ينسحبون فبشرت النبي بهذا بعد شهر من الخوف والرعب جندي واحد من جنود الله يأتي إلى القوم فيرمي أمتعتهم ويقلب قدورهم ويقذف الرعب في قلوبهم يقول فبشرت النبي فدعا لي وضع العباءه علي ثم نمت حتى الصباح وفي الصباح لم يبق أحد من المشركين ورد الله الذين كفروا بغيظهم لم ينالوا خيرا وكفى الله المؤمنين القتال وكان الله عزيزا حكيما لما علم النبي بالنصر قال الآن نغزوهم ولا يغزونا الآن نحن نسير إليهم كالنور في جنح الظلام جاء الحبيب إلى الأنام هاديا يضيء دروبهم وكأنه بدر السماء، كالنور في جنح الظلام جاء الحبيب إلى الأنام هاديا يضيء دروبهم وكأنه بدر السماء، لمحمد خلق عظيم وبحبه من لا يهيم، والله جل جلاله صلى عليه وسلم.</p>
+</section>
+
+<p class="sira-src">النص تفريغ للمحاضرة كما قيلت، مقسّم على ١٠ مقاطع، وكل مقطع نصّه هو اللي بيتسمع فيه.<br>
+الحلقة: «السيرة النبوية — الحلقة التاسعة عشرة: غزوة الأحزاب»، الشيخ نبيل العوضي.</p>
+<div class="sira-nav">
+  <a class="sira-item" href="ch18.html"><div class="sira-num">١٨</div><div><b>الحلقة السابقة: غزوة حمراء الأسد</b><small>٣١:١٨ · ١٠ مقاطع</small></div><span class="go">افتح ›</span></a>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="/assets/core.js"></script>
+<script>
+(function(){
+  var abs = function(h){ return h.replace(/href="\//g,'href="https://almaher-quran.pages.dev/'); };
+  document.getElementById('hdr').innerHTML = abs(AL.renderHeader('/sira-preview.html'));
+  document.getElementById('ftr').innerHTML = abs(AL.renderFooter());
+  var p = document.getElementById('player'), now = document.getElementById('now');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-src]'); if (!b) return;
+    var was = document.querySelector('.seg-play.on');
+    if (was) { was.classList.remove('on'); was.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+    if (p.dataset.cur === b.dataset.src && !p.paused) { p.pause(); return; }
+    p.dataset.cur = b.dataset.src; p.src = b.dataset.src; p.play();
+    b.classList.add('on'); b.textContent = 'إيقاف';
+    b.closest('.seg').classList.add('active');
+    now.textContent = 'بتسمع: المقطع ' + b.dataset.label + ' — ' + b.dataset.range;
+  });
+  p.addEventListener('ended', function(){
+    var on = document.querySelector('.seg-play.on');
+    if (on) { on.classList.remove('on'); on.textContent = 'شغّل من هنا'; }
+    document.querySelectorAll('.seg.active').forEach(function(s){ s.classList.remove('active'); });
+  });
+})();
+</script>
+</body>
+</html>
